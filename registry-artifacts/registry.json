@@ -17587,6 +17587,146 @@
       "type": "registry:component"
     },
     {
+      "name": "character-blur-cycle",
+      "title": "CharacterBlurCycle",
+      "description": "Full lifecycle: entrance, hold and complete exit.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/character-blur-cycle/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/character-blur-cycle/index.tsx"
+        },
+        {
+          "path": "registry/remocn/character-blur-cycle/timing.ts",
+          "type": "registry:component",
+          "target": "components/remocn/character-blur-cycle/timing.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "soft-blue-background",
+      "title": "SoftBlueBackground",
+      "description": "Full lifecycle: entrance, hold and complete exit.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/soft-blue-background/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/soft-blue-background/index.tsx"
+        },
+        {
+          "path": "registry/remocn/soft-blue-background/timing.ts",
+          "type": "registry:component",
+          "target": "components/remocn/soft-blue-background/timing.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "logo-focus-cycle",
+      "title": "LogoFocusCycle",
+      "description": "Full lifecycle: entrance, hold and complete exit.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/logo-focus-cycle/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/logo-focus-cycle/index.tsx"
+        },
+        {
+          "path": "registry/remocn/logo-focus-cycle/timing.ts",
+          "type": "registry:component",
+          "target": "components/remocn/logo-focus-cycle/timing.ts"
+        },
+        {
+          "path": "registry/remocn/logo-focus-cycle/merchup-paths.ts",
+          "type": "registry:component",
+          "target": "components/remocn/logo-focus-cycle/merchup-paths.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "soft-focus-dissolve",
+      "title": "Soft Focus Dissolve",
+      "description": "Reusable scene-to-scene transition presentation reconstructed from the product-film opening.",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/remocn/soft-focus-dissolve/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/soft-focus-dissolve/index.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "white-zoom-dissolve",
+      "title": "White Zoom Dissolve",
+      "description": "Reusable scene-to-scene transition presentation reconstructed from the product-film opening.",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": ["@remocn/glide"],
+      "files": [
+        {
+          "path": "registry/remocn/white-zoom-dissolve/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/white-zoom-dissolve/index.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "paired-focus-push",
+      "title": "Paired Focus Push",
+      "description": "前幕 100% → 200% 并由清晰变模糊；后幕 200% → 100% 并由模糊变清晰。",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/remocn/paired-focus-push/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/paired-focus-push/index.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "paired-focus-pull",
+      "title": "Paired Focus Pull",
+      "description": "前幕 200% → 100% 并由清晰变模糊；后幕 100% → 200% 并由模糊变清晰。",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/remocn/paired-focus-pull/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/paired-focus-pull/index.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "paired-rotate-zoom",
+      "title": "Paired Rotate Zoom",
+      "description": "前后两幕沿同一方向旋转交接，可调整角度、缩放与模糊。",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/remocn/paired-rotate-zoom/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/paired-rotate-zoom/index.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
       "name": "remocn-ui",
       "title": "remocn UI Core",
       "description": "Shared timeline-fold hook, theme context, and color math for remocn UI primitives.",

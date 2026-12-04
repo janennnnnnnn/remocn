@@ -1,0 +1,70 @@
+---
+title: Soft Blue Background
+description: "由代码绘制的蓝色柔光背景，包含完整显现、流动与退场。"
+component: soft-blue-background
+vibe: premium
+length: 89
+useWhen:
+  - "A reusable element needs an entrance, reading hold and complete exit."
+avoidWhen:
+  - "Only a static element is needed."
+askedAs:
+  - "animate an entire lifecycle"
+  - "I want an entrance and exit with a longer hold"
+  - "let the element appear pause and disappear"
+  - "reuse a complete product film motion"
+  - "change the content without changing the motion"
+---
+
+<ComponentPreview name="soft-blue-background" />
+
+The component renders independently. Its hold can be extended without stretching the entrance or exit. The interactive preview recalculates its duration from the current text and timing props.
+
+<InstallBlock name="soft-blue-background" />
+
+
+## 完整变化记录
+
+默认参数下的组件局部帧坐标（30fps）；Hold 只延长停留，后续退场与总时长自动后移。
+
+| 局部帧坐标（30fps） | 变化 |
+|---|---|
+| 0–3.6f | 透明空场 |
+| 3.6–13.2f | 背景从模糊中显现 |
+| 13.2–83.4f | 蓝白光带缓慢流动 |
+| 83.4–88.8f | 先失焦与白化，最后淡出至完全透明 |
+
+所有视觉元素均由代码绘制。Logo 使用用户提供的 MerchUp 矢量路径；预览背景与 Logo 组件独立。
+
+## 120–180f逐帧核对后的退场修正
+
+本次读取录屏 120–179.499f的 114 个原始解码帧，保留时间戳，没有补帧。之前按秒抽样估计的退场时间偏早，以下记录以这次检查为准。
+
+| 原片基准坐标（30fps） | 背景状态 |
+|---|---|
+| 4.0000–约 135.501f | 蓝色与斜向光带仍然可见。此时主要是 Logo 放大，不应让背景同时提前消失。 |
+| 约 135.999–138.501f | 光带边缘开始明显失焦，蓝色逐渐变浅。 |
+| 约 138.999–141f | 白化加速，斜向结构失去辨识度，进入近白场。 |
+| 约 141.501–144.999f | 近白场停顿。 |
+| 约 145.5f 起 | 下一幕的灰蓝色、淡暖色背景出现。这属于下一场景，不属于本蓝色背景。 |
+
+默认 `Exit style = white-wash`：增加失焦 → 向浅白色融合 → 尾段透明退出。`fade` 保留普通透明淡出选项。`Exit blur` 与 `Exit wash color` 可单独调节。这是依据可见画面的代码复现，并非原作者参数。
+
+组件局部帧坐标（30fps）默认约在 83.4f开始退场、88.8f完全消失。若放在全片约 52.5f的位置，即约 135.9–141.3f退场。白场停顿与下一幕灰蓝背景应由总时间线或场景交接负责；背景组件不会主动绘制下一幕 UI。
+
+所有时间参数均以 30fps 基准帧编辑：`30f` 为一格。60fps 播放／导出时自动换算，动画速度保持一致。允许小数帧，以保留原片的细微时间差；Hold frames 只延长停留，不拉伸入场与出场。
+
+## 首尾衔接约定
+
+组件通过 `timing.ts` 的 `backgroundHandoff` 提供入场、稳定区间、退场和推荐 Transition。标记跟随文字、Hold 和 Speed 自动更新。
+
+- 入场推荐：`soft-focus-dissolve`。
+- 退场推荐：`white-zoom-dissolve`。
+- 默认 `entranceOwner="component"`、`exitOwner="component"`，保留完整生命周期。
+- 将某端改为 `transition` 后，只关闭该端原有显现／消失动画，由外部 Transition 接管；不自动插入转场。
+
+如果接管两端，组件全程保留稳定内容，拼合器在外层控制缩放、模糊与透明度。单端接管时另一端保持原有行为。时间槽不自动压缩，请按稳定区间安排镜头；两个相邻镜头的推荐冲突时，由同一条交界选择唯一一个 Transition。透明元素须放进具有不透明背景的场景后再使用整幕转场。
+
+## 液态玻璃背景
+
+背景由宽幅半透明曲面、多层蓝色渐变、折射光晕和柔化边缘组成，不使用清晰白线描边。Softness 控制曲面柔化，最低保持 12px；Drift 控制流动幅度。所有形状与光照均由 SVG 代码绘制。

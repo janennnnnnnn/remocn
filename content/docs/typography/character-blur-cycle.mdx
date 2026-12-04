@@ -1,0 +1,50 @@
+---
+title: Character Blur Cycle
+description: "文字逐字显现、完整停留，再按固定随机顺序消失。"
+component: character-blur-cycle
+vibe: premium
+length: 54
+useWhen:
+  - "A reusable element needs an entrance, reading hold and complete exit."
+avoidWhen:
+  - "Only a static element is needed."
+askedAs:
+  - "animate an entire lifecycle"
+  - "I want an entrance and exit with a longer hold"
+  - "let the element appear pause and disappear"
+  - "reuse a complete product film motion"
+  - "change the content without changing the motion"
+---
+
+<ComponentPreview name="character-blur-cycle" />
+
+The component renders independently. Its hold can be extended without stretching the entrance or exit. The interactive preview recalculates its duration from the current text and timing props.
+
+<InstallBlock name="character-blur-cycle" />
+
+
+## 完整变化记录
+
+默认参数下的组件局部帧坐标（30fps）；Hold 只延长停留，后续退场与总时长自动后移。
+
+| 局部帧坐标（30fps） | 变化 |
+|---|---|
+| 0–4.5f | 空场 |
+| 4.5–15f | 逐字符模糊显现，文字居中展开 |
+| 15–42.9f | 清晰停留，可单独延长 |
+| 42.9–53.7f | 固定随机顺序消失，保留原字位 |
+
+所有视觉元素均由代码绘制。Logo 使用用户提供的 MerchUp 矢量路径；预览背景与 Logo 组件独立。
+
+所有时间参数均以 30fps 基准帧编辑：`30f` 为一格。60fps 播放／导出时自动换算，动画速度保持一致。允许小数帧，以保留原片的细微时间差；Hold frames 只延长停留，不拉伸入场与出场。
+
+## 首尾衔接约定
+
+组件通过 `timing.ts` 的 `textHandoff` 提供入场、稳定区间、退场和推荐 Transition。标记跟随文字、Hold 和 Speed 自动更新。
+
+- 入场推荐：`paired-focus-push`。
+- 退场推荐：`soft-focus-dissolve`。
+- 默认 `entranceOwner="component"`、`exitOwner="component"`，保留完整生命周期。
+- 将某端改为 `transition` 后，只关闭该端原有显现／消失动画，由外部 Transition 接管；不自动插入转场。
+
+如果接管两端，组件全程保留稳定内容，拼合器在外层控制缩放、模糊与透明度。单端接管时另一端保持原有行为。时间槽不自动压缩，请按稳定区间安排镜头；两个相邻镜头的推荐冲突时，由同一条交界选择唯一一个 Transition。透明元素须放进具有不透明背景的场景后再使用整幕转场。
