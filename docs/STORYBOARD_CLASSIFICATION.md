@@ -1,6 +1,6 @@
 # Motion Library：按 Storyboard 五部分分类（建议）
 
-依据用户提供的 storyboard-template.md，叙事主线为 Hook → Problem → Fix → Payoff → Logo + CTA。文档中的 AI agents 示例只是结构参考，不代表 GoInsight 已有这些功能。本次只写分类建议，没有更改页面、原分类或组件文件位置。
+依据用户提供的 storyboard-template.md，叙事主线为 Hook → Problem → Fix → Payoff → Logo + CTA。文档中的 AI agents 示例只是结构参考，不代表 GoInsight 已有这些功能。网页左侧「分类方式」支持「组件类型 / 视频五阶段」切换。五阶段入口为 /docs/storyboard/hook，保留原分类和组件文件位置；Typography、Transitions、Camera、Effects 和背景另在「共享工具」提供，完整模板独立展示。
 
 建议使用“双维度”：保留 Typography / Numbers / Product Scenes 等技术分类，增加 Storyboard Stage 标签和主用途。一个组件可复用于多个阶段；下列主分类只是默认选型，不是排他归属。内容、运动形式和文案一起决定实际阶段。
 

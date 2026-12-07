@@ -8,6 +8,7 @@ import {
   SheetTitle,
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
+import { ClassificationSwitcher, useClassification } from "../classification";
 import { CloseIcon } from "./docs-icons";
 import { LibrarySwitcher } from "./library-switcher";
 import type { SidebarModel } from "./sidebar-model";
@@ -29,6 +30,7 @@ export function SectionsSheet({
   model: SidebarModel;
   activeUrl: string;
 }) {
+  const { mode } = useClassification();
   const close = () => onOpenChange(false);
 
   return (
@@ -58,7 +60,14 @@ export function SectionsSheet({
         </div>
         <div className="flex flex-1 flex-col overflow-y-auto pb-[calc(1.5rem+env(safe-area-inset-bottom))]">
           <div className="flex flex-col gap-3 px-4">
-            <LibrarySwitcher active={model.tab} size="lg" onNavigate={close} />
+            <ClassificationSwitcher onNavigate={close} />
+            {mode === "type" && (
+              <LibrarySwitcher
+                active={model.tab}
+                size="lg"
+                onNavigate={close}
+              />
+            )}
             <DocsSearchTrigger className="h-11" onOpen={close} />
           </div>
           <div className="px-4 pt-4 pb-6">

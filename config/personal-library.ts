@@ -1,5 +1,6 @@
 import type { Showcase } from "@/lib/showcases";
 import curatedComponents from "./curated-components.json";
+import { STORYBOARD_SECTION_IDS } from "./storyboard-sections";
 
 export const LIBRARY_NAME = "Motion Library";
 export const LIBRARY_DESCRIPTION = "我的可复用动效组件与完整视频作品。";
@@ -112,6 +113,8 @@ export const PERSONAL_CATEGORIES = [
 export function isPublishedLibraryUrl(pathname: string): boolean {
   const clean = pathname.replace(/\.md$/, "").replace(/\/$/, "");
   return (
+    clean === "/docs/storyboard" ||
+    STORYBOARD_SECTION_IDS.some((id) => clean === `/docs/storyboard/${id}`) ||
     PUBLISHED_COMPONENTS.some((c) => c.href === clean) ||
     PERSONAL_CATEGORIES.some((c) => clean === `/docs/${c.slug}`)
   );

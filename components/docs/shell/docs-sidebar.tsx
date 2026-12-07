@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { ClassificationSwitcher, useClassification } from "../classification";
 import { LibrarySwitcher } from "./library-switcher";
 import type { SidebarModel } from "./sidebar-model";
 import { SidebarTree } from "./sidebar-tree";
@@ -17,6 +18,7 @@ export function DocsSidebar({
   model: SidebarModel;
   activeUrl: string;
 }) {
+  const { mode } = useClassification();
   const scroller = useRef<HTMLDivElement>(null);
 
   // Bring the current page into view when the tree is longer than the screen.
@@ -39,7 +41,8 @@ export function DocsSidebar({
     <aside className="hidden w-(--docs-sidebar) shrink-0 lg:block">
       <div className="sticky top-0 flex h-svh flex-col pr-4">
         <div className="shrink-0 pt-6 pb-2">
-          <LibrarySwitcher active={model.tab} />
+          <ClassificationSwitcher />
+          {mode === "type" && <LibrarySwitcher active={model.tab} />}
         </div>
         <div
           ref={scroller}

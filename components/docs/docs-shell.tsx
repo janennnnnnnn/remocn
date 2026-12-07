@@ -9,9 +9,11 @@ import {
   useState,
 } from "react";
 import { type DocsTabId, getActiveDocsTab } from "@/lib/docs-tabs";
+import { useClassification } from "./classification";
 import { DocsSidebar } from "./shell/docs-sidebar";
 import { SectionsSheet } from "./shell/sections-sheet";
 import type { SidebarModel } from "./shell/sidebar-model";
+import { buildStoryboardModel } from "./shell/storyboard-model";
 
 type ShellState = { openSections: () => void };
 
@@ -40,7 +42,9 @@ export function DocsShell({
 }) {
   const pathname = usePathname();
   const tab = getActiveDocsTab(pathname);
-  const model = models[tab];
+  const { mode } = useClassification();
+  const storyboardModel = useMemo(() => buildStoryboardModel(), []);
+  const model = mode === "storyboard" ? storyboardModel : models[tab];
   const [sectionsOpen, setSectionsOpen] = useState(false);
   const value = useMemo<ShellState>(
     () => ({ openSections: () => setSectionsOpen(true) }),

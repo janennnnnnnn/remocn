@@ -1,10 +1,36 @@
+"use client";
 import Link from "next/link";
 import {
   PERSONAL_CATEGORIES,
   PUBLISHED_COMPONENTS,
 } from "@/config/personal-library";
+import { storyboardEntries } from "@/config/storyboard";
+import { STORYBOARD_SECTIONS } from "@/config/storyboard-sections";
+import { useClassification } from "../classification";
 
 function OwnLibrary() {
+  const { mode } = useClassification();
+  if (mode === "storyboard")
+    return (
+      <div className="flex flex-col gap-5">
+        <p className="text-caption text-muted-foreground">
+          视频五阶段 · 共享工具
+        </p>
+        {STORYBOARD_SECTIONS.map((s) => (
+          <section key={s.id}>
+            <Link
+              href={`/docs/storyboard/${s.id}`}
+              className="text-sm font-medium"
+            >
+              {s.title}
+            </Link>
+            <p className="mt-1 text-caption text-muted-foreground">
+              {storyboardEntries(s.id).length} components
+            </p>
+          </section>
+        ))}
+      </div>
+    );
   return (
     <div className="flex flex-col gap-5">
       <p className="text-caption text-muted-foreground">
