@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { GITHUB_URL } from "@/config/site";
 import {
   blogPostJsonLd,
   docsPageJsonLd,
@@ -44,7 +45,7 @@ describe("home JSON-LD", () => {
         email: "kapish@remocn.dev",
       }),
     );
-    expect(org?.sameAs).toContain("https://github.com/Remocn/remocn");
+    expect(org?.sameAs).toContain(GITHUB_URL);
   });
 
   test("every @id reference points at a node in the graph", () => {

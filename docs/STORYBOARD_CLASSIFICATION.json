@@ -1,0 +1,1722 @@
+[
+  {
+    "name": "shader-text-reveal",
+    "title": "Shader Text Reveal",
+    "category": "Typography",
+    "href": "/docs/typography/shader-text-reveal",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "per-character-rise",
+    "title": "Per Character Rise",
+    "category": "Typography",
+    "href": "/docs/typography/per-character-rise",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "bottom-up-letters",
+    "title": "Bottom-Up Letters",
+    "category": "Typography",
+    "href": "/docs/typography/bottom-up-letters",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "top-down-letters",
+    "title": "Top-Down Letters",
+    "category": "Typography",
+    "href": "/docs/typography/top-down-letters",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "micro-scale-fade",
+    "title": "Micro Scale Fade",
+    "category": "Typography",
+    "href": "/docs/typography/micro-scale-fade",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "scale-down-fade",
+    "title": "Scale Down Fade",
+    "category": "Typography",
+    "href": "/docs/typography/scale-down-fade",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "focus-blur-resolve",
+    "title": "Focus Blur Resolve",
+    "category": "Typography",
+    "href": "/docs/typography/focus-blur-resolve",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "per-word-crossfade",
+    "title": "Per-Word Crossfade",
+    "category": "Typography",
+    "href": "/docs/typography/per-word-crossfade",
+    "role": "content",
+    "primaryStage": "problem",
+    "suitableStages": ["problem", "fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "word-stream",
+    "title": "Word Stream",
+    "category": "Typography",
+    "href": "/docs/typography/word-stream",
+    "role": "content",
+    "primaryStage": "problem",
+    "suitableStages": ["problem", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "fog-rise",
+    "title": "Fog Rise",
+    "category": "Typography",
+    "href": "/docs/typography/fog-rise",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "caret-swap",
+    "title": "Caret Swap",
+    "category": "Typography",
+    "href": "/docs/typography/caret-swap",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "centered-word-build",
+    "title": "Centered Word Build",
+    "category": "Typography",
+    "href": "/docs/typography/centered-word-build",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "inline-pill-takeover",
+    "title": "Inline Pill Takeover",
+    "category": "Typography",
+    "href": "/docs/typography/inline-pill-takeover",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "typed-split-wipe",
+    "title": "Typed Split Wipe",
+    "category": "Typography",
+    "href": "/docs/typography/typed-split-wipe",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "gradient-scale-cut-text",
+    "title": "Gradient Scale Cut Text",
+    "category": "Typography",
+    "href": "/docs/typography/gradient-scale-cut-text",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "rush-type",
+    "title": "Rush Type",
+    "category": "Typography",
+    "href": "/docs/typography/rush-type",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "strikethrough-replace",
+    "title": "Strikethrough Replace",
+    "category": "Typography",
+    "href": "/docs/typography/strikethrough-replace",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "problem", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "kinetic-center-build",
+    "title": "Kinetic Center Build",
+    "category": "Typography",
+    "href": "/docs/typography/kinetic-center-build",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "kinetic-morph-text",
+    "title": "Kinetic Morph Text",
+    "category": "Typography",
+    "href": "/docs/typography/kinetic-morph-text",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "kinetic-warp",
+    "title": "Kinetic Warp",
+    "category": "Typography",
+    "href": "/docs/typography/kinetic-warp",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "mask-reveal-up",
+    "title": "Mask Reveal Up",
+    "category": "Typography",
+    "href": "/docs/typography/mask-reveal-up",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "marker-highlight",
+    "title": "Marker Highlight",
+    "category": "Typography",
+    "href": "/docs/typography/marker-highlight",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "problem", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "shimmer-sweep",
+    "title": "Shimmer Sweep",
+    "category": "Typography",
+    "href": "/docs/typography/shimmer-sweep",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta", "hook", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "typewriter",
+    "title": "Typewriter",
+    "category": "Typography",
+    "href": "/docs/typography/typewriter",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "problem", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "number-wheel",
+    "title": "Number Wheel",
+    "category": "Typography",
+    "href": "/docs/typography/number-wheel",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "hook", "problem"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "rolodex-flip",
+    "title": "Rolodex Flip",
+    "category": "Typography",
+    "href": "/docs/typography/rolodex-flip",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "chromatic-wave",
+    "title": "Chromatic Wave",
+    "category": "Typography",
+    "href": "/docs/typography/chromatic-wave",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "gooey-morph",
+    "title": "Gooey Morph",
+    "category": "Typography",
+    "href": "/docs/typography/gooey-morph",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "selection-snap",
+    "title": "Selection Snap",
+    "category": "Typography",
+    "href": "/docs/typography/selection-snap",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "period-drop",
+    "title": "Period Drop",
+    "category": "Typography",
+    "href": "/docs/typography/period-drop",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glyph-anatomy",
+    "title": "Glyph Anatomy",
+    "category": "Typography",
+    "href": "/docs/typography/glyph-anatomy",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "and-you",
+    "title": "And You",
+    "category": "Typography",
+    "href": "/docs/typography/and-you",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "problem", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "bug-dock",
+    "title": "Bug Dock",
+    "category": "Typography",
+    "href": "/docs/typography/bug-dock",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta", "hook", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "changelog-scroll",
+    "title": "Changelog Scroll",
+    "category": "Typography",
+    "href": "/docs/typography/changelog-scroll",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "crew-of-one",
+    "title": "Crew of One",
+    "category": "Typography",
+    "href": "/docs/typography/crew-of-one",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta", "hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "exactly",
+    "title": "Exactly",
+    "category": "Typography",
+    "href": "/docs/typography/exactly",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "headline-to-line",
+    "title": "Headline to Line",
+    "category": "Typography",
+    "href": "/docs/typography/headline-to-line",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "line-by-line-slide",
+    "title": "Line-by-Line Slide",
+    "category": "Typography",
+    "href": "/docs/typography/line-by-line-slide",
+    "role": "content",
+    "primaryStage": "problem",
+    "suitableStages": ["problem", "fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "live-ticker",
+    "title": "Live Ticker",
+    "category": "Numbers",
+    "href": "/docs/numbers/live-ticker",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "hook", "problem"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "balance-beam",
+    "title": "Balance Beam",
+    "category": "Numbers",
+    "href": "/docs/numbers/balance-beam",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "problem"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "share-donut",
+    "title": "Share Donut",
+    "category": "Numbers",
+    "href": "/docs/numbers/share-donut",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "growth-line",
+    "title": "Growth Line",
+    "category": "Numbers",
+    "href": "/docs/numbers/growth-line",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "chart-morph",
+    "title": "Chart Morph",
+    "category": "Numbers",
+    "href": "/docs/numbers/chart-morph",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "block-city",
+    "title": "Block City",
+    "category": "Numbers",
+    "href": "/docs/numbers/block-city",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "activity-rings",
+    "title": "Activity Rings",
+    "category": "Numbers",
+    "href": "/docs/numbers/activity-rings",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glass-code-walk",
+    "title": "Glass Code Walk",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/glass-code-walk",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "terminal-cursor-zoom",
+    "title": "Terminal Cursor Zoom",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/terminal-cursor-zoom",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "achievement-pop",
+    "title": "Achievement Pop",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/achievement-pop",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "border-beam",
+    "title": "Border Beam",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/border-beam",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "card-fan",
+    "title": "Card Fan",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/card-fan",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glow-born-card",
+    "title": "Glow Born Card",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/glow-born-card",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "pill-morph",
+    "title": "Pill Morph",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/pill-morph",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "hook", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "card-push-line",
+    "title": "Card Push Line",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/card-push-line",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "caret-dolly",
+    "title": "Caret Dolly",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/caret-dolly",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "multi-file-drop",
+    "title": "Multi File Drop",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/multi-file-drop",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "toggle-on",
+    "title": "Toggle On",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/toggle-on",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "drop-upload",
+    "title": "Drop Upload",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/drop-upload",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "macro-tab-name",
+    "title": "Macro Tab Name",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/macro-tab-name",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "toolbar-unfurl",
+    "title": "Toolbar Unfurl",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/toolbar-unfurl",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "url-bar-cta",
+    "title": "URL Bar CTA",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/url-bar-cta",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "button-to-card",
+    "title": "Button to Card",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/button-to-card",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "send-fountain",
+    "title": "Send Fountain",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/send-fountain",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "card-create",
+    "title": "Card Create",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/card-create",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "mobile-paywall",
+    "title": "Mobile Paywall",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/mobile-paywall",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "money-send",
+    "title": "Money Send",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/money-send",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "app-store-listing",
+    "title": "App Store Listing",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/app-store-listing",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "home-widget",
+    "title": "Home Widget",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/home-widget",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "video-call",
+    "title": "Video Call",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/video-call",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "live-activity",
+    "title": "Live Activity",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/live-activity",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "notification-avalanche",
+    "title": "Notification Avalanche",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/notification-avalanche",
+    "role": "content",
+    "primaryStage": "problem",
+    "suitableStages": ["problem"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "now-playing",
+    "title": "Now Playing",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/now-playing",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "phone-scroll",
+    "title": "Phone Scroll",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/phone-scroll",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "phone-trio",
+    "title": "Phone Trio",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/phone-trio",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ride-tracking",
+    "title": "Ride Tracking",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/ride-tracking",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "streak-reward",
+    "title": "Streak Reward",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/streak-reward",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "swipe-deck",
+    "title": "Swipe Deck",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/swipe-deck",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "grid-montage",
+    "title": "Grid Montage",
+    "category": "Media",
+    "href": "/docs/media/grid-montage",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "theme-flip",
+    "title": "Theme Flip",
+    "category": "Media",
+    "href": "/docs/media/theme-flip",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "shards-to-grid",
+    "title": "Shards to Grid",
+    "category": "Media",
+    "href": "/docs/media/shards-to-grid",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "before-after",
+    "title": "Before After",
+    "category": "Media",
+    "href": "/docs/media/before-after",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "problem", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "device-morph",
+    "title": "Device Morph",
+    "category": "Media",
+    "href": "/docs/media/device-morph",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ascii-dissolve",
+    "title": "ASCII Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/ascii-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "band-open",
+    "title": "Band Open",
+    "category": "Transitions",
+    "href": "/docs/transitions/band-open",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "band-shift",
+    "title": "Band Shift",
+    "category": "Transitions",
+    "href": "/docs/transitions/band-shift",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "baton-word",
+    "title": "Baton Word",
+    "category": "Transitions",
+    "href": "/docs/transitions/baton-word",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "beam-sweep",
+    "title": "Beam Sweep",
+    "category": "Transitions",
+    "href": "/docs/transitions/beam-sweep",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "bloom-ring",
+    "title": "Bloom Ring",
+    "category": "Transitions",
+    "href": "/docs/transitions/bloom-ring",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "card-swipe-cover",
+    "title": "Card Swipe Cover",
+    "category": "Transitions",
+    "href": "/docs/transitions/card-swipe-cover",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "caret-collapse",
+    "title": "Caret Collapse",
+    "category": "Transitions",
+    "href": "/docs/transitions/caret-collapse",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "caret-wipe",
+    "title": "Caret Wipe",
+    "category": "Transitions",
+    "href": "/docs/transitions/caret-wipe",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "color-bars",
+    "title": "Color Bars",
+    "category": "Transitions",
+    "href": "/docs/transitions/color-bars",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "column-slide",
+    "title": "Column Slide",
+    "category": "Transitions",
+    "href": "/docs/transitions/column-slide",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "cue-word",
+    "title": "Cue Word",
+    "category": "Transitions",
+    "href": "/docs/transitions/cue-word",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "diagonal-split",
+    "title": "Diagonal Split",
+    "category": "Transitions",
+    "href": "/docs/transitions/diagonal-split",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "disc-pop",
+    "title": "Disc Pop",
+    "category": "Transitions",
+    "href": "/docs/transitions/disc-pop",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "displacement",
+    "title": "Displacement",
+    "category": "Transitions",
+    "href": "/docs/transitions/displacement",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "dither-dissolve",
+    "title": "Dither Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/dither-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ember-burn",
+    "title": "Ember Burn",
+    "category": "Transitions",
+    "href": "/docs/transitions/ember-burn",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "flash-sweep",
+    "title": "Flash Sweep",
+    "category": "Transitions",
+    "href": "/docs/transitions/flash-sweep",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "focus-pull",
+    "title": "Focus Pull",
+    "category": "Transitions",
+    "href": "/docs/transitions/focus-pull",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glitch-cut",
+    "title": "Glitch Cut",
+    "category": "Transitions",
+    "href": "/docs/transitions/glitch-cut",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "grain-dissolve",
+    "title": "Grain Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/grain-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "grid-wave",
+    "title": "Grid Wave",
+    "category": "Transitions",
+    "href": "/docs/transitions/grid-wave",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "hairline-open",
+    "title": "Hairline Open",
+    "category": "Transitions",
+    "href": "/docs/transitions/hairline-open",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "halftone-cut",
+    "title": "Halftone Cut",
+    "category": "Transitions",
+    "href": "/docs/transitions/halftone-cut",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "hot-slab-morph",
+    "title": "Hot Slab Morph",
+    "category": "Transitions",
+    "href": "/docs/transitions/hot-slab-morph",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "hyperspace",
+    "title": "Hyperspace",
+    "category": "Transitions",
+    "href": "/docs/transitions/hyperspace",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "icon-scatter",
+    "title": "Icon Scatter",
+    "category": "Transitions",
+    "href": "/docs/transitions/icon-scatter",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "iris-wipe",
+    "title": "Iris Wipe",
+    "category": "Transitions",
+    "href": "/docs/transitions/iris-wipe",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "lens-zoom",
+    "title": "Lens Zoom",
+    "category": "Transitions",
+    "href": "/docs/transitions/lens-zoom",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "letter-gate",
+    "title": "Letter Gate",
+    "category": "Transitions",
+    "href": "/docs/transitions/letter-gate",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "light-burn-to-line",
+    "title": "Light Burn to Line",
+    "category": "Transitions",
+    "href": "/docs/transitions/light-burn-to-line",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "light-leak",
+    "title": "Light Leak",
+    "category": "Transitions",
+    "href": "/docs/transitions/light-leak",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "page-turn",
+    "title": "Page Turn",
+    "category": "Transitions",
+    "href": "/docs/transitions/page-turn",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "paired-focus-pull",
+    "title": "Paired Focus Pull",
+    "category": "Transitions",
+    "href": "/docs/transitions/paired-focus-pull",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "paired-focus-push",
+    "title": "Paired Focus Push",
+    "category": "Transitions",
+    "href": "/docs/transitions/paired-focus-push",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "paired-rotate-zoom",
+    "title": "Paired Rotate Zoom",
+    "category": "Transitions",
+    "href": "/docs/transitions/paired-rotate-zoom",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "paper-tear",
+    "title": "Paper Tear",
+    "category": "Transitions",
+    "href": "/docs/transitions/paper-tear",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "particle-dissolve",
+    "title": "Particle Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/particle-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "perlin-dissolve",
+    "title": "Perlin Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/perlin-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "pixel-sort",
+    "title": "Pixel Sort",
+    "category": "Transitions",
+    "href": "/docs/transitions/pixel-sort",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "press-warp-dive",
+    "title": "Press Warp Dive",
+    "category": "Transitions",
+    "href": "/docs/transitions/press-warp-dive",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "push-through",
+    "title": "Push Through",
+    "category": "Transitions",
+    "href": "/docs/transitions/push-through",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "replay-wipe",
+    "title": "Replay Wipe",
+    "category": "Transitions",
+    "href": "/docs/transitions/replay-wipe",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ring-burst",
+    "title": "Ring Burst",
+    "category": "Transitions",
+    "href": "/docs/transitions/ring-burst",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ring-cut",
+    "title": "Ring Cut",
+    "category": "Transitions",
+    "href": "/docs/transitions/ring-cut",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ripple-zoom",
+    "title": "Ripple Zoom",
+    "category": "Transitions",
+    "href": "/docs/transitions/ripple-zoom",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "shader-seam",
+    "title": "Shader Seam",
+    "category": "Transitions",
+    "href": "/docs/transitions/shader-seam",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "shader-spiral-pass",
+    "title": "Shader Spiral Pass",
+    "category": "Transitions",
+    "href": "/docs/transitions/shader-spiral-pass",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "shape-cut",
+    "title": "Shape Cut",
+    "category": "Transitions",
+    "href": "/docs/transitions/shape-cut",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "slide-swap",
+    "title": "Slide Swap",
+    "category": "Transitions",
+    "href": "/docs/transitions/slide-swap",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "slit-reveal",
+    "title": "Slit Reveal",
+    "category": "Transitions",
+    "href": "/docs/transitions/slit-reveal",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "smoke-dissolve",
+    "title": "Smoke Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/smoke-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "soft-focus-dissolve",
+    "title": "Soft Focus Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/soft-focus-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "spring-settle",
+    "title": "Spring Settle",
+    "category": "Transitions",
+    "href": "/docs/transitions/spring-settle",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "strobe-montage",
+    "title": "Strobe Montage",
+    "category": "Transitions",
+    "href": "/docs/transitions/strobe-montage",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "swirl-dissolve",
+    "title": "Swirl Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/swirl-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "tile-wave",
+    "title": "Tile Wave",
+    "category": "Transitions",
+    "href": "/docs/transitions/tile-wave",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "venetian-blinds",
+    "title": "Venetian Blinds",
+    "category": "Transitions",
+    "href": "/docs/transitions/venetian-blinds",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "warp-dissolve",
+    "title": "Warp Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/warp-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "wave-wipe",
+    "title": "Wave Wipe",
+    "category": "Transitions",
+    "href": "/docs/transitions/wave-wipe",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "whip-pan",
+    "title": "Whip Pan",
+    "category": "Transitions",
+    "href": "/docs/transitions/whip-pan",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "white-zoom-dissolve",
+    "title": "White Zoom Dissolve",
+    "category": "Transitions",
+    "href": "/docs/transitions/white-zoom-dissolve",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "window-trail",
+    "title": "Window Trail",
+    "category": "Transitions",
+    "href": "/docs/transitions/window-trail",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "zoom-blur",
+    "title": "Zoom Blur",
+    "category": "Transitions",
+    "href": "/docs/transitions/zoom-blur",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "logo-enter",
+    "title": "Logo Enter",
+    "category": "Social",
+    "href": "/docs/social/logo-enter",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "fix", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "duet-split",
+    "title": "Duet Split",
+    "category": "Social",
+    "href": "/docs/social/duet-split",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "problem", "fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "rating-laurel",
+    "title": "Rating Laurel",
+    "category": "Social",
+    "href": "/docs/social/rating-laurel",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "simulated-cursor",
+    "title": "Simulated Cursor",
+    "category": "Effects",
+    "href": "/docs/effects/simulated-cursor",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glass-lens",
+    "title": "Glass Lens",
+    "category": "Effects",
+    "href": "/docs/effects/glass-lens",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "blink-cut",
+    "title": "Blink Cut",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/blink-cut",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "giant-mark-backdrop",
+    "title": "Giant Mark Backdrop",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/giant-mark-backdrop",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "glyph-block-decode",
+    "title": "Glyph Block Decode",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/glyph-block-decode",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "heat-trace",
+    "title": "Heat Trace",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/heat-trace",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "photo-halo",
+    "title": "Photo Halo",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/photo-halo",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "word-burst-cards",
+    "title": "Word Burst Cards",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/word-burst-cards",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "logo-construct",
+    "title": "Logo Construct",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/logo-construct",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ripple-mark",
+    "title": "Ripple Mark",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/ripple-mark",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "flood-sting",
+    "title": "Flood Sting",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/flood-sting",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "paper-plane",
+    "title": "Paper Plane",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/paper-plane",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "cloth-reveal",
+    "title": "Cloth Reveal",
+    "category": "Camera",
+    "href": "/docs/camera/cloth-reveal",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "dolly-zoom",
+    "title": "Dolly Zoom",
+    "category": "Camera",
+    "href": "/docs/camera/dolly-zoom",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "exploded-view",
+    "title": "Exploded View",
+    "category": "Camera",
+    "href": "/docs/camera/exploded-view",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "gravity-pile",
+    "title": "Gravity Pile",
+    "category": "Camera",
+    "href": "/docs/camera/gravity-pile",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "impact-shake",
+    "title": "Impact Shake",
+    "category": "Camera",
+    "href": "/docs/camera/impact-shake",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "layered-cutout",
+    "title": "Layered Cutout",
+    "category": "Camera",
+    "href": "/docs/camera/layered-cutout",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "parallax-depth",
+    "title": "Parallax Depth",
+    "category": "Camera",
+    "href": "/docs/camera/parallax-depth",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "tiny-planet",
+    "title": "Tiny Planet",
+    "category": "Camera",
+    "href": "/docs/camera/tiny-planet",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "turntable",
+    "title": "Turntable",
+    "category": "Camera",
+    "href": "/docs/camera/turntable",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "launch-anything",
+    "title": "Product Showcase",
+    "category": "Templates",
+    "href": "/docs/templates/launch-anything",
+    "role": "template",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "soft-blue-background",
+    "title": "Soft Blue Background",
+    "category": "Motion Graphics",
+    "href": "/docs/motion-graphics/soft-blue-background",
+    "role": "tool",
+    "primaryStage": null,
+    "suitableStages": ["hook", "problem", "fix", "payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "orbit-node-pill",
+    "title": "Orbit Node Pill",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/orbit-node-pill",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["payoff", "fix"],
+    "classificationStatus": "recommendation"
+  }
+]

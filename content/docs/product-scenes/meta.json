@@ -77,7 +77,8 @@
     "audit-boxes",
     "scan-fix",
     "token-tags",
-    "layout-guides"
+    "layout-guides",
+    "orbit-node-pill"
   ],
   "icon": "ComputerIcon"
 }

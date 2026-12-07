@@ -12,6 +12,14 @@ export interface RegistryEntry {
 }
 
 const registry: Record<string, RegistryEntry> = {
+  "orbit-node-pill": {
+    load: () =>
+      import("@/registry/remocn/orbit-node-pill").then((m) => ({
+        default: m.OrbitNodePill,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/orbit-node-pill/config").then((m) => m.config),
+  },
   "paired-rotate-zoom": {
     load: () =>
       import("@/registry/remocn/paired-rotate-zoom/preview").then((m) => ({

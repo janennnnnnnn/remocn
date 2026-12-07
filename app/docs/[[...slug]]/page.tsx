@@ -9,7 +9,10 @@ import { PageFooter } from "@/components/docs/shell/page-footer";
 import { PageHeader } from "@/components/docs/shell/page-header";
 import { getPageLinks } from "@/components/docs/shell/page-links";
 import { JsonLd } from "@/components/json-ld";
-import { PERSONAL_CATEGORIES } from "@/config/personal-library";
+import {
+  PERSONAL_CATEGORIES,
+  PUBLISHED_COMPONENTS,
+} from "@/config/personal-library";
 import { docsSeoDescription, docsSeoTitle } from "@/lib/docs-seo";
 import { docsPageJsonLd, faqFromMdx } from "@/lib/structured-data";
 import { getMDXComponents } from "@/mdx-components";
@@ -27,6 +30,9 @@ export default async function Page(props: {
   if (!page) notFound();
 
   const data = page.data;
+  const customizationNote = PUBLISHED_COMPONENTS.find(
+    (c) => c.href === page.url,
+  )?.customizationNote;
   const isPersonalCategory = PERSONAL_CATEGORIES.some(
     (c) => page.url === `/docs/${c.slug}`,
   );
@@ -68,6 +74,14 @@ export default async function Page(props: {
             previous={previous}
             next={next}
           />
+          {customizationNote ? (
+            <aside
+              aria-label="定制备注"
+              className="mt-5 rounded-xl border p-4 text-sm text-muted-foreground"
+            >
+              {customizationNote}
+            </aside>
+          ) : null}
           <div className="typeset typeset-docs mt-6 flex-1 lg:mt-8 [&_:is(h2,h3,h4)[id]]:scroll-mt-20 xl:[&_:is(h2,h3,h4)[id]]:scroll-mt-6">
             {isPersonalCategory ? (
               <CategoryIndex section={page.url} />

@@ -35,6 +35,7 @@ export type ControlType =
   /** A `string[]` prop, edited one item per line. */
   | {
       type: "list";
+      preserveEmpty?: boolean;
       default: string[];
       label: string;
       min?: number;
@@ -47,6 +48,7 @@ export type ControlType =
  * prop such as `[string, string]` sets `min` and `max` to its length.
  */
 export type ListField = {
+  preserveEmpty?: boolean;
   default: readonly string[];
   description: string;
   min?: number;
@@ -302,6 +304,7 @@ export function schemaToControls(schema: InteractivitySchema): ControlConfig {
 function listToControl(field: ListField): ControlType {
   return {
     type: "list",
+    ...(field.preserveEmpty ? { preserveEmpty: true } : {}),
     default: [...field.default],
     label: field.description,
     ...(field.min === undefined ? {} : { min: field.min }),

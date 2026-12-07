@@ -15,19 +15,14 @@ function OwnLibrary() {
           <Link href={`/docs/${category.slug}`} className="text-sm font-medium">
             {category.title}
           </Link>
-          <div className="mt-2 flex flex-col gap-2">
-            {PUBLISHED_COMPONENTS.filter((c) =>
-              c.href.startsWith(`/docs/${category.slug}/`),
-            ).map((c) => (
-              <Link
-                key={c.name}
-                href={c.href}
-                className="text-caption leading-5 text-muted-foreground hover:text-foreground"
-              >
-                {c.title}
-              </Link>
-            ))}
-          </div>
+          <p className="mt-1 text-caption text-muted-foreground">
+            {
+              PUBLISHED_COMPONENTS.filter((c) =>
+                c.href.startsWith(`/docs/${category.slug}/`),
+              ).length
+            }{" "}
+            components
+          </p>
         </section>
       ))}
     </div>

@@ -8,11 +8,7 @@ const browser = await chromium.launch({
 const page = await browser.newPage({ viewport: { width: 1600, height: 1100 } });
 const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
-for (const [category, slug] of [
-  ["typography", "character-blur-cycle"],
-  ["logo-stings", "logo-focus-cycle"],
-  ["motion-graphics", "soft-blue-background"],
-]) {
+for (const [category, slug] of [["motion-graphics", "soft-blue-background"]]) {
   const prefix = slug.replaceAll("-", "_");
   await page.goto(
     `http://localhost:3000/docs/${category}/${slug}?${prefix}_entranceOwner=transition&${prefix}_exitOwner=transition`,

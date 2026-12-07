@@ -150,6 +150,7 @@ function Control({
           label={ctrl.label}
           value={value as string[]}
           fallback={ctrl.default}
+          preserveEmpty={ctrl.preserveEmpty}
           min={ctrl.min}
           max={ctrl.max}
           onChange={onChange}

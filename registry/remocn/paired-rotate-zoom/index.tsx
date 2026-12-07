@@ -19,7 +19,7 @@ export function transitionState(
 ) {
   const p = Math.max(0, Math.min(1, progress));
   const q = p * p * (3 - 2 * p);
-  const { blur = 16, zoom = 1.12, angle = 24, direction = "left" } = props;
+  const { blur = 16, zoom = 1.12, angle = 24 } = props;
   const remaining = entering ? 1 - q : q;
   let scale = 1,
     rotation = 0,

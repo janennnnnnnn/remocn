@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
-import { mkdir } from "node:fs/promises";
+import { mkdir, readFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
+
+const curated = JSON.parse(
+  await readFile("config/curated-components.json", "utf8"),
+);
 
 await mkdir("out/personal-library", { recursive: true });
 const browser = await chromium.launch({
@@ -11,9 +15,7 @@ const page = await browser.newPage({ viewport: { width: 1600, height: 1100 } });
 const errors = [];
 page.on("pageerror", (e) => errors.push(e.message));
 const entries = [
-  ["typography", "character-blur-cycle"],
   ["motion-graphics", "soft-blue-background"],
-  ["logo-stings", "logo-focus-cycle"],
   ["transitions", "soft-focus-dissolve"],
   ["transitions", "white-zoom-dissolve"],
 ];
@@ -96,15 +98,14 @@ const search = await page.request.get(
   "http://localhost:3000/api/search?query=blur",
 );
 const hits = await search.json();
-assert.ok(
-  hits.every((h) =>
-    entries.some(([cat, name]) => h.url === `/docs/${cat}/${name}`),
-  ),
-);
+assert.ok(hits.every((h) => curated.some((c) => h.url === c.href)));
 await page.setViewportSize({ width: 390, height: 844 });
-await page.goto("http://localhost:3000/docs/logo-stings/logo-focus-cycle", {
-  waitUntil: "networkidle",
-});
+await page.goto(
+  "http://localhost:3000/docs/motion-graphics/soft-blue-background",
+  {
+    waitUntil: "networkidle",
+  },
+);
 assert.ok(
   await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   "no mobile overflow",

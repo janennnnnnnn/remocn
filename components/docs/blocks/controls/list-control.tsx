@@ -12,24 +12,9 @@ import {
   CONTROL_VALUE,
 } from "./control-styles";
 
-/**
- * Lines as list items: blank lines drop out, a fixed-length list (a tuple
- * prop) keeps its first `max` lines and takes missing ones from `fallback`.
- */
-export function linesToItems(
-  text: string,
-  fallback: readonly string[],
-  min = 0,
-  max = Number.POSITIVE_INFINITY,
-): string[] {
-  const items = text
-    .split("\n")
-    .map((line) => line.trim())
-    .filter(Boolean)
-    .slice(0, max);
-  for (let i = items.length; i < min; i += 1) items.push(fallback[i] ?? "");
-  return items;
-}
+import { linesToItems } from "./list-items";
+
+export { linesToItems } from "./list-items";
 
 const sameItems = (a: readonly string[], b: readonly string[]) =>
   a.length === b.length && a.every((item, i) => item === b[i]);
@@ -43,6 +28,7 @@ export function ListControl({
   label,
   value,
   fallback,
+  preserveEmpty = false,
   min,
   max,
   onChange,
@@ -52,6 +38,7 @@ export function ListControl({
   value: string[];
   /** Items a fixed-length list falls back to when lines are missing. */
   fallback: readonly string[];
+  preserveEmpty?: boolean;
   min?: number;
   max?: number;
   onChange: (value: string[], source?: ChangeSource) => void;
@@ -59,7 +46,10 @@ export function ListControl({
   const [draft, setDraft] = useState(() => value.join("\n"));
   // Undo, Reset or an agent can change the value from outside; the draft
   // follows unless it already says the same thing.
-  if (!sameItems(linesToItems(draft, fallback, min, max), value)) {
+  if (
+    !sameItems(linesToItems(draft, fallback, min, max, preserveEmpty), value) &&
+    draft !== value.join("\n")
+  ) {
     setDraft(value.join("\n"));
   }
   const fixed = min !== undefined && min === max;
@@ -85,7 +75,7 @@ export function ListControl({
         value={draft}
         onValueChange={(next, details) => {
           setDraft(next);
-          const items = linesToItems(next, fallback, min, max);
+          const items = linesToItems(next, fallback, min, max, preserveEmpty);
           if (!sameItems(items, value)) onChange(items, details.source);
         }}
         className={cn(

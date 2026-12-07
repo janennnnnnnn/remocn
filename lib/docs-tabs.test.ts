@@ -178,10 +178,12 @@ describe("splitDocsTree", () => {
 });
 
 describe("getActiveDocsTab", () => {
-  it("places Captions after Filters and Templates after Captions", () => {
-    const labels = DOCS_TABS.map((tab) => tab.label);
-    expect(labels.indexOf("Captions")).toBe(labels.indexOf("Filters") + 1);
-    expect(labels.indexOf("Templates")).toBe(labels.indexOf("Captions") + 1);
+  it("shows only libraries containing selected components", () => {
+    expect(DOCS_TABS.map((tab) => tab.label)).toEqual([
+      "Components",
+      "Templates",
+    ]);
+    expect(DOCS_TABS[0].href).toBe("/docs/typography");
   });
 
   it("selects the captions tab for captions paths", () => {

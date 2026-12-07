@@ -72,15 +72,13 @@ describe("negotiated pages", () => {
     expect(rewrittenTo(res)).toBe("/index.md");
   });
 
-  test("bare /docs: Markdown index for agents, a redirect for people", () => {
-    expect(rewrittenTo(call("/docs", { accept: "text/markdown" }))).toBe(
-      "/index.md",
-    );
-    const res = call("/docs", { accept: "text/html" });
-    expect(res.status).toBe(308);
-    expect(res.headers.get("location")).toBe(
-      "https://remocn.dev/docs/getting-started/introduction",
-    );
+  test("bare /docs redirects to the curated component entry", () => {
+    for (const accept of ["text/markdown", "text/html"]) {
+      const res = call("/docs", { accept });
+      expect(res.status).toBe(307);
+      expect(res.headers.get("location")).toBe("https://remocn.dev/components");
+      expect(rewrittenTo(res)).toBeNull();
+    }
   });
 
   test("non-GET requests pass through untouched", () => {
@@ -139,14 +137,12 @@ describe("Markdown reads", () => {
       path: "/docs/transitions/zoom-blur.md",
       via: "url",
     });
-    expect(markedRead("/llms.txt")).toMatchObject({
-      page: "/llms.txt",
-      via: "url",
-    });
-    expect(markedRead("/llms-full/transitions.txt")).toMatchObject({
-      page: "/llms-full/transitions.txt",
-      via: "url",
-    });
+    for (const path of ["/llms.txt", "/llms-full/transitions.txt"]) {
+      expect(markedRead(path)).toBeNull();
+      expect(call(path).headers.get("location")).toBe(
+        "https://remocn.dev/components",
+      );
+    }
   });
 
   test("HTML pages are not counted", () => {
@@ -163,10 +159,10 @@ describe("Markdown reads", () => {
       }),
     ).toBeNull();
     expect(
-      markedRead("/llms.txt", {
+      markedRead("/docs/transitions/zoom-blur.md", {
         "x-remocn-markdown-read": "page=/x&path=/x&via=accept",
       }),
-    ).toMatchObject({ page: "/llms.txt", via: "url" });
+    ).toMatchObject({ page: "/docs/transitions/zoom-blur", via: "url" });
   });
 
   test("a docs HTML response links its Markdown copy", () => {

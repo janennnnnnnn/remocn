@@ -17725,6 +17725,41 @@
         }
       ],
       "registryDependencies": []
+    },
+    {
+      "name": "orbit-node-pill",
+      "title": "Orbit Node Pill",
+      "description": "Configurable role portraits gather into a stable identity-preserving capsule with editable captions and paired fifteen-frame boundaries.",
+      "type": "registry:component",
+      "dependencies": ["remotion", "@remotion/transitions"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "orbit-node-pill/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/orbit-node-pill/index.tsx"
+        },
+        {
+          "path": "orbit-node-pill/timing.ts",
+          "type": "registry:component",
+          "target": "components/remocn/orbit-node-pill/timing.ts"
+        },
+        {
+          "path": "orbit-node-pill/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/orbit-node-pill/assets.ts"
+        },
+        {
+          "path": "orbit-node-pill/transition.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/orbit-node-pill/transition.tsx"
+        },
+        {
+          "path": "orbit-node-pill/nodes.ts",
+          "type": "registry:component",
+          "target": "components/remocn/orbit-node-pill/nodes.ts"
+        }
+      ]
     }
   ]
 }

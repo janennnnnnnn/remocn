@@ -1,4 +1,5 @@
 import type { Showcase } from "@/lib/showcases";
+import curatedComponents from "./curated-components.json";
 
 export const LIBRARY_NAME = "Motion Library";
 export const LIBRARY_DESCRIPTION = "我的可复用动效组件与完整视频作品。";
@@ -7,80 +8,15 @@ export type PersonalComponent = {
   name: string;
   title: string;
   description: string;
-  category: "Typography" | "Motion Graphics" | "Logo Stings" | "Transitions";
+  category: string;
+  customizationNote?: string;
   href: string;
   posterUrl?: string;
   published: boolean;
 };
 
-// Only finished, explicitly published work belongs in the public collection.
-export const PERSONAL_COMPONENTS: PersonalComponent[] = [
-  {
-    name: "paired-rotate-zoom",
-    title: "Paired Rotate Zoom",
-    description:
-      "旋转缩放：前后两幕沿同一方向旋转交接，可调整角度、缩放与模糊。",
-    category: "Transitions",
-    href: "/docs/transitions/paired-rotate-zoom",
-    published: true,
-  },
-  {
-    name: "paired-focus-pull",
-    title: "Paired Focus Pull",
-    description: "Focus Pull：前幕缩小模糊，后幕从 100% 放大到 200% 并清晰。",
-    category: "Transitions",
-    href: "/docs/transitions/paired-focus-pull",
-    published: true,
-  },
-  {
-    name: "paired-focus-push",
-    title: "Paired Focus Push",
-    description: "Focus Push：前幕放大模糊，后幕从 200% 缩小到 100% 并清晰。",
-    category: "Transitions",
-    href: "/docs/transitions/paired-focus-push",
-    published: true,
-  },
-  {
-    name: "character-blur-cycle",
-    title: "Character Blur Cycle",
-    description: "文字逐字显现、完整停留，再按固定随机顺序消失。",
-    category: "Typography",
-    href: "/docs/typography/character-blur-cycle",
-    published: true,
-  },
-  {
-    name: "soft-blue-background",
-    title: "Soft Blue Background",
-    description: "蓝色柔光背景独立完成显现、流动、模糊与退场。",
-    category: "Motion Graphics",
-    href: "/docs/motion-graphics/soft-blue-background",
-    published: true,
-  },
-  {
-    name: "logo-focus-cycle",
-    title: "Logo Focus Cycle",
-    description: "Logo 从模糊到清晰，居中停留，再放大模糊消失。",
-    category: "Logo Stings",
-    href: "/docs/logo-stings/logo-focus-cycle",
-    published: true,
-  },
-  {
-    name: "soft-focus-dissolve",
-    title: "Soft Focus Dissolve",
-    description: "文字场景交接到蓝色品牌场景的柔焦叠化，可用于任意两个场景。",
-    category: "Transitions",
-    href: "/docs/transitions/soft-focus-dissolve",
-    published: true,
-  },
-  {
-    name: "white-zoom-dissolve",
-    title: "White Zoom Dissolve",
-    description: "品牌场景放大、模糊并交接到白色下一幕的转场。",
-    category: "Transitions",
-    href: "/docs/transitions/white-zoom-dissolve",
-    published: true,
-  },
-];
+// Curated display catalog. Retained source files keep dependency imports and future reclassification safe.
+export const PERSONAL_COMPONENTS: PersonalComponent[] = curatedComponents;
 export const PERSONAL_SHOWCASES: (Showcase & { published: boolean })[] = [];
 export const PUBLISHED_COMPONENTS = PERSONAL_COMPONENTS.filter(
   (component) => component.published,
@@ -115,22 +51,62 @@ export const PERSONAL_CATEGORIES = [
   {
     slug: "typography",
     title: "Typography",
-    description: "完整生命周期的文字动效。",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "numbers",
+    title: "Numbers",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "ui-blocks",
+    title: "UI Blocks",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "product-scenes",
+    title: "Product Scenes",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "media",
+    title: "Media",
+    description: "按清单保留的组件，等待下一轮分类。",
   },
   {
     slug: "transitions",
     title: "Transitions",
-    description: "从前一幕到后一幕的完整交接，可用于任意场景。",
+    description: "保留全部转场。",
   },
   {
-    slug: "motion-graphics",
-    title: "Motion Graphics",
-    description: "由代码绘制的背景与几何动效。",
+    slug: "social",
+    title: "Social",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "effects",
+    title: "Effects",
+    description: "按清单保留的组件，等待下一轮分类。",
   },
   {
     slug: "logo-stings",
     title: "Logo Stings",
-    description: "Logo 的显现、停留、放大与完整退场。",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "camera",
+    title: "Camera",
+    description: "保留全部镜头组件。",
+  },
+  {
+    slug: "templates",
+    title: "Templates",
+    description: "按清单保留的组件，等待下一轮分类。",
+  },
+  {
+    slug: "motion-graphics",
+    title: "Motion Graphics",
+    description: "我的液态玻璃背景组件。",
   },
 ];
 export function isPublishedLibraryUrl(pathname: string): boolean {

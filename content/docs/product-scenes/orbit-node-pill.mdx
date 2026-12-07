@@ -1,0 +1,96 @@
+---
+title: Orbit Node Pill
+description: "轨道节点收拢成头像胶囊，两侧文案展开；可替换 Logo、图片与文案，首尾各 15f 成对衔接。"
+component: orbit-node-pill
+vibe: premium
+length: 138
+useWhen:
+  - "A product scene needs to turn a network of users or apps into a compact aligned group."
+  - "Brand and participant imagery must be replaceable without rewriting the animation."
+avoidWhen:
+  - "Only a cut between two existing scenes is needed; use `paired-focus-push`."
+askedAs:
+  - "avatars gather into a pill"
+  - "orbiting app logos become a group"
+  - "I want connected people to line up beside a headline"
+  - "a reusable team alignment story"
+  - "turn a network into an inline capsule"
+---
+
+<ComponentPreview name="orbit-node-pill" />
+
+## 为什么放在 Product Scenes
+
+这是“节点围绕 → 收拢胶囊 → 两侧文案展开”的完整产品叙事。Transitions 负责与前后镜头的交界，内部动作保留在本组件中。参考来自 Levo 原片约 18–21 秒；原片右上品牌标记、中心图标、外围图片是独立素材槽。
+
+## 默认帧坐标
+
+所有坐标为 30fps 基准帧；60fps 输出自动换算。默认总长 138f。
+
+| 局部帧 | 动作 |
+|---|---|
+| 0–15f | 从 200% 缩回 100%，由模糊到清晰并淡入 |
+| 15–45f | 中心 Logo 光球缩小至稳定，指定数量的人物节点出现，轨道旋转 |
+| 45–60f | 三个指定节点保持身份并收拢，其他节点退场；光球替换为加号 |
+| 57–65f | 胶囊背景出现，不拉伸人物头像 |
+| 63–75f | 左侧文案从胶囊后展开 |
+| 81–93f | 右侧文案通过遮罩露出，先露末尾再完整显示 |
+| 93–123f | 完整文案与胶囊停留 |
+| 123–138f | 从 100% 放大到 200%，模糊、淡出至透明 |
+
+Speed 只影响内部主体动作，首尾始终各 15f；Hold 只延长终态停留，退场自动后移。原片片段中没有完整退场，本模板的首尾包装属于可复用设计补充。
+
+## 前后转场必须成对
+
+默认 Focus Push：上一幕放大 + Blur + Fade 出场，下一幕从大到小、Blur 消失、Fade 入场。旋转模式中上一幕 0→+24°，下一幕 −24°→0°，保持同一旋转方向；逆时针模式反转符号。
+
+```tsx
+import { linkOrbitPillHandoff } from "@/components/remocn/orbit-node-pill/timing";
+const handoff = linkOrbitPillHandoff("rotate-clockwise");
+// handoff.exit 与 handoff.entrance 为同一配对方案，overlapFrames 为 15。
+```
+
+两个组件首尾各有 15f 槽位；真正拼合时共享同一段 15f，不应先等上一幕 15f 完成再播放下一幕 15f。把相应边界 Owner 切为 `transition` 后，使用外层 Transition 接管，避免重复模糊、缩放。旋转、Fade、Focus Push 均可选择；本组件内置规则不代表已为全库组件完成自动编排。
+
+
+### 两幕拼合示例（60fps）
+
+```tsx
+import { TransitionSeries, linearTiming } from "@remotion/transitions";
+import { OrbitNodePill } from "@/components/remocn/orbit-node-pill";
+import { orbitPillTransition } from "@/components/remocn/orbit-node-pill/transition";
+
+<TransitionSeries>
+  <TransitionSeries.Sequence durationInFrames={276}>
+    <OrbitNodePill exitOwner="transition" />
+  </TransitionSeries.Sequence>
+  <TransitionSeries.Transition
+    timing={linearTiming({ durationInFrames: 30 })}
+    presentation={orbitPillTransition({ kind: "focus-push" })}
+  />
+  <TransitionSeries.Sequence durationInFrames={276}>
+    <OrbitNodePill entranceOwner="transition" rightText="connected" />
+  </TransitionSeries.Sequence>
+</TransitionSeries>
+```
+
+这里 30 个输出帧 = 15f 基准帧，两段默认片长合计 552 输出帧减去 30 重叠帧，成片 522 帧。换输出 FPS 时按 `15 * fps / 30` 换算。每个 Sequence 的时长应与当前 Hold / Speed 计算结果一致。
+
+## 替换内容
+
+- Logo Src：默认使用指定 Figma 区域内独立的 MerchUp 矢量 Logo；中心和角标可分别覆盖 URL。角标保持固定位置，不跟着内容摄像机缩放。
+- Node Images：按节点顺序填图片 URL；空白使用 Figma 素材。默认前三张分别是 reseller、merchant、manager，不再包含额外 Logo／占位图标。
+- Selected IDs：决定哪些节点收拢到胶囊。默认 `reseller`、`merchant`、`manager`；保持节点 ID 稳定，不在收拢过程中换图。
+- Image Mode：Portrait 保留原头像裁切；Logo 使用 contain，不裁掉应用标记。
+- Left / Right Text：可以换中文、英文和长文案，整体按实际字宽居中，过长时等比缩小，不与胶囊重叠。
+- Show Plus / Show Orbit / Show Brand / Show Roles：可独立隐藏。
+
+代码中的 `nodes` 数组可提供完整 `{id, label, src, fit, crop, background}` 数据。默认素材嵌入 `assets.ts`，不依赖临时 Figma URL；渲染中除指定素材外均由代码绘制。
+
+<InstallBlock name="orbit-node-pill" />
+
+## 数量与角色
+
+默认仅显示 3 位人物：Reseller（绿色）、Merchant（橙色）、Manager（蓝色）。已移除原先两个额外图标节点。轨道阶段在头像下显示角色标签，收拢进紧凑胶囊后角色标签缩小保留，可用 Show Roles 关闭。
+
+Node Count 可设 1–8，实际数量不超过已配置图片；不会复制人物或生成占位图凑数。新增节点先在 Node Images 增加真实图片，再提高数量；第 4 个起默认 ID 为 `node-4`、`node-5`，通过 Selected IDs 选择是否收拢。Role Labels 与图片顺序一致，支持自定义文字。代码直接传 `nodes` 时可指定稳定 ID、角色名与 roleColor。

@@ -3,6 +3,7 @@
 // `bun run previews:build`) from the keys of registry/__index__.tsx.
 
 export const previewNames = [
+  "orbit-node-pill",
   "paired-rotate-zoom",
   "paired-focus-pull",
   "paired-focus-push",
