@@ -23,12 +23,12 @@ describe("storyboard classification", () => {
   });
   test("primary stages partition content without duplicates", () => {
     const groups = STORYBOARD_STAGES.map((s) => storyboardEntries(s.id, false));
-    expect(groups.map((g) => g.length)).toEqual([20, 4, 37, 19, 15]);
-    expect(new Set(groups.flat().map((c) => c.name)).size).toBe(95);
+    expect(groups.map((g) => g.length)).toEqual([21, 4, 39, 20, 16]);
+    expect(new Set(groups.flat().map((c) => c.name)).size).toBe(100);
   });
   test("shared tools and templates remain separately accessible", () => {
     expect(storyboardEntries("shared")).toHaveLength(114);
-    expect(storyboardEntries("templates")).toHaveLength(1);
+    expect(storyboardEntries("templates")).toHaveLength(2);
     for (const s of STORYBOARD_SECTIONS)
       expect(isPublishedLibraryUrl(`/docs/storyboard/${s.id}`)).toBe(true);
   });

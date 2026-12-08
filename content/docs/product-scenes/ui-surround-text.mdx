@@ -1,0 +1,34 @@
+---
+title: UI Surround Text
+description: "产品页面围绕中心标题，错峰旋转退开，第二句文字接替。"
+component: ui-surround-text
+vibe: clean
+length: 150
+useWhen:
+  - "Introduce MerchUp through a reusable branded motion scene."
+  - "Connect product storytelling with paired blur zoom boundaries."
+avoidWhen:
+  - "Detailed UI reading requires a longer static view."
+askedAs:
+  - "ui surround text"
+  - "MerchUp ui-surround-text scene"
+  - "reusable ui-surround-text animation"
+  - "product film ui surround text"
+  - "customizable ui-surround-text template"
+---
+
+<ComponentPreview name="ui-surround-text" />
+
+<InstallBlock name="ui-surround-text" />
+
+产品页面围绕中心标题，错峰旋转退开，第二句文字接替。
+
+以 30fps 为基准，默认 150f。0–15f 从 200% 缩小、模糊变清晰；末尾 15f 放大、模糊淡出。外部拼接时可分别设置 entranceOwner / exitOwner 为 transition。
+
+Hold 仅延长完成内容后的停留段，退出整体后移。文字和主色均可替换。此版将参考镜头改编为 MerchUp 原生代码组件，背景采用程序渐变，并非原片花卉素材。
+
+## 完整变化记录
+
+0–15f 配对入场；15–38f 四张 MerchUp 页面显现并环绕标题；38–55f 停留；55–82f 页面向两侧退开、模糊淡出，标题让位给问题句；82f 后问题句完整停留。默认 135–150f 配对退场，Hold 延长问题句停留。两句均直接复用 Typography / Centered Word Build。默认问题句为 Still switching tools?，可自行替换。
+
+页面群共享画面中心 (640,360) 的旋转原点，约 −9° → +9°，同时从 112% 缩至 100%；中心文字保持稳定。退场时沿径向展开并淡出，不是页面各自自转。此行为与 UI Grid Assemble 独立。

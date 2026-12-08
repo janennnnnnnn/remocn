@@ -1,0 +1,40 @@
+---
+title: Search Composer Zoom
+description: "C4D 冰蓝湖岸场景中的玻璃输入框，自动输入、镜头推近、光标点击发送。"
+component: search-composer-zoom
+vibe: clean
+length: 150
+useWhen:
+  - "Introduce MerchUp through a reusable branded motion scene."
+  - "Connect product storytelling with paired blur zoom boundaries."
+avoidWhen:
+  - "Detailed UI reading requires a longer static view."
+askedAs:
+  - "search composer zoom"
+  - "MerchUp search-composer-zoom scene"
+  - "reusable search-composer-zoom animation"
+  - "product film search composer zoom"
+  - "customizable search-composer-zoom template"
+---
+
+<ComponentPreview name="search-composer-zoom" />
+
+<InstallBlock name="search-composer-zoom" />
+
+C4D 冰蓝湖岸场景中的玻璃输入框，自动输入、镜头推近、光标点击发送。
+
+以 30fps 为基准，默认 150f。0–15f 从 200% 缩小、模糊变清晰；末尾 15f 放大、模糊淡出。外部拼接时可分别设置 entranceOwner / exitOwner 为 transition。
+
+Hold 仅延长完成内容后的停留段，退出整体后移。文字和主色均可替换。此版将参考镜头改编为 MerchUp 原生代码组件，背景使用独立生成的 C4D 风格冰蓝湖岸图，并非原片花卉素材。
+
+## 输入框与点击细节
+
+默认 44px 胶囊圆角，可调 24–48px。标题复用 Typography / Centered Word Build，输入复用 Typography / Typewriter（透明内嵌布局）。加号、麦克风、下拉箭头和发送箭头均为 SVG。鼠标尖端在 98f 到达发送按钮中心，98–110f 按压回弹，按钮变浅蓝并保持箭头；110–135f 镜头以发送按钮为原点推近。参考原片 f438–467，不使用完成勾号。标签和添加入口可分别隐藏。
+
+点击光效：98–104f 蓝紫光晕亮起，98–132f 渐变流光沿按钮外圈旋转，101–128f 扩散光环；120–138f 光效淡出。按钮内层同步渐变，箭头保持清晰。可通过「点击渐变流光」关闭，所有光效使用帧驱动，支持暂停与逐帧检查。
+
+## 背景
+
+默认 C4D 风格冰蓝湖岸：浅蓝天空、蓝色草地、白色岩石与镜面湖水。草地使用局部轻微风动，湖面通过动态位移产生波纹和倒影变化，并保留缓慢镜头推移；点击推近时景深略增强。背景风格可切回 soft-blue；支持通过图片 URL 替换自有背景。玻璃层与文字在场景模式使用浅色，提升可读性。此为生成背景贴图加代码局部变形、波纹和镜头运动，并非实时三维场景。「草地与湖面动态」开关可冻结背景。
+
+背景与输入框位于同一个镜头容器中，共享发送按钮中心的缩放原点、推近幅度与平移。草地、湖面局部动态在镜头内继续运行。

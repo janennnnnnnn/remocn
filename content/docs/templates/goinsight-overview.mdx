@@ -1,0 +1,45 @@
+---
+title: GoInsight · Overview
+description: 主标题逐词出现，中央渐变 Logo 胶囊展开为 GoInsight UI
+component: goinsight-overview
+length: 180
+vibe: data
+useWhen:
+  - "You need a transparent headline to dashboard shot with three glass metric cards."
+  - "You want a GoInsight UI reveal with an editable logo and paired 15-frame boundaries."
+avoidWhen:
+  - "You need a finished five-stage film rather than a two-shot prototype."
+askedAs:
+  - "GoInsight title to dashboard"
+  - "logo capsule becomes a product UI"
+  - "glass metric cards with drawn borders"
+  - "transparent fleet overview animation"
+  - "PAX terminal data showcase"
+---
+
+<ComponentPreview name="goinsight-overview" />
+
+<InstallBlock name="goinsight-overview" />
+
+**Fix｜展示解决方案 · 双镜头试作**。实际组合现有 **Centered Word Build** 和 **Inline Pill Takeover** 和 **Growth Line**，按自然字距展示完整主标题，再由中央 Logo 胶囊接管并展开成 UI。胶囊蓝、青、紫渐变光晕随帧流动，Logo 保持清晰。画面已删除副标题、角标和底部注释。背景已删除，组件本身透明；前景用三张玻璃卡提炼终端、型号和版本数，镜头及卡片保持分层透视。
+
+| 帧坐标 · 30fps | 分镜 |
+| --- | --- |
+| 0–15f | 200% 缩小、模糊转清晰的配对入场。 |
+| 15–52f | Centered Word Build 逐词构建主标题。 |
+| 52–75f | 主标题轻微放大、模糊淡出，中央 Logo 流光胶囊出现。 |
+| 75–105f | Inline Pill Takeover 将胶囊展开为 UI 面板。 |
+| 105–165f | Growth Line 趋势图绘制；前景指标卡分批入场并产生透视变化；Hold 只延长此停留段。 |
+| 165–180f | 放大模糊淡出，可衔接下一镜缩小并变清晰。 |
+
+右侧可修改主标题、Logo、主色、明细表、指标卡、镜头透视开关和停留帧数。默认 **180f / 30fps / 1280×720**。`entranceOwner` / `exitOwner` 选择 `transition` 时关闭对应内部过渡，避免重复叠加。其他帧率保持相同运动时间。
+
+```tsx
+import { GoInsightOverview } from "@/components/remocn/templates/goinsight-overview";
+
+<GoInsightOverview headline="Your fleet. One clear view." showTable={true} holdFrames={30} />
+```
+
+UI 来源于用户提供的 GoInsight Figma，数据为演示数据。此为视觉适配试作，尚非整片或已核对的逐帧复刻。
+
+玻璃指标卡使用终端、型号、版本的语义图标；不重复品牌字标。每张卡分开执行轮廓描边（0–18f）、玻璃底（5–18f）、图标分段描边（7f 起）、标题（12–23f）、数字（16–38f）。三张卡相隔 6f 入场，具体帧均相对各卡起点。

@@ -37,6 +37,30 @@ Config.overrideWebpackConfig((config) => ({
         process.cwd(),
         "registry/remocn/audit-core/index.tsx",
       ),
+      "@/components/remocn/centered-word-build$": path.join(
+        process.cwd(),
+        "registry/remocn/centered-word-build/index.tsx",
+      ),
+      "@/components/remocn/inline-pill-takeover$": path.join(
+        process.cwd(),
+        "registry/remocn/inline-pill-takeover/index.tsx",
+      ),
+      "@/lib/remocn/frame-rate$": path.join(
+        process.cwd(),
+        "registry/remocn/frame-rate/index.ts",
+      ),
+      "@/lib/remocn/glide$": path.join(
+        process.cwd(),
+        "registry/remocn/glide/index.ts",
+      ),
+      "@/lib/remocn/timeline$": path.join(
+        process.cwd(),
+        "registry/remocn/timeline/index.ts",
+      ),
+      "@/components/remocn/growth-line$": path.join(
+        process.cwd(),
+        "registry/remocn/growth-line/index.tsx",
+      ),
       "@": process.cwd(),
     },
   },

@@ -3,6 +3,7 @@
   "defaultOpen": true,
   "pages": [
     "index",
+    "search-composer-zoom",
     "search-reveal",
     "glass-code-block",
     "glass-code-walk",

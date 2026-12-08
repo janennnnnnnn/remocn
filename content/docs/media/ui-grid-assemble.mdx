@@ -1,0 +1,46 @@
+---
+title: UI Grid Assemble
+description: "MerchUp 页面从蓝色卡片显现，透视展开后收拢。"
+component: ui-grid-assemble
+vibe: clean
+length: 150
+useWhen:
+  - "Reveal several product pages in a floating perspective array."
+  - "Show MerchUp product breadth before a brand outro."
+avoidWhen:
+  - "A single page needs close reading."
+askedAs:
+  - "floating product page array"
+  - "MerchUp dashboard montage"
+  - "blue plates reveal UI"
+  - "perspective screenshot constellation"
+  - "pages converge to center"
+---
+
+<ComponentPreview name="ui-grid-assemble" />
+
+<InstallBlock name="ui-grid-assemble" />
+
+## 完整变化记录
+
+以 30fps 为时间基准，页面主体原始周期 120f（包含 Logo 的完整组件默认 150f）。复用 Grid Montage 的 floating 布局。
+
+| 帧坐标 | 动作 |
+| --- | --- |
+| 0–15f | 200% → 100%，模糊消失、淡入 |
+| 7–33f | 六张蓝色页面错峰显现 UI |
+| 33–60f | 透视镜头缓慢移动，页面保持前后层次 |
+| 60–90f | 停留；Hold 增减只调整此段长度 |
+| 90–105f | 页面收拢为中心蓝色卡片 |
+| 105–120f | 放大至 200%，模糊淡出 |
+
+数量支持 1–6。默认圆角 12px。入退场选择 transition 时，交由外部转场控制，避免重复叠加。
+
+页面以代码重建，保留官方标志和应用图标；导航、用户与终端标识均为模糊矩形。业务页面参考 Figma 175:12964 下的 Dashboard、App Management、Terminal、Devices、Transaction Report、Reseller Dashboard。参考视频棕色分组约源 f480–529；这里延长为独立可调组件。
+
+## Logo 衔接
+
+默认 150f：0–15f Logo 入场；15–30f Logo 展开并交给页面阵列；页面动画整体后移 15f；默认 105–120f 收拢并显现 Logo；120–135f Logo 停留；135–150f 放大模糊淡出。开头、结尾 Logo 可分别关闭，Logo URL 留空时使用官方 MerchUp。停留帧数仍只延长中段，所有后续节点同步后移。
+
+
+页面保持正向，不使用页面自转或整组旋转；保留镜头平移、展开与收拢回 Logo。

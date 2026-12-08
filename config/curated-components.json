@@ -1379,5 +1379,45 @@
     "category": "Product Scenes",
     "href": "/docs/product-scenes/orbit-node-pill",
     "published": true
+  },
+  {
+    "name": "goinsight-overview",
+    "title": "GoInsight · Overview",
+    "description": "Fix 双镜头试作：主标题逐词出现，中央 Logo 胶囊展开为 GoInsight UI，180f。",
+    "category": "Templates",
+    "href": "/docs/templates/goinsight-overview",
+    "published": true
+  },
+  {
+    "name": "ui-grid-assemble",
+    "title": "UI Grid Assemble",
+    "description": "MerchUp 页面浮动阵列：蓝色占位显现、透视展开、中心收拢。",
+    "category": "Media",
+    "href": "/docs/media/ui-grid-assemble",
+    "published": true
+  },
+  {
+    "name": "ui-surround-text",
+    "title": "UI Surround Text",
+    "description": "MerchUp UI Surround Text",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/ui-surround-text",
+    "published": true
+  },
+  {
+    "name": "search-composer-zoom",
+    "title": "Search Composer Zoom",
+    "description": "MerchUp Search Composer Zoom",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/search-composer-zoom",
+    "published": true
+  },
+  {
+    "name": "brand-resolve-outro",
+    "title": "Brand Resolve Outro",
+    "description": "MerchUp Brand Resolve Outro",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/brand-resolve-outro",
+    "published": true
   }
 ]

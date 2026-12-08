@@ -12,6 +12,7 @@ import type { GradientParams } from "@/lib/remocn/gsh/gradient-engine";
 import { GshGround } from "@/lib/remocn/gsh/gsh-ground";
 import type { GshPresetId } from "@/lib/remocn/gsh/presets";
 import { type Timing, useTimeline } from "@/lib/remocn/timeline";
+import { floatingGridPose } from "./floating";
 import {
   type GridMontageElementId,
   gridMontageBeat,
@@ -956,6 +957,12 @@ function Grain({ opacity }: { opacity: number }) {
 }
 
 export interface GridMontageProps {
+  /** Floating page arrangement; the existing montage stays the default. */
+  layout?: "montage" | "floating";
+  floatingCount?: number;
+  floatingHold?: number;
+  cameraStrength?: number;
+  rotationStrength?: number;
   scenes?: React.ReactNode[];
   images?: string[];
   beat?: number;
@@ -1101,6 +1108,24 @@ export function GridMontage(props: GridMontageProps) {
     durationInFrames * speed,
     timing,
   );
+  if (props.layout === "floating") {
+    return (
+      <FloatingGridBody
+        scenes={scenes}
+        images={images}
+        frame={frame}
+        width={W}
+        height={H}
+        count={props.floatingCount ?? 6}
+        holdFrames={props.floatingHold ?? 30}
+        cameraStrength={props.cameraStrength ?? 1}
+        rotationStrength={props.rotationStrength ?? 1}
+        radius={radius}
+        accent={accent}
+        background={background}
+      />
+    );
+  }
   const u = H / 720;
   const b = gridMontageBeat(props.beat);
   const lightStage = theme === "light";
@@ -1451,6 +1476,128 @@ export function GridMontage(props: GridMontageProps) {
       )}
       <ScaleLayer scale={scale}>{body}</ScaleLayer>
       {grain ? <Grain opacity={theme === "light" ? 0.04 : 0.055} /> : null}
+    </AbsoluteFill>
+  );
+}
+
+function FloatingGridBody({
+  scenes,
+  images,
+  frame,
+  width,
+  height,
+  count,
+  holdFrames,
+  cameraStrength,
+  rotationStrength,
+  radius,
+  accent,
+  background,
+}: {
+  scenes?: React.ReactNode[];
+  images?: string[];
+  frame: number;
+  width: number;
+  height: number;
+  count: number;
+  holdFrames: number;
+  cameraStrength: number;
+  rotationStrength: number;
+  radius: number;
+  accent: string;
+  background?: string;
+}) {
+  const total = Math.max(
+    1,
+    Math.min(6, Math.round(count), scenes?.length ?? images?.length ?? 1),
+  );
+  const factor = Math.min(width / 1280, height / 720),
+    camera = floatingGridPose(
+      frame,
+      0,
+      total,
+      holdFrames,
+      cameraStrength,
+      rotationStrength,
+    );
+  return (
+    <AbsoluteFill
+      style={{
+        background:
+          background === "transparent" ? undefined : (background ?? "#fff"),
+        overflow: "hidden",
+      }}
+    >
+      <div
+        style={{
+          position: "absolute",
+          left: (width - 1280 * factor) / 2,
+          top: (height - 720 * factor) / 2,
+          width: 1280,
+          height: 720,
+          transform: `scale(${factor})`,
+          transformOrigin: "0 0",
+          perspective: 1800,
+        }}
+      >
+        <div
+          data-floating-grid
+          style={{
+            position: "absolute",
+            inset: 0,
+            transformStyle: "preserve-3d",
+            transformOrigin: "640px 360px",
+            transform: `translate(${camera.cameraX}px,${camera.cameraY}px) rotateX(${camera.cameraPitch}deg) rotateY(${camera.cameraYaw}deg) rotateZ(${camera.cameraRoll}deg)`,
+          }}
+        >
+          {Array.from({ length: total }, (_, i) => {
+            const p = floatingGridPose(
+              frame,
+              i,
+              total,
+              holdFrames,
+              cameraStrength,
+              rotationStrength,
+            );
+            return (
+              <div
+                data-grid-page={i}
+                key={i}
+                style={{
+                  position: "absolute",
+                  left: p.x,
+                  top: p.y,
+                  width: p.w,
+                  height: p.h,
+                  overflow: "hidden",
+                  borderRadius: radius,
+                  background: `linear-gradient(135deg,#a6c9ff,${accent}66)`,
+                  opacity: p.opacity,
+                  transform: `translateZ(${p.z}px) rotateX(${p.tiltX}deg) rotateY(${p.tiltY}deg) rotateZ(${p.rotation}deg)`,
+                  filter: `blur(${p.blur}px)`,
+                  boxShadow: `0 5px 18px rgba(40,90,145,${0.1 * (1 - p.collapse)}),0 0 0 .6px #d3e5fc`,
+                }}
+              >
+                <div
+                  data-grid-page-content
+                  style={{
+                    position: "absolute",
+                    left: 0,
+                    top: 0,
+                    width,
+                    height,
+                    transform: `scale(${p.w / width})`,
+                    transformOrigin: "0 0",
+                    opacity: p.reveal,
+                  }}
+                >
+                  {scenes?.[i] ?? <ImageScene src={images?.[i] ?? ""} />}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
     </AbsoluteFill>
   );
 }

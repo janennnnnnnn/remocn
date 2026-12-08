@@ -3,6 +3,7 @@
   "defaultOpen": false,
   "pages": [
     "index",
+    "ui-surround-text",
     "---Web app---",
     "bento-build",
     "browser-extension",

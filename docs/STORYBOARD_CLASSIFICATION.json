@@ -1718,5 +1718,55 @@
     "primaryStage": "payoff",
     "suitableStages": ["payoff", "fix"],
     "classificationStatus": "recommendation"
+  },
+  {
+    "name": "goinsight-overview",
+    "title": "GoInsight · Overview",
+    "category": "Templates",
+    "href": "/docs/templates/goinsight-overview",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "single-shot-prototype"
+  },
+  {
+    "name": "ui-grid-assemble",
+    "title": "UI Grid Assemble",
+    "category": "Media",
+    "href": "/docs/media/ui-grid-assemble",
+    "role": "content",
+    "primaryStage": "payoff",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "ui-surround-text",
+    "title": "UI Surround Text",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/ui-surround-text",
+    "role": "content",
+    "primaryStage": "hook",
+    "suitableStages": ["hook", "problem"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "search-composer-zoom",
+    "title": "Search Composer Zoom",
+    "category": "UI Blocks",
+    "href": "/docs/ui-blocks/search-composer-zoom",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "brand-resolve-outro",
+    "title": "Brand Resolve Outro",
+    "category": "Logo Stings",
+    "href": "/docs/logo-stings/brand-resolve-outro",
+    "role": "content",
+    "primaryStage": "logo-cta",
+    "suitableStages": ["payoff", "logo-cta"],
+    "classificationStatus": "recommendation"
   }
 ]

@@ -15652,6 +15652,11 @@
           "path": "registry/remocn/grid-montage/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/grid-montage/timeline.ts"
+        },
+        {
+          "path": "registry/remocn/grid-montage/floating.ts",
+          "type": "registry:component",
+          "target": "components/remocn/grid-montage/floating.ts"
         }
       ],
       "type": "registry:component"
@@ -17757,6 +17762,117 @@
           "path": "registry/remocn/orbit-node-pill/nodes.ts",
           "type": "registry:component",
           "target": "components/remocn/orbit-node-pill/nodes.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "ui-grid-assemble",
+      "title": "UI Grid Assemble",
+      "description": "MerchUp pages reveal in a floating perspective array and converge to center.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/grid-montage", "@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/ui-grid-assemble/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/ui-grid-assemble/index.tsx"
+        },
+        {
+          "path": "registry/remocn/ui-grid-assemble/pages.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/ui-grid-assemble/pages.tsx"
+        },
+        {
+          "path": "registry/remocn/ui-grid-assemble/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/ui-grid-assemble/assets.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "ui-surround-text",
+      "title": "UI Surround Text",
+      "description": "MerchUp UI Surround Text with paired 15-frame boundaries.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/frame-rate",
+        "@remocn/ui-grid-assemble",
+        "@remocn/centered-word-build"
+      ],
+      "files": [
+        {
+          "path": "registry/remocn/ui-surround-text/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/ui-surround-text/index.tsx"
+        },
+        {
+          "path": "registry/remocn/ui-surround-text/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/ui-surround-text/motion.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "search-composer-zoom",
+      "title": "Search Composer Zoom",
+      "description": "MerchUp Search Composer Zoom with paired 15-frame boundaries.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/frame-rate",
+        "@remocn/ui-grid-assemble",
+        "@remocn/ui-surround-text",
+        "@remocn/typewriter",
+        "@remocn/centered-word-build"
+      ],
+      "files": [
+        {
+          "path": "registry/remocn/search-composer-zoom/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/search-composer-zoom/index.tsx"
+        },
+        {
+          "path": "registry/remocn/search-composer-zoom/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/search-composer-zoom/assets.ts"
+        },
+        {
+          "path": "registry/remocn/search-composer-zoom/background.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/search-composer-zoom/background.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "brand-resolve-outro",
+      "title": "Brand Resolve Outro",
+      "description": "MerchUp Brand Resolve Outro with paired 15-frame boundaries.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/frame-rate",
+        "@remocn/ui-grid-assemble",
+        "@remocn/centered-word-build",
+        "@remocn/ui-surround-text",
+        "@remocn/search-composer-zoom"
+      ],
+      "files": [
+        {
+          "path": "registry/remocn/brand-resolve-outro/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/brand-resolve-outro/index.tsx"
+        },
+        {
+          "path": "registry/remocn/brand-resolve-outro/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/brand-resolve-outro/motion.ts"
+        },
+        {
+          "path": "registry/remocn/brand-resolve-outro/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/brand-resolve-outro/assets.ts"
         }
       ],
       "type": "registry:component"
@@ -20570,6 +20686,40 @@
           "path": "registry/remocn-templates/fomo-limit-orders/ui.tsx",
           "type": "registry:component",
           "target": "components/remocn/templates/fomo-limit-orders/ui.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "goinsight-overview",
+      "title": "GoInsight · Overview",
+      "description": "A transparent 180-frame title-to-UI shot with three foreground glass metrics and camera perspective, composed from Centered Word Build, Inline Pill Takeover and Growth Line.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/centered-word-build",
+        "@remocn/inline-pill-takeover",
+        "@remocn/growth-line"
+      ],
+      "files": [
+        {
+          "path": "registry/remocn-templates/goinsight-overview/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/index.tsx"
+        },
+        {
+          "path": "registry/remocn-templates/goinsight-overview/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/motion.ts"
+        },
+        {
+          "path": "registry/remocn-templates/goinsight-overview/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/assets.ts"
+        },
+        {
+          "path": "registry/remocn-templates/goinsight-overview/glass-metrics.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/glass-metrics.tsx"
         }
       ],
       "type": "registry:component"

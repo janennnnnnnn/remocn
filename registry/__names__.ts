@@ -3,6 +3,7 @@
 // `bun run previews:build`) from the keys of registry/__index__.tsx.
 
 export const previewNames = [
+  "goinsight-overview",
   "orbit-node-pill",
   "paired-rotate-zoom",
   "paired-focus-pull",
@@ -930,5 +931,9 @@ export const previewNames = [
   "scan-fix",
   "token-tags",
   "layout-guides",
+  "ui-grid-assemble",
+  "ui-surround-text",
+  "search-composer-zoom",
+  "brand-resolve-outro",
   "design-audit",
 ] as const;

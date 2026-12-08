@@ -8,6 +8,8 @@ import { type TypewriterElementId, typewriterTimeline } from "./timeline";
 
 export interface TypewriterProps {
   text: string;
+  /** Inline transparent layout for embedding in UI fields. */
+  layout?: "center" | "inline";
   cursor?: boolean;
   charsPerSecond?: number;
   speed?: number;
@@ -26,6 +28,7 @@ export interface TypewriterProps {
 export function Typewriter(props: TypewriterProps) {
   const {
     text,
+    layout = "center",
     cursor = true,
     speed = 1,
     fontSize = 48,
@@ -60,12 +63,12 @@ export function Typewriter(props: TypewriterProps) {
   return (
     <div
       style={{
-        position: "absolute",
-        inset: 0,
-        display: "flex",
+        position: layout === "inline" ? "relative" : "absolute",
+        inset: layout === "inline" ? undefined : 0,
+        display: layout === "inline" ? "inline-flex" : "flex",
         alignItems: "center",
         justifyContent: "center",
-        background: "white",
+        background: layout === "inline" ? "transparent" : "white",
       }}
     >
       <span

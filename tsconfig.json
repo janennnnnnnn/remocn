@@ -188,6 +188,33 @@
       ],
       "@/components/remocn/radial-burst": [
         "./registry/remocn/radial-burst/index.tsx"
+      ],
+      "@/components/remocn/centered-word-build": [
+        "./registry/remocn/centered-word-build/index.tsx"
+      ],
+      "@/components/remocn/inline-pill-takeover": [
+        "./registry/remocn/inline-pill-takeover/index.tsx"
+      ],
+      "@/components/remocn/growth-line": [
+        "./registry/remocn/growth-line/index.tsx"
+      ],
+      "@/components/remocn/grid-montage": [
+        "./registry/remocn/grid-montage/index.tsx"
+      ],
+      "@/components/remocn/grid-montage/*": [
+        "./registry/remocn/grid-montage/*"
+      ],
+      "@/components/remocn/ui-grid-assemble/*": [
+        "./registry/remocn/ui-grid-assemble/*"
+      ],
+      "@/components/remocn/ui-surround-text/*": [
+        "./registry/remocn/ui-surround-text/*"
+      ],
+      "@/components/remocn/typewriter": [
+        "./registry/remocn/typewriter/index.tsx"
+      ],
+      "@/components/remocn/search-composer-zoom/*": [
+        "./registry/remocn/search-composer-zoom/*"
       ]
     }
   },

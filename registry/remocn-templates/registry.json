@@ -350,6 +350,40 @@
         }
       ],
       "registryDependencies": ["@remocn/glide"]
+    },
+    {
+      "name": "goinsight-overview",
+      "title": "GoInsight \u00b7 Overview",
+      "type": "registry:component",
+      "description": "A transparent 180-frame title-to-UI shot with three foreground glass metrics and camera perspective, composed from Centered Word Build, Inline Pill Takeover and Growth Line.",
+      "dependencies": ["remotion"],
+      "files": [
+        {
+          "path": "goinsight-overview/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/index.tsx"
+        },
+        {
+          "path": "goinsight-overview/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/motion.ts"
+        },
+        {
+          "path": "goinsight-overview/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/assets.ts"
+        },
+        {
+          "path": "goinsight-overview/glass-metrics.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/templates/goinsight-overview/glass-metrics.tsx"
+        }
+      ],
+      "registryDependencies": [
+        "@remocn/centered-word-build",
+        "@remocn/inline-pill-takeover",
+        "@remocn/growth-line"
+      ]
     }
   ]
 }

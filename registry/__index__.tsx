@@ -12,6 +12,16 @@ export interface RegistryEntry {
 }
 
 const registry: Record<string, RegistryEntry> = {
+  "goinsight-overview": {
+    load: () =>
+      import("@/registry/remocn-templates/goinsight-overview").then((m) => ({
+        default: m.GoInsightOverview,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn-templates/goinsight-overview/config").then(
+        (m) => m.config,
+      ),
+  },
   "orbit-node-pill": {
     load: () =>
       import("@/registry/remocn/orbit-node-pill").then((m) => ({
@@ -9199,6 +9209,42 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/layout-guides/config").then(
         (m) => m.layoutGuidesConfig,
+      ),
+  },
+  "ui-grid-assemble": {
+    load: () =>
+      import("@/registry/remocn/ui-grid-assemble").then((m) => ({
+        default: m.UIGridAssemble,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/ui-grid-assemble/config").then((m) => m.config),
+  },
+  "ui-surround-text": {
+    load: () =>
+      import("@/registry/remocn/ui-surround-text").then((m) => ({
+        default: m.UISurroundText,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/ui-surround-text/config").then((m) => m.config),
+  },
+  "search-composer-zoom": {
+    load: () =>
+      import("@/registry/remocn/search-composer-zoom").then((m) => ({
+        default: m.SearchComposerZoom,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/search-composer-zoom/config").then(
+        (m) => m.config,
+      ),
+  },
+  "brand-resolve-outro": {
+    load: () =>
+      import("@/registry/remocn/brand-resolve-outro").then((m) => ({
+        default: m.BrandResolveOutro,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/brand-resolve-outro/config").then(
+        (m) => m.config,
       ),
   },
   "design-audit": {

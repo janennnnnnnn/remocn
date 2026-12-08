@@ -1,0 +1,5 @@
+GoInsight logo: user-provided Figma file eg1lC3lbgXzvihdAeKtc8h, node 3937:16291. Unmodified PNG export, also embedded in the installable component.
+UI structure: frame 3937:13852, model/version distribution and terminal details. Adapted as code for a motion graphic, with illustrative data.
+Reference: https://www.youtube.com/watch?v=aSte18D2_YE . Full playback was unavailable in this session. The creator's 3.2032-second preview at https://zelios.agency/wp-content/uploads/2025/06/preview-neuroflow1.mp4 was inspected; it does not establish all shot timings. This is an adapted single-shot prototype, not a frame-exact recreation.
+
+Glass metric material reference: user-provided Figma Oa6n6Ym5ZUZeCiYu4vD69f node 90:11334 (Liquid Glass/Role pill/Merchant). Applied material only, retaining GoInsight metric icons/content. Fill stops white .85 / white .12 / #72d6f1 .5; edge #79b4e8 / white .12 / #008bf8; radius 40; shadow 0 14 34 -6 #030a2447; blur 8. Native Figma GLASS refraction .9, depth 16, light -45°/.8 and dispersion .4 are approximated in CSS with layered specular/rim highlights. No avatar copied.

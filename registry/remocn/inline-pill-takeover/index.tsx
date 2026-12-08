@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { Easing, interpolate } from "remotion";
 import { useSceneConfig, useSceneFrame } from "@/lib/remocn/frame-rate";
 import { useGlide } from "@/lib/remocn/glide";
@@ -12,6 +13,15 @@ import {
 export interface InlinePillTakeoverProps {
   before: string;
   insert: string;
+  /** Optional brand mark in the pill; plain-text previews keep their current behavior. */
+  insertNode?: ReactNode;
+  /** Frame-driven blue/cyan/violet halo for a brand tag. */
+  glow?: boolean;
+  /** Optional UI revealed as the pill expands into a panel. */
+  content?: ReactNode;
+  contentWidth?: number;
+  contentHeight?: number;
+  contentRadius?: number;
   after: string;
   fontSize?: number;
   color?: string;
@@ -126,6 +136,84 @@ export function InlinePillTakeover(props: InlinePillTakeoverProps) {
   const animatedPillWidth = revealedPillWidth * pillWidthGrow;
   const animatedPillHeight = revealedPillHeight * pillHeightGrow;
 
+  if (props.content) {
+    const panelWidth =
+      animatedPillWidth +
+      ((props.contentWidth ?? 1000) - animatedPillWidth) * pillGrowProgress;
+    const panelHeight =
+      animatedPillHeight +
+      ((props.contentHeight ?? 560) - animatedPillHeight) * pillGrowProgress;
+    const contentIn = Math.max(
+      0,
+      Math.min(1, (pillGrowProgress - 0.24) / 0.55),
+    );
+    return (
+      <>
+        {props.glow && (
+          <div
+            data-pill-takeover-glow
+            style={{
+              position: "absolute",
+              left: "50%",
+              top: "50%",
+              width: panelWidth + 10,
+              height: panelHeight + 10,
+              transform: "translate(-50%,-50%)",
+              borderRadius: panelHeight / 2,
+              background: `conic-gradient(from ${frame * 4}deg,#4285f4,#a78bfa,#8ab4f8,#59d9d0,#4285f4)`,
+              filter: "blur(16px)",
+              opacity: 0.8 * expand * (1 - pillGrowProgress),
+            }}
+          />
+        )}
+        <div
+          data-pill-takeover-panel
+          style={{
+            position: "absolute",
+            left: "50%",
+            top: "50%",
+            width: panelWidth,
+            height: panelHeight,
+            transform: "translate(-50%,-50%)",
+            borderRadius:
+              panelHeight / 2 +
+              ((props.contentRadius ?? 16) - panelHeight / 2) *
+                pillGrowProgress,
+            background: pillColor,
+            overflow: "hidden",
+            boxShadow: "0 24px 90px #0006",
+            border: "1px solid #a3c9ff55",
+          }}
+        >
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              opacity: (1 - Math.min(1, pillGrowProgress * 4)) * expand,
+            }}
+          >
+            {props.insertNode ?? insert}
+          </div>
+          <div
+            data-pill-takeover-content
+            style={{
+              position: "absolute",
+              left: 0,
+              top: 0,
+              width: props.contentWidth ?? 1000,
+              height: props.contentHeight ?? 560,
+              opacity: contentIn,
+            }}
+          >
+            {props.content}
+          </div>
+        </div>
+      </>
+    );
+  }
   return (
     <div
       className={className}
