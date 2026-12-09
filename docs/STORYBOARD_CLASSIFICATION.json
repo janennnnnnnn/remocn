@@ -1768,5 +1768,45 @@
     "primaryStage": "logo-cta",
     "suitableStages": ["payoff", "logo-cta"],
     "classificationStatus": "recommendation"
+  },
+  {
+    "name": "lead-avatar-rail",
+    "title": "Lead Avatar Rail",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/lead-avatar-rail",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "crm-contact-stack",
+    "title": "CRM Contact Stack",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/crm-contact-stack",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "insight-orbit-network",
+    "title": "Insight Orbit Network",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/insight-orbit-network",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
+  },
+  {
+    "name": "insight-answer-card",
+    "title": "Insight Answer Card",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/insight-answer-card",
+    "role": "content",
+    "primaryStage": "fix",
+    "suitableStages": ["fix", "payoff"],
+    "classificationStatus": "recommendation"
   }
 ]

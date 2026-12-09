@@ -1,0 +1,53 @@
+---
+title: Insight Orbit Network
+description: "中心人像与 3D / 面性业务 Icon 组成白色球体轨道网络。"
+component: insight-orbit-network
+vibe: clean
+length: 180
+useWhen:
+  - "Show a product as the central view of several business domains."
+  - "Connect a brand logo with configurable business icons on orbital paths."
+avoidWhen:
+  - "Exact numbers or detailed operational status must be read."
+  - "A process needs directional steps rather than orbital relationships."
+askedAs:
+  - "logo orbit network"
+  - "GoInsight business icon orbits"
+  - "glass nodes around a brand logo"
+  - "illuminated rings with configurable icon count"
+  - "NeuraFlow A04 orbit scene"
+  - "central logo with terminal application traffic icons"
+---
+
+<ComponentPreview name="insight-orbit-network" />
+
+<InstallBlock name="insight-orbit-network" />
+
+A04：中心默认人像（`logoSrc` 可换），外围默认六枚 3D Icon（computer / mobile / chart / shield / rocket / target，来自 [3dicons.co](https://3dicons.co/) CC0）；清空 `nodeImages` 对应项时回退面性 Icon。节点绕中心较快环绕，Icon 保持正向。球体为不透明软白材质（无 backdrop 玻璃），轨道与流光由代码绘制。默认背景为 MerchUp 风白→浅蓝软渐变。
+
+## 完整变化记录
+
+30fps，默认 180f。构图为全景轨道网络，Logo 是前后镜头衔接锚点。
+
+| 帧坐标 | 动作 |
+| --- | --- |
+| 0–15f | 200% → 100%，模糊淡入 |
+| 12–50f | Logo 变清晰，轨道描出，节点错峰展开 |
+| 50–150f | 节点环绕、轨道流光移动；Hold 延长此段 |
+| 150–160f | 外围节点收拢进中心，中心一起缩小、略糊，融成一团 |
+| 160–165f | 融合后的整体一起淡出 |
+| 165–180f | 整幅画面放大、模糊淡出 |
+
+节点数量支持 1–8。`nodeImages` 优先；空项用 `nodeIcons`（terminal / apps / traffic / status / models / analytics）。`logoSrc` 留空用内置头像。`logoLayout: stack` 时上下排布，可用 `logoCaption`。默认 `orbitSpeed` 1.35。
+
+在外部拼接时可将 entranceOwner / exitOwner 设为 transition，让共享转场接管前后 15f。调节 orbitSpeed 只改变环绕与流光速度，不压缩入退场；设为 0 可冻结节点与流光。
+
+## 来源与分类
+
+参考 [NeuraFlow 原片](https://www.youtube.com/watch?v=aSte18D2_YE) 的轨道镜头，约源片 8 秒、按 30fps 换算为 240f 附近的代表画面；不是精确剪辑点。本组件是 GoInsight 改编，图标表示业务领域，不表示实时同步、AI 或具体指标结果。
+
+组件类型：Product Scenes。视频五阶段：Fix，兼用于 Payoff。Logo 为用户提供的 Figma 3937:16291 原色 PNG；图标为原生 SVG。
+
+## 场景与 Logo 透明处理
+
+独立 OrbitBackdrop 默认为白→浅蓝软渐变（可开轻微漂移）；`backgroundSrc` 可换任意静帧背景图。中心与节点球体是不透明软白（渐变 + 阴影），不再用半透明毛玻璃。中心图默认圆形裁切人像；`nodeImages` 可换成自家 3D / 产品图。

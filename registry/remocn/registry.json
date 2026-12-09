@@ -31,7 +31,7 @@
       "name": "per-character-rise",
       "type": "registry:component",
       "title": "Per Character Rise",
-      "description": "Letters slide up from below with no blur \u2014 crisp, deliberate, kinetic.",
+      "description": "Letters slide up from below with no blur — crisp, deliberate, kinetic.",
       "dependencies": ["remotion"],
       "files": [
         {
@@ -282,7 +282,7 @@
       "name": "word-stream",
       "type": "registry:component",
       "title": "Word Stream",
-      "description": "Voiceover-paced phrases that build word by word \u2014 the next word looms as a blurred ghost before it resolves, then the phrase cuts away.",
+      "description": "Voiceover-paced phrases that build word by word — the next word looms as a blurred ghost before it resolves, then the phrase cuts away.",
       "dependencies": ["remotion"],
       "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
       "files": [
@@ -835,7 +835,7 @@
       "name": "stretch-in",
       "type": "registry:component",
       "title": "Stretch In",
-      "description": "Letters fly in from off-canvas and smear horizontally on the way \u2014 a vertex-lag deformation, not a scale.",
+      "description": "Letters fly in from off-canvas and smear horizontally on the way — a vertex-lag deformation, not a scale.",
       "dependencies": ["remotion", "opentype.js"],
       "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
       "files": [
@@ -2201,7 +2201,7 @@
       "name": "value-swap",
       "type": "registry:component",
       "title": "Value Swap",
-      "description": "Swaps a value in place with a vertical slide \u2014 the old value exits up as the new one enters from below while an invisible sizer keeps the width stable.",
+      "description": "Swaps a value in place with a vertical slide — the old value exits up as the new one enters from below while an invisible sizer keeps the width stable.",
       "dependencies": ["remotion"],
       "files": [
         {
@@ -2575,7 +2575,7 @@
       "name": "x-follow-card",
       "type": "registry:component",
       "title": "X Follow Card",
-      "description": "Animated X profile follow card \u2014 spring bounce-in, staggered blur-in, a synthetic cursor that clicks Follow and flips it to Following. Light/dark, horizontal or vertical.",
+      "description": "Animated X profile follow card — spring bounce-in, staggered blur-in, a synthetic cursor that clicks Follow and flips it to Following. Light/dark, horizontal or vertical.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/cursor",
@@ -2600,7 +2600,7 @@
       "name": "x-followers-overview",
       "type": "registry:component",
       "title": "X Followers Overview",
-      "description": "X follow notifications cycle through as 3D flipping text \u2014 '<name> followed you \u00b7 7h' \u2014 then the total follower count pops in with a confetti burst. Hardcoded sample list (X API ready). Light/dark, horizontal or vertical.",
+      "description": "X follow notifications cycle through as 3D flipping text — '<name> followed you · 7h' — then the total follower count pops in with a confetti burst. Hardcoded sample list (X API ready). Light/dark, horizontal or vertical.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/confetti",
@@ -2625,7 +2625,7 @@
       "name": "claude-chat",
       "type": "registry:component",
       "title": "Claude Chat",
-      "description": "Animated Claude chat input \u2014 types a prompt character-by-character and the waveform button morphs into a terracotta send button the moment text appears. Warm light/dark themes.",
+      "description": "Animated Claude chat input — types a prompt character-by-character and the waveform button morphs into a terracotta send button the moment text appears. Warm light/dark themes.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/caret",
@@ -2651,7 +2651,7 @@
       "name": "chat-gpt",
       "type": "registry:component",
       "title": "ChatGPT",
-      "description": "Animated ChatGPT composer \u2014 types a prompt into the pill input, the blue voice button morphs into a send button, and the suggestion chips fade out. Light/dark themes.",
+      "description": "Animated ChatGPT composer — types a prompt into the pill input, the blue voice button morphs into a send button, and the suggestion chips fade out. Light/dark themes.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/caret",
@@ -2677,7 +2677,7 @@
       "name": "v0",
       "type": "registry:component",
       "title": "v0",
-      "description": "Animated Vercel v0 composer \u2014 types a prompt into the dark textarea and the mic button morphs into a send button. Dark/light themes.",
+      "description": "Animated Vercel v0 composer — types a prompt into the dark textarea and the mic button morphs into a send button. Dark/light themes.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/caret",
@@ -2703,7 +2703,7 @@
       "name": "claude-code",
       "type": "registry:component",
       "title": "Claude Code",
-      "description": "Animated Claude Code CLI welcome screen \u2014 terminal window with a dashed welcome box, recent activity and what's new panels, and a prompt line that types a command with a block cursor. Dark/light themes.",
+      "description": "Animated Claude Code CLI welcome screen — terminal window with a dashed welcome box, recent activity and what's new panels, and a prompt line that types a command with a block cursor. Dark/light themes.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/caret",
@@ -2729,7 +2729,7 @@
       "name": "opencode",
       "type": "registry:component",
       "title": "OpenCode",
-      "description": "Animated OpenCode TUI welcome screen \u2014 two-tone wordmark, an input box with a blue accent bar that types a query, a model status line, and command hints. Dark/light themes.",
+      "description": "Animated OpenCode TUI welcome screen — two-tone wordmark, an input box with a blue accent bar that types a query, a model status line, and command hints. Dark/light themes.",
       "dependencies": ["remotion", "@remotion/google-fonts"],
       "registryDependencies": [
         "@remocn/caret",
@@ -2795,7 +2795,7 @@
       "name": "confetti",
       "type": "registry:component",
       "title": "Confetti",
-      "description": "Deterministic confetti burst for Remotion \u2014 seeded particles with gravity, spin, and flutter so every render is identical. Fire it on any frame as a celebratory overlay.",
+      "description": "Deterministic confetti burst for Remotion — seeded particles with gravity, spin, and flutter so every render is identical. Fire it on any frame as a celebratory overlay.",
       "dependencies": ["remotion"],
       "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
       "files": [
@@ -3207,7 +3207,7 @@
       "name": "shader-caustics",
       "type": "registry:component",
       "title": "Shader Caustics",
-      "description": "A field of refracted light \u2014 the bright filaments light makes through a rippling surface.",
+      "description": "A field of refracted light — the bright filaments light makes through a rippling surface.",
       "dependencies": ["remotion"],
       "registryDependencies": ["@remocn/frame-rate"],
       "files": [
@@ -3222,7 +3222,7 @@
       "name": "shader-gem-smoke",
       "type": "registry:component",
       "title": "Shader Gem Smoke",
-      "description": "Paper's Gem Smoke shader driven by the frame \u2014 smoke flowing behind and inside a glassy logo.",
+      "description": "Paper's Gem Smoke shader driven by the frame — smoke flowing behind and inside a glassy logo.",
       "dependencies": ["@paper-design/shaders-react"],
       "registryDependencies": ["@remocn/frame-rate"],
       "files": [
@@ -3431,7 +3431,7 @@
       "name": "camera-lens",
       "type": "registry:component",
       "title": "Camera Lens",
-      "description": "Put a scene behind real glass: resolution falls off toward the corners, highlights bloom through the optics, colour fringes at the edges \u2014 a screencast that reads as filmed rather than rendered.",
+      "description": "Put a scene behind real glass: resolution falls off toward the corners, highlights bloom through the optics, colour fringes at the edges — a screencast that reads as filmed rather than rendered.",
       "dependencies": ["remotion"],
       "registryDependencies": ["@remocn/canvas-presentation"],
       "files": [
@@ -3500,7 +3500,7 @@
       "name": "pixelate-region",
       "type": "registry:component",
       "title": "Pixelate Region",
-      "description": "Cover rectangles of a scene with an opaque mosaic while the rest passes through untouched \u2014 redact keys, addresses and personal data before a demo goes out.",
+      "description": "Cover rectangles of a scene with an opaque mosaic while the rest passes through untouched — redact keys, addresses and personal data before a demo goes out.",
       "dependencies": ["remotion"],
       "registryDependencies": [
         "@remocn/canvas-presentation",
@@ -3518,7 +3518,7 @@
       "name": "sustained-glitch",
       "type": "registry:component",
       "title": "Sustained Glitch",
-      "description": "Broadcast corruption held over a scene in scheduled bursts: slices tear sideways, channels split, and blocks fill with picture pulled from somewhere else \u2014 then the frame rests clean until the next hit.",
+      "description": "Broadcast corruption held over a scene in scheduled bursts: slices tear sideways, channels split, and blocks fill with picture pulled from somewhere else — then the frame rests clean until the next hit.",
       "dependencies": ["remotion"],
       "registryDependencies": [
         "@remocn/canvas-presentation",
@@ -3943,7 +3943,7 @@
       "name": "agent-run",
       "type": "registry:component",
       "title": "Agent Run",
-      "description": "Animated brand-neutral AI agent run \u2014 a Thinking status and short plan, tool calls whose spinners close into checks while a timer counts real seconds, then a markdown answer with citations and a code block that streams in irregular token bursts. Light/dark themes.",
+      "description": "Animated brand-neutral AI agent run — a Thinking status and short plan, tool calls whose spinners close into checks while a timer counts real seconds, then a markdown answer with citations and a code block that streams in irregular token bursts. Light/dark themes.",
       "dependencies": ["remotion"],
       "files": [
         {
@@ -4099,7 +4099,7 @@
       "name": "glyph-anatomy",
       "type": "registry:component",
       "title": "Glyph Anatomy",
-      "description": "A word builds as in a font editor, with metric guides, anchors along each contour and B\u00e9zier handles that pull straight segments into curves before the glyphs fill.",
+      "description": "A word builds as in a font editor, with metric guides, anchors along each contour and Bézier handles that pull straight segments into curves before the glyphs fill.",
       "dependencies": ["remotion", "opentype.js", "@remotion/google-fonts"],
       "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
       "files": [
@@ -17690,7 +17690,7 @@
       "name": "paired-focus-push",
       "type": "registry:component",
       "title": "Paired Focus Push",
-      "description": "\u524d\u5e55 100% \u2192 200% \u5e76\u7531\u6e05\u6670\u53d8\u6a21\u7cca\uff1b\u540e\u5e55 200% \u2192 100% \u5e76\u7531\u6a21\u7cca\u53d8\u6e05\u6670\u3002",
+      "description": "前幕 100% → 200% 并由清晰变模糊；后幕 200% → 100% 并由模糊变清晰。",
       "dependencies": ["remotion", "@remotion/transitions"],
       "files": [
         {
@@ -17705,7 +17705,7 @@
       "name": "paired-focus-pull",
       "type": "registry:component",
       "title": "Paired Focus Pull",
-      "description": "\u524d\u5e55 200% \u2192 100% \u5e76\u7531\u6e05\u6670\u53d8\u6a21\u7cca\uff1b\u540e\u5e55 100% \u2192 200% \u5e76\u7531\u6a21\u7cca\u53d8\u6e05\u6670\u3002",
+      "description": "前幕 200% → 100% 并由清晰变模糊；后幕 100% → 200% 并由模糊变清晰。",
       "dependencies": ["remotion", "@remotion/transitions"],
       "files": [
         {
@@ -17720,7 +17720,7 @@
       "name": "paired-rotate-zoom",
       "type": "registry:component",
       "title": "Paired Rotate Zoom",
-      "description": "\u524d\u540e\u4e24\u5e55\u6cbf\u540c\u4e00\u65b9\u5411\u65cb\u8f6c\u4ea4\u63a5\uff0c\u53ef\u8c03\u6574\u89d2\u5ea6\u3001\u7f29\u653e\u4e0e\u6a21\u7cca\u3002",
+      "description": "前后两幕沿同一方向旋转交接，可调整角度、缩放与模糊。",
       "dependencies": ["remotion", "@remotion/transitions"],
       "files": [
         {
@@ -17874,6 +17874,121 @@
           "path": "brand-resolve-outro/assets.ts",
           "type": "registry:component",
           "target": "components/remocn/brand-resolve-outro/assets.ts"
+        }
+      ]
+    },
+    {
+      "name": "insight-orbit-network",
+      "type": "registry:component",
+      "title": "Insight Orbit Network",
+      "description": "Portrait center with soft-white orbs and 3D / flat business icons on illuminated orbits.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "insight-orbit-network/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/index.tsx"
+        },
+        {
+          "path": "insight-orbit-network/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/motion.ts"
+        },
+        {
+          "path": "insight-orbit-network/icons.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/icons.tsx"
+        },
+        {
+          "path": "insight-orbit-network/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/assets.ts"
+        },
+        {
+          "path": "insight-orbit-network/background.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/background.tsx"
+        }
+      ]
+    },
+    {
+      "name": "insight-answer-card",
+      "type": "registry:component",
+      "title": "Insight Answer Card",
+      "description": "A glass question-and-insight scene for GoInsight, with metrics and editable explanations.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/frame-rate",
+        "@remocn/typewriter",
+        "@remocn/glide",
+        "@remocn/insight-orbit-network"
+      ],
+      "files": [
+        {
+          "path": "insight-answer-card/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/index.tsx"
+        },
+        {
+          "path": "insight-answer-card/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/motion.ts"
+        },
+        {
+          "path": "insight-answer-card/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/assets.ts"
+        }
+      ]
+    },
+    {
+      "name": "lead-avatar-rail",
+      "type": "registry:component",
+      "title": "Lead Avatar Rail",
+      "description": "Glass avatar rail with overlapping faces, status badges, floating pick, cycling status tag, and cursor.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "lead-avatar-rail/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/index.tsx"
+        },
+        {
+          "path": "lead-avatar-rail/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/motion.ts"
+        },
+        {
+          "path": "lead-avatar-rail/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/assets.ts"
+        }
+      ]
+    },
+    {
+      "name": "crm-contact-stack",
+      "type": "registry:component",
+      "title": "CRM Contact Stack",
+      "description": "Glass lead rows with name+location, Hot/Warm/Cold, role, source, email, action icons, and scan glint.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "crm-contact-stack/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/index.tsx"
+        },
+        {
+          "path": "crm-contact-stack/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/motion.ts"
+        },
+        {
+          "path": "crm-contact-stack/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/assets.ts"
         }
       ]
     }

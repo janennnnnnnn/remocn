@@ -17878,6 +17878,121 @@
       "type": "registry:component"
     },
     {
+      "name": "insight-orbit-network",
+      "title": "Insight Orbit Network",
+      "description": "Portrait center with soft-white orbs and 3D / flat business icons on illuminated orbits.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/insight-orbit-network/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/index.tsx"
+        },
+        {
+          "path": "registry/remocn/insight-orbit-network/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/motion.ts"
+        },
+        {
+          "path": "registry/remocn/insight-orbit-network/icons.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/icons.tsx"
+        },
+        {
+          "path": "registry/remocn/insight-orbit-network/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/assets.ts"
+        },
+        {
+          "path": "registry/remocn/insight-orbit-network/background.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-orbit-network/background.tsx"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "insight-answer-card",
+      "title": "Insight Answer Card",
+      "description": "A glass question-and-insight scene for GoInsight, with metrics and editable explanations.",
+      "dependencies": ["remotion"],
+      "registryDependencies": [
+        "@remocn/frame-rate",
+        "@remocn/typewriter",
+        "@remocn/glide",
+        "@remocn/insight-orbit-network"
+      ],
+      "files": [
+        {
+          "path": "registry/remocn/insight-answer-card/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/index.tsx"
+        },
+        {
+          "path": "registry/remocn/insight-answer-card/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/motion.ts"
+        },
+        {
+          "path": "registry/remocn/insight-answer-card/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/insight-answer-card/assets.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "lead-avatar-rail",
+      "title": "Lead Avatar Rail",
+      "description": "Glass avatar rail with overlapping faces, status badges, floating pick, cycling status tag, and cursor.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/lead-avatar-rail/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/index.tsx"
+        },
+        {
+          "path": "registry/remocn/lead-avatar-rail/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/motion.ts"
+        },
+        {
+          "path": "registry/remocn/lead-avatar-rail/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/lead-avatar-rail/assets.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
+      "name": "crm-contact-stack",
+      "title": "CRM Contact Stack",
+      "description": "Glass lead rows with name+location, Hot/Warm/Cold, role, source, email, action icons, and scan glint.",
+      "dependencies": ["remotion"],
+      "registryDependencies": ["@remocn/frame-rate"],
+      "files": [
+        {
+          "path": "registry/remocn/crm-contact-stack/index.tsx",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/index.tsx"
+        },
+        {
+          "path": "registry/remocn/crm-contact-stack/motion.ts",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/motion.ts"
+        },
+        {
+          "path": "registry/remocn/crm-contact-stack/assets.ts",
+          "type": "registry:component",
+          "target": "components/remocn/crm-contact-stack/assets.ts"
+        }
+      ],
+      "type": "registry:component"
+    },
+    {
       "name": "remocn-ui",
       "title": "remocn UI Core",
       "description": "Shared timeline-fold hook, theme context, and color math for remocn UI primitives.",

@@ -12,6 +12,44 @@ export interface RegistryEntry {
 }
 
 const registry: Record<string, RegistryEntry> = {
+  "lead-avatar-rail": {
+    load: () =>
+      import("@/registry/remocn/lead-avatar-rail").then((m) => ({
+        default: m.LeadAvatarRail,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/lead-avatar-rail/config").then((m) => m.config),
+  },
+  "crm-contact-stack": {
+    load: () =>
+      import("@/registry/remocn/crm-contact-stack").then((m) => ({
+        default: m.CrmContactStack,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/crm-contact-stack/config").then(
+        (m) => m.config,
+      ),
+  },
+  "insight-answer-card": {
+    load: () =>
+      import("@/registry/remocn/insight-answer-card").then((m) => ({
+        default: m.InsightAnswerCard,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/insight-answer-card/config").then(
+        (m) => m.config,
+      ),
+  },
+  "insight-orbit-network": {
+    load: () =>
+      import("@/registry/remocn/insight-orbit-network").then((m) => ({
+        default: m.InsightOrbitNetwork,
+      })),
+    loadConfig: () =>
+      import("@/registry/remocn/insight-orbit-network/config").then(
+        (m) => m.config,
+      ),
+  },
   "goinsight-overview": {
     load: () =>
       import("@/registry/remocn-templates/goinsight-overview").then((m) => ({

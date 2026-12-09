@@ -1,0 +1,41 @@
+---
+title: CRM Contact Stack
+description: "Glass lead rows: avatar, name+location, Hot/Warm/Cold, role, source, email, bell/chat action, scan glint, cursor press, panel yaw."
+component: crm-contact-stack
+vibe: clean
+length: 130
+useWhen:
+  - "Show a MerchUp lead list with Hot / Warm / Cold temperature tags."
+  - "Need glass CRM rows that cascade in, scan, and highlight one person."
+avoidWhen:
+  - "A horizontal avatar rail is enough; use `lead-avatar-rail`."
+  - "You only need a single avatar select beat; use `lead-avatar-rail`."
+askedAs:
+  - "CRM contact list"
+  - "glass lead rows"
+  - "I want a merchant contact stack"
+  - "cursor highlights a contact"
+  - "Hot Warm Cold lead list"
+  - "flip CRM panel to next screen"
+---
+
+<ComponentPreview name="crm-contact-stack" />
+
+<InstallBlock name="crm-contact-stack" />
+
+Frosted glass panel of five lead rows matched to CJM 52–60s: avatar, **name + location**, **Hot / Warm / Cold** pill, role, source, two-line email (no link underline), and a row-end **bell** (Hot) or **chat** icon. Rows cascade in; the cursor presses the active row; a soft luminous scan beam sweeps a mid row; the active status tag cycles. Pass `panelYaw` for a left–right flip into the next beat. MerchUp names ship by default.
+
+## Timing
+
+30fps, default 130f + Hold.
+
+| Frames | Action |
+| --- | --- |
+| 0–15f | Scale blur entrance |
+| 8–24f | Panel enters |
+| 14–52f | Rows cascade (5f stagger) |
+| 46–80f | Cursor in → press |
+| 66–90f | Highlight + status reveal |
+| 92–118f | Soft scan beam across a mid row |
+| 80+ | Active status tag cycles every 14f |
+| hold–last 15f | Scale blur exit |

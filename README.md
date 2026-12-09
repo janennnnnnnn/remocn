@@ -6,7 +6,7 @@
 
 # Remocn: Claude Code plugin & agent skill for making Remotion videos
 
-Remocn is a Claude Code plugin, agent skill and MCP server for making Remotion videos from 948 MIT-licensed Remotion components. Your agent plans a storyboard, installs the components into your Remotion project with the shadcn CLI and writes the video: a product demo, a launch video, a changelog video or a social clip.
+Remocn is a Claude Code plugin, agent skill and MCP server for making Remotion videos from 952 MIT-licensed Remotion components. Your agent plans a storyboard, installs the components into your Remotion project with the shadcn CLI and writes the video: a product demo, a launch video, a changelog video or a social clip.
 
 **Works with Claude Code, Codex, Cursor, GitHub Copilot and any agent that loads skills or connects to MCP.**
 
@@ -194,3 +194,10 @@ Remocn is free and MIT-licensed. These sponsors keep the registry growing and th
 <!-- sponsors:end -->
 
 [Become a sponsor](https://remocn.dev/sponsors) to get your logo on the landing page, in the docs sidebar and here.
+
+## Public motion previews
+
+- [Orbit Node Pill](https://janennnnnnnn.github.io/remocn/orbit-node-pill/)
+- [Search Composer Zoom](https://janennnnnnnn.github.io/remocn/search-composer-zoom/)
+
+No ChatGPT login is required. Rebuild Orbit Node Pill with `node sites/build-previews.mjs` after installing project dependencies. GitHub Pages serves the `published/` directory through `.github/workflows/pages.yml`.

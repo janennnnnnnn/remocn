@@ -1,0 +1,45 @@
+---
+title: Insight Answer Card
+description: "GoInsight 玻璃问题气泡、关键指标与逐项洞察说明，共用白→浅蓝软渐变背景。"
+component: insight-answer-card
+vibe: clean
+length: 240
+useWhen:
+  - "Explain fleet status with a concise question, key metrics and related observations."
+  - "Make a dashboard understandable through staged, editable insight cards."
+avoidWhen:
+  - "A live AI assistant or actual natural-language querying must be demonstrated."
+askedAs:
+  - "GoInsight insight answer card"
+  - "glass question and response bubbles"
+  - "fleet metrics explanation animation"
+  - "NeuraFlow A05 adapted insight scene"
+  - "terminal attention question with dashboard metrics"
+---
+
+<ComponentPreview name="insight-answer-card" />
+
+<InstallBlock name="insight-answer-card" />
+
+A05 用「哪些终端需要关注？」引出关键指标和结构化说明。与 A04 共用 OrbitBackdrop 白→浅蓝软渐变；问题和回复使用半透明玻璃表面，圆角为 39px 胶囊与 12px 卡片。洞察行使用聊天输入条式的柔和玻璃底。
+
+标题为左对齐逐词显现，与下方指标/洞察共用同一左边距。回复卡高度随指标显隐与洞察行数增长。
+
+## 完整变化记录
+
+30fps，默认 240f。
+
+| 帧坐标 | 动作 |
+| --- | --- |
+| 0–15f | 200% → 100%，模糊淡入 |
+| 15–60f | 问题气泡和头像入场，问题逐字显示 |
+| 55–87f | 三个处理光点出现并淡出 |
+| 65–96f | 玻璃回复卡展开，左对齐标题显现 |
+| 96–140f | 三个关键指标错峰显现、数字落定 |
+| 125–185f | 洞察说明逐项展开 |
+| 185–225f | 完整结果停留；Hold 延长此段 |
+| 225–240f | 放大模糊淡出 |
+
+支持替换问题、标题、说明、指标值和背景。可隐藏指标卡，回复布局自动收紧。外部转场接管时分别设置 entranceOwner / exitOwner 为 transition。
+
+默认 1,276 个终端、11 个离线终端、68 种型号及离线时长均为来自已有 GoInsight 视觉资料的示例值，非当前实时数据；修改指标时需同步更新说明文案。此组件是视频叙事模板，不代表产品具有 AI 对话或自动生成建议能力。

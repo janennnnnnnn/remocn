@@ -1419,5 +1419,37 @@
     "category": "Logo Stings",
     "href": "/docs/logo-stings/brand-resolve-outro",
     "published": true
+  },
+  {
+    "name": "insight-orbit-network",
+    "title": "Insight Orbit Network",
+    "description": "GoInsight Logo 与业务 Icon 的玻璃轨道节点，支持数量和素材替换。",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/insight-orbit-network",
+    "published": true
+  },
+  {
+    "name": "insight-answer-card",
+    "title": "Insight Answer Card",
+    "description": "GoInsight 玻璃问题气泡与结构化洞察解读，支持指标和文案替换。",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/insight-answer-card",
+    "published": true
+  },
+  {
+    "name": "lead-avatar-rail",
+    "title": "Lead Avatar Rail",
+    "description": "Glass avatar rail with overlapping faces, cycling status tag, and cursor.",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/lead-avatar-rail",
+    "published": true
+  },
+  {
+    "name": "crm-contact-stack",
+    "title": "CRM Contact Stack",
+    "description": "Glass contact rows with cycling status tags and cursor highlight.",
+    "category": "Product Scenes",
+    "href": "/docs/product-scenes/crm-contact-stack",
+    "published": true
   }
 ]

@@ -3,6 +3,10 @@
   "defaultOpen": false,
   "pages": [
     "index",
+    "insight-orbit-network",
+    "insight-answer-card",
+    "lead-avatar-rail",
+    "crm-contact-stack",
     "ui-surround-text",
     "---Web app---",
     "bento-build",

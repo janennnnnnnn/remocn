@@ -1,0 +1,43 @@
+---
+title: Lead Avatar Rail
+description: "Glass avatar rail with overlapping faces, status badges, floating pick, cycling status tag, and blue cursor."
+component: lead-avatar-rail
+vibe: clean
+length: 120
+useWhen:
+  - "Show which MerchUp merchants or terminals are online in one sweep."
+  - "Need a glass avatar rail with status badges and a cursor pick."
+avoidWhen:
+  - "A full contact list is the beat; use `crm-contact-stack`."
+askedAs:
+  - "merchant avatar rail"
+  - "terminal status faces"
+  - "I want merchants lined up with online badges"
+  - "cursor picks a store avatar"
+  - "glass row of merchant profiles"
+  - "floating avatar with status tag"
+  - "scrolling face carousel with badges"
+---
+
+<ComponentPreview name="lead-avatar-rail" />
+
+<InstallBlock name="lead-avatar-rail" />
+
+Glass rail of overlapping circular avatars (~176px, pitch ~136) with red thumbs-down / green phone badges, a floating selected face, a **cycling status tag** (`statusTags`: Sales Manager → On call → Busy → Online), and a 3D blue cursor. Pass `panelYaw` to prepare a left–right flip into the next panel. Set `background` to `transparent` to drop the blue fill. Faces ship as built-in crops; pass `people` / `floatImage` to replace them.
+
+## Timing
+
+30fps, default 120f + Hold.
+
+| Frames | Action |
+| --- | --- |
+| 0–15f | Scale 200% → 100%, blur fade-in |
+| 8–22f | Glass rail enters |
+| 14–hold | Continuous rail drift (~1.15 pitches) |
+| 18–36f | Badges pop in staggered |
+| 28–62f | Cursor in → press |
+| 48–68f | Select ring + floating avatar + first status tag |
+| 62+ | Status tag cycles every 14f |
+| hold–last 15f | Scale blur fade-out |
+
+Hold only extends the selected beat. Set `entranceOwner` / `exitOwner` to `transition` when an outer transition owns the cut.

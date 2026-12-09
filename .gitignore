@@ -69,3 +69,5 @@ evals/results/
 # describe presets: the batch being generated (bun run presets:build)
 /.presets-batch.json
 /.describe/
+
+/.tmp-cjm/

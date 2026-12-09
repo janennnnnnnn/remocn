@@ -14,7 +14,8 @@
       "!dist",
       "!build",
       "!.claude/skills",
-      "!drizzle/meta"
+      "!drizzle/meta",
+      "!published"
     ]
   },
   "formatter": {

@@ -215,6 +215,21 @@
       ],
       "@/components/remocn/search-composer-zoom/*": [
         "./registry/remocn/search-composer-zoom/*"
+      ],
+      "@/components/remocn/insight-orbit-network/*": [
+        "./registry/remocn/insight-orbit-network/*"
+      ],
+      "@/components/remocn/lead-avatar-rail": [
+        "./registry/remocn/lead-avatar-rail/index.tsx"
+      ],
+      "@/components/remocn/lead-avatar-rail/*": [
+        "./registry/remocn/lead-avatar-rail/*"
+      ],
+      "@/components/remocn/crm-contact-stack": [
+        "./registry/remocn/crm-contact-stack/index.tsx"
+      ],
+      "@/components/remocn/crm-contact-stack/*": [
+        "./registry/remocn/crm-contact-stack/*"
       ]
     }
   },
