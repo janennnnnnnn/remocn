@@ -1,0 +1,1 @@
+import{a as n}from"/remocn/library/chunks/chunk-TTNOVTOE.js";function o(t=30){return 210+Math.max(0,Math.round(Number.isFinite(t)?t:30))}function u(t,i=30){return{total:o(i),question:n(t,15,32),reply:n(t,65,91),metrics:n(t,96,128),insights:[0,1,2,3].map(r=>n(t,125+r*13,145+r*13))}}export{o as a,u as b};

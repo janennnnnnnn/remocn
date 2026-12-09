@@ -1,0 +1,1 @@
+import{a as n}from"/remocn/library/chunks/chunk-DZSHXZ5G.js";function r(t=30){return 210+Math.max(0,Math.round(Number.isFinite(t)?t:30))}function e(t,o=30){return{total:r(o),gather:n(t,15,42),first:n(t,42,52)*(1-n(t,78,90)),second:n(t,86,96)*(1-n(t,122,138)),resolve:n(t,128,158),scene:n(t,155,180)}}export{r as a,e as b};

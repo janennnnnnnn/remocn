@@ -1,0 +1,13 @@
+import{b as w}from"/remocn/library/chunks/chunk-3PP2WLZD.js";import{b as T,c as k}from"/remocn/library/chunks/chunk-RCKRDZ45.js";import{a as G,k as R,m as I,p as C,q as E}from"/remocn/library/chunks/chunk-2UHRMXD6.js";import{a as y}from"/remocn/library/chunks/chunk-7MP3QLC7.js";import{b as x}from"/remocn/library/chunks/chunk-W4CUVND5.js";var S=x(G());var H=60,O=()=>[{id:"move",lane:"Camera",label:"truck and push",start:0,length:H}];var h=x(y()),d={distance:.5,push:.16,direction:1,colors:{sky:"#111111",sun:"#E5322D",far:"#2C2C2C",mid:"#555555",near:"#8E8E8E"},seed:3,speed:1};function J(e,n,r,t,a,o){let l=[0,1,2].map(s=>({f:a*(s+1)*(.8+E(`${o}-f${s}`)*.4)/e,a:t/(s*1.7+1),p:E(`${o}-p${s}`)*Math.PI*2})),i=120,p=-e,c=e*2,m=`M ${p} ${n*2}`;for(let s=0;s<=i;s++){let f=p+(c-p)*s/i,g=r;for(let u of l)g-=u.a*(.5+.5*Math.sin(f*u.f*6.283+u.p));m+=` L ${f.toFixed(1)} ${g.toFixed(1)}`}return`${m} L ${c} ${n*2} Z`}function K(e,n){let{width:r,height:t}=k();return(0,S.useMemo)(()=>{let a=l=>(0,h.jsx)("svg",{width:r,height:t,viewBox:`0 0 ${r} ${t}`,style:{overflow:"visible"},"aria-hidden":!0,children:l}),o=(l,i,p,c,m)=>(0,h.jsx)("path",{d:J(r,t,t*l,t*i,p,`${n}-${m}`),fill:c});return[{depth:9,content:a((0,h.jsx)("circle",{cx:r*.6,cy:t*.4,r:t*.17,fill:e.sun}))},{depth:6,content:a(o(.6,.24,2.2,e.far,"far"))},{depth:2.6,content:a(o(.76,.16,1.2,e.mid,"mid"))},{depth:1.2,content:a(o(.92,.14,.9,e.near,"near"))}]},[r,t,e.sun,e.far,e.mid,e.near,n])}function A(e){let{layers:n,distance:r=d.distance,push:t=d.push,direction:a=d.direction,colors:o,skyColor:l,sunColor:i,seed:p=d.seed,speed:c=d.speed,timing:m}=e,s=T(),{width:f,fps:g,durationInFrames:u}=k(),v=w(O,e,u*c,m).get("move"),D={...d.colors,...o},L={...D,sky:l??D.sky,sun:i??D.sun},X=K(L,p),Z=[...n??X].sort((P,b)=>b.depth-P.depth),z=s*c*30/g,M=R(z,[v.start,v.end],[0,1],{extrapolateLeft:"clamp",extrapolateRight:"clamp",easing:I.bezier(.45,0,.2,1)}),B=(M-.5)*r*f*a,V=M*t;return(0,h.jsx)(C,{style:{backgroundColor:L.sky,overflow:"hidden"},children:Z.map((P,b)=>{let $=Math.max(.2,P.depth),F=$/Math.max(.05,$-V),q=-B*F/$;return(0,h.jsx)(C,{style:{transform:`translateX(${q}px) scale(${F})`,transformOrigin:"50% 55%"},children:P.content},b)})})}var N=x(y());function ae({direction:e="right",...n}){return(0,N.jsx)(A,{...n,direction:e==="left"?-1:1})}var oe=e=>{let n=e.distance??.5,r=e.push??.16,t=e.direction==="left"?-1:1,a=e.seed??3,o=e.skyColor??"#111111",l=e.sunColor??"#E5322D",i=e.speed??1,p=i===1?"":`
+    speed={${i}}`;return`import { ParallaxDepth } from "@/components/remocn/parallax-depth";
+
+export const MyScene = () => (
+  <ParallaxDepth
+    distance={${n}}
+    push={${r}}
+    direction={${t}}
+    seed={${a}}
+    skyColor="${o}"
+    sunColor="${l}"${p}
+  />
+);`};export{ae as a,oe as b};

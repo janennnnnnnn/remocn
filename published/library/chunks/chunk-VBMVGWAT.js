@@ -1,0 +1,17 @@
+import{a as M}from"/remocn/library/chunks/chunk-CRS5GCZO.js";import{b as A,c as C}from"/remocn/library/chunks/chunk-RCKRDZ45.js";import{l as P,p as d}from"/remocn/library/chunks/chunk-2UHRMXD6.js";import{a as F}from"/remocn/library/chunks/chunk-7MP3QLC7.js";import{b as w}from"/remocn/library/chunks/chunk-W4CUVND5.js";var y=w(F()),g={sceneFrames:70,slideFrames:30,inDistance:.28,inDamping:60,inStiffness:300,inMass:.5,inFadeFrames:24,outFrames:22,outDistance:.1,outPower:5},I=(e,n)=>e==="x"?`${n}px`:`0 ${n}px`,h=(e,n)=>e==="y"&&n?{transform:n(!1)}:{},B=(e,n,r,a,o="x",s)=>{let t={...g,...a};if(e>=t.slideFrames)return h(o,s);let l=P({frame:Math.max(e,0),fps:r,config:{damping:t.inDamping,stiffness:t.inStiffness,mass:t.inMass,overshootClamping:!0}}),i=Math.min(Math.max(e/t.inFadeFrames,0),1),c=t.inDistance*n*(1-l);return{translate:I(o,c),transform:o==="y"&&s?s(c>.001):void 0,opacity:1-(1-i)*(1-i),willChange:"opacity"}},N=(e,n,r,a="x",o)=>{let s={...g,...r};if(e<=0)return h(a,o);let t=c=>-s.outDistance*n*Math.min(Math.max(c,0)/s.outFrames,1)**s.outPower,l=Math.min(e/s.outFrames,1),i=Math.abs(t(e+1)-t(e))>.001||Math.abs(t(e)-t(e-1))>.001;return{translate:I(a,-s.outDistance*n*l**s.outPower),transform:a==="y"&&o?o(i):void 0,opacity:1-l*l,willChange:"opacity"}},L=(e,n,r,a)=>{let o={...g,...r},s=n.map(S=>S.durationInFrames??o.sceneFrames),t=s.reduce((S,x)=>S+x,0),l=a?.loop?(e%t+t)%t:Math.min(e,t-1),i=0;for(;i<n.length-1&&l>=s[i];)l-=s[i],i+=1;let c=Math.min(l,s[i]-1),u=s[i],p=i<n.length-1||!!a?.loop,f=i>0||!!a?.loop,b=p&&c>=u-o.outFrames?"exit":f&&c+1<o.slideFrames?"slide":"dwell";return{index:i,local:c,dwellFrames:u,phase:b}};function E({scenes:e,bg:n,axis:r="x",config:a,loop:o=!1,style:s}){let t=M(),l=A(),{width:i,height:c,fps:u}=C(),p={...g,...a},f=r==="x"?i:c,{index:b,local:S,dwellFrames:x,phase:v}=L(l,e,p,{loop:o}),G=e[b],T=b>0||o,k=v==="exit"?N(S-(x-p.outFrames),f,p,r,t):T?B(S+1,f,u,p,r,t):h(r,t);return(0,y.jsx)(d,{style:{background:n,...s},children:(0,y.jsx)(d,{style:k,children:G.content})})}var m=w(F()),$="var(--font-geist-sans), -apple-system, BlinkMacSystemFont, sans-serif";function D({title:e,note:n}){return(0,m.jsxs)(d,{style:{alignItems:"center",justifyContent:"center",gap:18},children:[(0,m.jsx)("span",{style:{fontFamily:$,fontSize:88,fontWeight:600,letterSpacing:"-0.03em",color:"#f2f2f2"},children:e}),(0,m.jsx)("span",{style:{fontFamily:$,fontSize:26,fontWeight:400,color:"rgba(242,242,242,0.5)"},children:n})]})}function V({axis:e="x",inDistance:n=.28,outDistance:r=.1,slideFrames:a=30}){return(0,m.jsx)(E,{loop:!0,axis:e,config:{inDistance:n,outDistance:r,slideFrames:a},scenes:[{name:"a",content:(0,m.jsx)(D,{title:"Shove",note:"the old scene leaves under power"})},{name:"b",content:(0,m.jsx)(D,{title:"Spring",note:"the new one brakes into place"})},{name:"c",content:(0,m.jsx)(D,{title:"No overlap",note:"one canvas, two scenes, never both"})}]})}var Y=e=>{let n=e.axis??"x",r=e.inDistance??.28,a=e.outDistance??.1,o=e.slideFrames??30;return`import { SlideSwapScenes } from "@/components/remocn/slide-swap";
+
+export const MyVideo = () => (
+  <SlideSwapScenes
+    axis="${n}"
+    config={{
+      inDistance: ${r},
+      outDistance: ${a},
+      slideFrames: ${o},
+    }}
+    scenes={[
+      { name: "a", durationInFrames: 70, content: <SceneA /> },
+      { name: "b", durationInFrames: 70, content: <SceneB /> },
+      { name: "c", durationInFrames: 70, content: <SceneC /> },
+    ]}
+  />
+);`};export{V as a,Y as b};

@@ -1,0 +1,1 @@
+var i=(n,t,r)=>{let e=Math.max(0,Math.min(1,(n-t)/(r-t)));return e*e*(3-2*e)},m=(n=30)=>120+Math.max(0,Math.round(Number.isFinite(n)?n:30));function c(n,t,r="component",e="component"){let o=r==="component"?i(n,0,15):1,p=e==="component"?i(n,t-15,t-1):0;return{opacity:o*(1-p),filter:`blur(${16*(1-o+p)}px)`,transform:`scale(${2-o+p})`}}export{i as a,m as b,c};

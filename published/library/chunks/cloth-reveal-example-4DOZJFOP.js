@@ -1,0 +1,1 @@
+"use client";import{a,b}from"/remocn/library/chunks/chunk-334UIEG4.js";import"/remocn/library/chunks/chunk-3PP2WLZD.js";import"/remocn/library/chunks/chunk-RCKRDZ45.js";import"/remocn/library/chunks/chunk-2UHRMXD6.js";import"/remocn/library/chunks/chunk-7MP3QLC7.js";import"/remocn/library/chunks/chunk-W4CUVND5.js";export{a as ClothRevealExampleScene,b as clothRevealExampleCode};

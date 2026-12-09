@@ -1,0 +1,1 @@
+"use client";import{a}from"/remocn/library/chunks/chunk-M24UEZAC.js";import"/remocn/library/chunks/chunk-HCSALP47.js";import"/remocn/library/chunks/chunk-RCKRDZ45.js";import"/remocn/library/chunks/chunk-2UHRMXD6.js";import"/remocn/library/chunks/chunk-7MP3QLC7.js";import"/remocn/library/chunks/chunk-W4CUVND5.js";export{a as SoftBlueBackground};

@@ -1,0 +1,5 @@
+import{v as r}from"/remocn/library/chunks/chunk-2UHRMXD6.js";import{a as n}from"/remocn/library/chunks/chunk-7MP3QLC7.js";import{b as i}from"/remocn/library/chunks/chunk-W4CUVND5.js";var t=i(n());function d({frame:o,src:e="",moving:a=!0}){let f=a?o*.08:0;return(0,t.jsxs)("div",{"data-orbit-backdrop":!0,style:{position:"absolute",inset:0},children:[e?(0,t.jsx)(r,{src:e,style:{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover"}}):(0,t.jsx)("div",{"data-orbit-soft-ground":!0,style:{position:"absolute",inset:0,background:`
+              radial-gradient(ellipse 90% 70% at ${48+f%8}% 18%,#ffffff 0%,#f4f9ff 42%,transparent 72%),
+              radial-gradient(ellipse 80% 60% at ${62-f%6}% 88%,#cfe4ff 0%,#e8f3ff 45%,transparent 70%),
+              linear-gradient(180deg,#ffffff 0%,#eef5ff 48%,#d7e9ff 100%)
+            `}}),(0,t.jsx)("div",{style:{position:"absolute",inset:0,background:"linear-gradient(180deg,#ffffff40,transparent 38%,#9ec8ff14)",pointerEvents:"none"}})]})}export{d as a};
