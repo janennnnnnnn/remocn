@@ -35,15 +35,10 @@ import {
   useRef,
 } from "react";
 import { AbsoluteFill } from "remotion";
-import { useSceneConfig, useSceneFrame } from "@/lib/remocn/frame-rate";
+import { useSceneFrame } from "@/lib/remocn/frame-rate";
 
 // All keys below use local frames on a 30 fps timeline. Shapes, copy and
 // sample data are drawn here, without loading any footage, fonts or audio.
-function useFrame() {
-  const frame = useSceneFrame();
-  const { fps } = useSceneConfig();
-  return (frame * 30) / fps;
-}
 const clip = (n: number) => Math.min(1, Math.max(0, n));
 const ramp = (f: number, a: number, b: number) => clip((f - a) / (b - a));
 const ease = (f: number, a: number, b: number) => {
@@ -142,7 +137,7 @@ function Arrow({
 // The eight output frames only contain the approach. Keep the button still
 // under the pointer apart from the slight camera move.
 function AddApproach() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const u = track(f, [0, 0], [2, 0.41], [4, 0.73], [7, 1]);
   const x = mix(671, 660, u);
   const d = mix(399, 410, u);
@@ -406,7 +401,7 @@ function hash(n: number) {
 }
 
 function BadgeDissolve() {
-  const f = useFrame();
+  const f = useSceneFrame();
   return (
     <Frame color="#fafffa">
       {f < 24 ? (
@@ -1495,7 +1490,7 @@ function Study() {
 }
 
 function TaskStatus() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const room = f < 90;
   const zoom = room
     ? track(f, [63, 0.87], [66, 0.947], [76, 1], [88, 1.114], [89, 1.14])
@@ -2030,7 +2025,7 @@ function InstallButton({ f }: { f: number }) {
   );
 }
 function ExtensionInstall() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const warm = track(f, [0, 1], [4, 0.75], [9, 0], [61, 0], [73, 1]);
   return (
     <Frame color="white">
@@ -2217,7 +2212,7 @@ const railIcons = [
   MessageSquare,
 ];
 function PromptCompose() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const windowY = track(f, [0, 438], [3, 223], [6, 116], [9, 107], [16, 111]);
   const x = track(f, [56, 84], [89, 39], [132, -18], [179, -83]);
   const buttonX = track(
@@ -2641,7 +2636,7 @@ function DeviceCard({ f }: { f: number }) {
   );
 }
 function DeviceMix() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const scale = track(
     f,
     [0, 0.993],
@@ -3154,7 +3149,7 @@ function ScoreDetail({ f }: { f: number }) {
   );
 }
 function ScoreDrilldown() {
-  const f = useFrame();
+  const f = useSceneFrame();
   const reveal = ease(f, 49, 60);
   const level = ease(f, 121, 131);
   const push = ease(f, 199, 205);
