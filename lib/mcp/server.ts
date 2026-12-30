@@ -394,7 +394,7 @@ export function createRemocnMcpServer(): McpServer {
         name: z
           .string()
           .max(MAX_NAME)
-          .describe("Component name, e.g. 'kinetic-center-build'"),
+          .describe("Component name, e.g. 'centered-word-build'"),
       }),
       annotations: readOnly("Get a Remocn component's docs"),
     },
@@ -585,7 +585,7 @@ export function createRemocnMcpServer(): McpServer {
         name: z
           .string()
           .max(MAX_NAME)
-          .describe("Component name, e.g. 'kinetic-center-build'"),
+          .describe("Component name, e.g. 'centered-word-build'"),
         props: z
           .record(z.string(), z.unknown())
           .optional()

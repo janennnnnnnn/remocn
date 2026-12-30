@@ -220,41 +220,6 @@
       "type": "registry:component"
     },
     {
-      "name": "lens-zoom",
-      "title": "Lens Zoom",
-      "description": "A hard cut disguised as a lens punch-in: barrel distortion, zoom blur, chromatic split and camera shake around the splice.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/lens-zoom/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/lens-zoom.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "line-by-line-slide",
-      "title": "Line-by-Line Slide",
-      "description": "Each line enters from the left with a staggered slide and exits to the right for a flowing paragraph reveal.",
-      "dependencies": ["remotion"],
-      "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
-      "files": [
-        {
-          "path": "registry/remocn/line-by-line-slide/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/line-by-line-slide/index.tsx"
-        },
-        {
-          "path": "registry/remocn/line-by-line-slide/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/line-by-line-slide/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "per-word-crossfade",
       "title": "Per-Word Crossfade",
       "description": "Words gently fade into place one after another, with a short vertical drift for a calm keynote rhythm.",
@@ -695,74 +660,6 @@
       "type": "registry:component"
     },
     {
-      "name": "kinetic-morph-text",
-      "title": "Kinetic Morph Text",
-      "description": "Letters lift, rotate, and softly reshape into editable phrases with sampled outline trails.",
-      "dependencies": ["remotion"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/kinetic-morph-text/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-morph-text/index.tsx"
-        },
-        {
-          "path": "registry/remocn/kinetic-morph-text/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-morph-text/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "kinetic-warp",
-      "title": "Kinetic Warp",
-      "description": "A coarse mesh warp bends a whole word in staccato beats, one axis per keyframe.",
-      "dependencies": ["remotion"],
-      "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
-      "files": [
-        {
-          "path": "registry/remocn/kinetic-warp/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-warp/index.tsx"
-        },
-        {
-          "path": "registry/remocn/kinetic-warp/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-warp/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "kinetic-center-build",
-      "title": "Kinetic Center Build",
-      "description": "A word appears in the center; each new word enters from the right and pushes the line until the full phrase locks centered.",
-      "dependencies": ["remotion"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/kinetic-center-build/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-center-build/index.tsx"
-        },
-        {
-          "path": "registry/remocn/kinetic-center-build/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/kinetic-center-build/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "short-slide-down",
       "title": "Short Slide Down",
       "description": "Each new word drops in from above into its own line and pushes the stack downward until a centered three-line composition locks in place.",
@@ -847,30 +744,6 @@
           "path": "registry/remocn/stretch-in/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/stretch-in/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "strikethrough-replace",
-      "title": "Strikethrough Replace",
-      "description": "Draws a strike line across old text then reveals new text in its place.",
-      "dependencies": ["remotion"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/strikethrough-replace/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/strikethrough-replace/index.tsx"
-        },
-        {
-          "path": "registry/remocn/strikethrough-replace/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/strikethrough-replace/timeline.ts"
         }
       ],
       "type": "registry:component"
@@ -1999,21 +1872,6 @@
       "type": "registry:component"
     },
     {
-      "name": "perlin-dissolve",
-      "title": "Perlin Dissolve",
-      "description": "A perlin-noise shader transition that sweeps its noise threshold to dissolve one scene into the next.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/shader-perlin-noise"],
-      "files": [
-        {
-          "path": "registry/remocn/perlin-dissolve/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/perlin-dissolve.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "smoke-dissolve",
       "title": "Smoke Dissolve",
       "description": "A smoke-ring shader transition that expands the ring outward to reveal the next scene.",
@@ -2060,26 +1918,6 @@
           "path": "registry/remocn/ripple-zoom/index.tsx",
           "type": "registry:component",
           "target": "components/remocn/ripple-zoom.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "gooey-morph",
-      "title": "Gooey Morph",
-      "description": "Bars fly in Tetris-style, land as a row, and melt into a word through a gooey blur-and-threshold morph.",
-      "dependencies": ["remotion"],
-      "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
-      "files": [
-        {
-          "path": "registry/remocn/gooey-morph/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/gooey-morph/index.tsx"
-        },
-        {
-          "path": "registry/remocn/gooey-morph/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/gooey-morph/timeline.ts"
         }
       ],
       "type": "registry:component"
@@ -2752,26 +2590,6 @@
       "type": "registry:component"
     },
     {
-      "name": "chromatic-wave",
-      "title": "Chromatic Wave",
-      "description": "A soft wave travels down through the type; where it crosses, the letters ripple and split into RGB fringes.",
-      "dependencies": ["remotion"],
-      "registryDependencies": ["@remocn/frame-rate", "@remocn/timeline"],
-      "files": [
-        {
-          "path": "registry/remocn/chromatic-wave/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/chromatic-wave/index.tsx"
-        },
-        {
-          "path": "registry/remocn/chromatic-wave/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/chromatic-wave/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "radial-burst",
       "title": "Radial Burst",
       "description": "Sculptural ribbons twist into a tilted ring and sweep outward through contour echoes for an expressive product introduction.",
@@ -3131,21 +2949,6 @@
       "type": "registry:component"
     },
     {
-      "name": "page-turn",
-      "title": "Page Turn",
-      "description": "The exiting scene swings up and away like a notebook page in stop-motion poses, staying above the scene it reveals.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/page-turn/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/page-turn.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "stop-motion",
       "title": "Stop Motion Clock",
       "description": "Quantized stop-motion clock for Remotion. Stepped frames, stepped springs, deterministic hashing, and per-pose paper jitter.",
@@ -3347,36 +3150,6 @@
       "type": "registry:lib"
     },
     {
-      "name": "ember-burn",
-      "title": "Ember Burn",
-      "description": "The outgoing frame catches fire where it is brightest, boils in the heat, chars at the rim, and blows away as sparks carrying its own colour.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/canvas-presentation"],
-      "files": [
-        {
-          "path": "registry/remocn/ember-burn/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/ember-burn.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "displacement",
-      "title": "Displacement",
-      "description": "The frame breaks into a grid of cells that shear apart into offset, colour-fringed tiles under film grain, then settle back carrying the next scene.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/canvas-presentation"],
-      "files": [
-        {
-          "path": "registry/remocn/displacement/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/displacement.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "hologram",
       "title": "Hologram",
       "description": "Play a scene as a projection: a ghost double shimmers off the image, emission lines structure it, and only what is bright enough carries through the dark volume it hangs in.",
@@ -3566,21 +3339,6 @@
       "type": "registry:component"
     },
     {
-      "name": "grid-wave",
-      "title": "Grid Wave",
-      "description": "A wave travels across the frame raising the picture into a grid of solid blocks with lit tops and shaded sides, which set back down carrying the next scene.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/canvas-presentation"],
-      "files": [
-        {
-          "path": "registry/remocn/grid-wave/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/grid-wave.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "particle-dissolve",
       "title": "Particle Dissolve",
       "description": "The frame is ground into drifting grey dust whose specks carry real fragments of the picture, and the next scene coalesces back out of the same dust.",
@@ -3748,25 +3506,6 @@
           "path": "registry/remocn/shader-light-tunnel/index.tsx",
           "type": "registry:component",
           "target": "components/remocn/shader-light-tunnel.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "shader-spiral-pass",
-      "title": "Shader Spiral Pass",
-      "description": "Accelerate into the hero spiral and emerge through its soft center into the next scene.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": [
-        "@remocn/shader-light-tunnel",
-        "@remocn/glide",
-        "@remocn/frame-rate"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/shader-spiral-pass/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/shader-spiral-pass.tsx"
         }
       ],
       "type": "registry:component"
@@ -3964,30 +3703,6 @@
       "type": "registry:component"
     },
     {
-      "name": "selection-snap",
-      "title": "Selection Snap",
-      "description": "A thin word in a loose viewfinder snaps into a design-tool selection while it goes from Thin to Black, pops its handles and counts up a size badge.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/selection-snap/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/selection-snap/index.tsx"
-        },
-        {
-          "path": "registry/remocn/selection-snap/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/selection-snap/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "echo-stack",
       "title": "Echo Stack",
       "description": "A word focuses in at the center while outline copies of it unfold above and below and keep drifting, like the one clear line on a spinning drum.",
@@ -4047,30 +3762,6 @@
           "path": "registry/remocn/ring-text/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/ring-text/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "period-drop",
-      "title": "Period Drop",
-      "description": "A word rises out of its line, then a colored dot falls from above the frame, bounces with squash and stretch, and settles as the period.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/period-drop/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/period-drop/index.tsx"
-        },
-        {
-          "path": "registry/remocn/period-drop/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/period-drop/timeline.ts"
         }
       ],
       "type": "registry:component"
@@ -4750,51 +4441,6 @@
       "type": "registry:component"
     },
     {
-      "name": "venetian-blinds",
-      "title": "Venetian Blinds",
-      "description": "The outgoing scene splits into horizontal slats that turn edge-on in a staggered ripple, revealing the next scene behind them.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/venetian-blinds/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/venetian-blinds.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "paper-tear",
-      "title": "Paper Tear",
-      "description": "A jagged rip runs down the frame, then both halves peel apart on a spring with white fibrous torn edges, revealing the scene underneath.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/paper-tear/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/paper-tear.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "pixel-sort",
-      "title": "Pixel Sort",
-      "description": "The scene melts into seeded vertical streaks like glitch-art pixel sorting, then the next scene's columns fall in and snap into place.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/pixel-sort/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/pixel-sort.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "light-leak",
       "title": "Light Leak",
       "description": "A warm analog light leak drifts in from an edge and blows the frame out to near-white at the cut, then cools off to reveal the next scene.",
@@ -5093,21 +4739,6 @@
           "path": "registry/remocn/phyllotaxis/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/phyllotaxis/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "hyperspace",
-      "title": "Hyperspace",
-      "description": "A deterministic starfield stretches into radial streaks, the scene tunnels forward and a white flash at the cut reveals the next scene.",
-      "dependencies": ["remotion", "@remotion/transitions"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/hyperspace/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/hyperspace.tsx"
         }
       ],
       "type": "registry:component"
@@ -7076,31 +6707,6 @@
           "path": "registry/remocn/cover-ring/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/cover-ring/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "card-fan",
-      "title": "Card Fan",
-      "description": "Colourful format cards fan out of a stack with a \"Your top formats\" caption.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": [
-        "@remocn/gsh",
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/card-fan/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/card-fan/index.tsx"
-        },
-        {
-          "path": "registry/remocn/card-fan/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/card-fan/timeline.ts"
         }
       ],
       "type": "registry:component"
@@ -9155,21 +8761,6 @@
           "path": "registry/remocn/stripe-count/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/stripe-count/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "window-trail",
-      "title": "Window Trail",
-      "description": "An orange window sweeps over 'Old look.' and leaves 'New look, same product.' behind it.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/window-trail/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/window-trail.tsx"
         }
       ],
       "type": "registry:component"
@@ -11937,21 +11528,6 @@
       "type": "registry:component"
     },
     {
-      "name": "replay-wipe",
-      "title": "Replay Wipe",
-      "description": "Broadcast-style replay wipes cut between two shots under a LIVE frame.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/replay-wipe/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/replay-wipe.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "bass-drop",
       "title": "Bass Drop",
       "description": "A trailer build-up breathes in, then drops into the big gradient logo with a tracked tagline.",
@@ -13946,30 +13522,6 @@
       "type": "registry:component"
     },
     {
-      "name": "balance-beam",
-      "title": "Balance Beam",
-      "description": "A seesaw tips as one remocn block outweighs a pile of hours, tools and revisions.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": [
-        "@remocn/glide",
-        "@remocn/frame-rate",
-        "@remocn/timeline"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn/balance-beam/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/balance-beam/index.tsx"
-        },
-        {
-          "path": "registry/remocn/balance-beam/timeline.ts",
-          "type": "registry:component",
-          "target": "components/remocn/balance-beam/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "domino-run",
       "title": "Domino Run",
       "description": "Dominoes fall in a chain, growing larger until a 10x stat is set off.",
@@ -14375,21 +13927,6 @@
           "path": "registry/remocn/column-slide/index.tsx",
           "type": "registry:component",
           "target": "components/remocn/column-slide.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "ring-cut",
-      "title": "Ring Cut",
-      "description": "A circular cut expands from a chosen origin to swap one scene for the next.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/ring-cut/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/ring-cut.tsx"
         }
       ],
       "type": "registry:component"
@@ -15331,21 +14868,6 @@
       "type": "registry:component"
     },
     {
-      "name": "diagonal-split",
-      "title": "Diagonal Split",
-      "description": "A diagonal seam slides one scene away to reveal the next with a warm band.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/diagonal-split/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/diagonal-split.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
       "name": "slit-reveal",
       "title": "Slit Reveal",
       "description": "A point of light draws a hairline that opens onto a product scene, with a glow ring below.",
@@ -15612,21 +15134,6 @@
           "path": "registry/remocn/light-trail-write/timeline.ts",
           "type": "registry:component",
           "target": "components/remocn/light-trail-write/timeline.ts"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "color-bars",
-      "title": "Color Bars",
-      "description": "Slanted fluted color bars whip across the frame and swap the outgoing shot for the incoming one.",
-      "dependencies": ["remotion", "@remotion/google-fonts"],
-      "registryDependencies": ["@remocn/glide", "@remocn/frame-rate"],
-      "files": [
-        {
-          "path": "registry/remocn/color-bars/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/color-bars.tsx"
         }
       ],
       "type": "registry:component"
@@ -20801,40 +20308,6 @@
           "path": "registry/remocn-templates/fomo-limit-orders/ui.tsx",
           "type": "registry:component",
           "target": "components/remocn/templates/fomo-limit-orders/ui.tsx"
-        }
-      ],
-      "type": "registry:component"
-    },
-    {
-      "name": "goinsight-overview",
-      "title": "GoInsight · Overview",
-      "description": "A transparent 180-frame title-to-UI shot with three foreground glass metrics and camera perspective, composed from Centered Word Build, Inline Pill Takeover and Growth Line.",
-      "dependencies": ["remotion"],
-      "registryDependencies": [
-        "@remocn/centered-word-build",
-        "@remocn/inline-pill-takeover",
-        "@remocn/growth-line"
-      ],
-      "files": [
-        {
-          "path": "registry/remocn-templates/goinsight-overview/index.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/templates/goinsight-overview/index.tsx"
-        },
-        {
-          "path": "registry/remocn-templates/goinsight-overview/motion.ts",
-          "type": "registry:component",
-          "target": "components/remocn/templates/goinsight-overview/motion.ts"
-        },
-        {
-          "path": "registry/remocn-templates/goinsight-overview/assets.ts",
-          "type": "registry:component",
-          "target": "components/remocn/templates/goinsight-overview/assets.ts"
-        },
-        {
-          "path": "registry/remocn-templates/goinsight-overview/glass-metrics.tsx",
-          "type": "registry:component",
-          "target": "components/remocn/templates/goinsight-overview/glass-metrics.tsx"
         }
       ],
       "type": "registry:component"

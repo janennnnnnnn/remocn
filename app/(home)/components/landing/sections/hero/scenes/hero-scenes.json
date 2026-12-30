@@ -54,7 +54,7 @@
         "props": {}
       },
       {
-        "name": "chromatic-wave",
+        "name": "rgb-glitch-text",
         "start": 0,
         "zoom": 1,
         "end": "hold",
@@ -64,7 +64,7 @@
         "props": {}
       },
       {
-        "name": "kinetic-center-build",
+        "name": "centered-word-build",
         "start": 0,
         "zoom": 1,
         "end": "hold",
@@ -175,7 +175,7 @@
         "props": {}
       },
       {
-        "name": "page-turn",
+        "name": "slide-swap",
         "start": 0,
         "zoom": 1,
         "end": "hold",
@@ -205,7 +205,7 @@
         "props": {}
       },
       {
-        "name": "kinetic-warp",
+        "name": "stretch-in",
         "start": 0,
         "zoom": 0.5,
         "end": "hold",

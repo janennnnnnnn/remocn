@@ -111,9 +111,6 @@
       "@/components/remocn/blur-out-up": [
         "./registry/remocn/blur-out-up/index.tsx"
       ],
-      "@/components/remocn/kinetic-center-build": [
-        "./registry/remocn/kinetic-center-build/index.tsx"
-      ],
       "@/components/remocn/per-character-rise": [
         "./registry/remocn/per-character-rise/index.tsx"
       ],

@@ -9,7 +9,7 @@ useWhen:
   - "A playful edit beat that shows removal, then the better word taking its place."
   - "A closing line where the replacement is the payoff after a dashed cut outline."
 avoidWhen:
-  - "The swap should be quiet and fast - use `strikethrough-replace`."
+  - "The swap should be quiet and fast - use `caret-swap`."
   - "You want several words cycling beside a fixed prefix - use `inline-word-roll`."
   - "No gag is needed, just a clean replacement - use `fade-through`."
 askedAs:
@@ -42,7 +42,7 @@ npx shadcn@latest add @remocn/scissors-cut
 - Beyond `speed` and `delay`, the `timing` prop moves or stretches each step by id: `enter`, `room`, `dash`, `scissorsIn`, `cut`, `scissorsOut`, `lift`, `reflow`, `replacement`, `close`. Counts are 30 fps frames.
 - Letter widths are measured before the first frame (held with `delayRender`), so the reflow lands without a jump.
 
-For a quiet, fast swap use [Strikethrough Replace](/docs/typography/strikethrough-replace).
+For a quiet, fast swap use [Caret Swap](/docs/typography/caret-swap).
 
 ## Good to know
 

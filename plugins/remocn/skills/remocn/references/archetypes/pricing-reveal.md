@@ -27,7 +27,7 @@ Transitions: Lead→ColumnsEnter `slide({ direction: "from-bottom" })` from `@re
 | ColumnsEnter | `staggered-fade-up` (column group, 8f stagger, spring `damping:18`) | **`pricing-column`** — tier card atom |
 | RecommendFocus | `micro-scale-fade` (recommended lift + scale 1→1.05), `spring-scale-in` ("Popular" badge), `check-list` (features drawing in, 6f stagger) | orchestrated by **`plan-table`** |
 | PriceLand | `slot-machine-roll` (price with `$` prefix + suffix `/mo`), `inline-highlight` (/mo emphasis) | — |
-| CTA | `kinetic-center-build` (CTA headline, word-by-word), `spring-scale-in` (button entrance, `damping:8`), `shimmer-sweep` (single sweep on button) | — |
+| CTA | `centered-word-build` (CTA headline, word-by-word), `spring-scale-in` (button entrance, `damping:8`), `shimmer-sweep` (single sweep on button) | — |
 
 `pricing-column` and `plan-table` are not in the catalog — build both:
 

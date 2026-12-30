@@ -50,16 +50,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.config,
       ),
   },
-  "goinsight-overview": {
-    load: () =>
-      import("@/registry/remocn-templates/goinsight-overview").then((m) => ({
-        default: m.GoInsightOverview,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn-templates/goinsight-overview/config").then(
-        (m) => m.config,
-      ),
-  },
   "orbit-node-pill": {
     load: () =>
       import("@/registry/remocn/orbit-node-pill").then((m) => ({
@@ -194,16 +184,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn-templates/fomo-limit-orders").then(
         (m) => m.fomoLimitOrdersConfig,
-      ),
-  },
-  "shader-spiral-pass": {
-    load: () =>
-      import("@/components/docs/examples/shader-spiral-pass-example").then(
-        (m) => ({ default: m.ShaderSpiralPassExampleScene }),
-      ),
-    loadConfig: () =>
-      import("@/registry/remocn/shader-spiral-pass/config").then(
-        (m) => m.shaderSpiralPassConfig,
       ),
   },
   "shader-light-tunnel": {
@@ -494,16 +474,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.focusBlurResolveConfig,
       ),
   },
-  "line-by-line-slide": {
-    load: () =>
-      import("@/registry/remocn/line-by-line-slide").then((m) => ({
-        default: m.LineByLineSlide,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/line-by-line-slide/config").then(
-        (m) => m.lineByLineSlideConfig,
-      ),
-  },
   "per-word-crossfade": {
     load: () =>
       import("@/registry/remocn/per-word-crossfade").then((m) => ({
@@ -554,16 +524,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.shortSlideRightConfig,
       ),
   },
-  "kinetic-center-build": {
-    load: () =>
-      import("@/registry/remocn/kinetic-center-build").then((m) => ({
-        default: m.KineticCenterBuild,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/kinetic-center-build/config").then(
-        (m) => m.kineticCenterBuildConfig,
-      ),
-  },
   "short-slide-down": {
     load: () =>
       import("@/registry/remocn/short-slide-down").then((m) => ({
@@ -612,16 +572,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/inline-highlight/config").then(
         (m) => m.inlineHighlightConfig,
-      ),
-  },
-  "strikethrough-replace": {
-    load: () =>
-      import("@/registry/remocn/strikethrough-replace").then((m) => ({
-        default: m.StrikethroughReplace,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/strikethrough-replace/config").then(
-        (m) => m.strikethroughReplaceConfig,
       ),
   },
   "staggered-fade-up": {
@@ -704,16 +654,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.matrixDecodeConfig,
       ),
   },
-  "gooey-morph": {
-    load: () =>
-      import("@/registry/remocn/gooey-morph").then((m) => ({
-        default: m.GooeyMorph,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/gooey-morph/config").then(
-        (m) => m.gooeyMorphConfig,
-      ),
-  },
   "stretch-in": {
     load: () =>
       import("@/registry/remocn/stretch-in").then((m) => ({
@@ -722,16 +662,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/stretch-in/config").then(
         (m) => m.stretchInConfig,
-      ),
-  },
-  "selection-snap": {
-    load: () =>
-      import("@/registry/remocn/selection-snap").then((m) => ({
-        default: m.SelectionSnap,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/selection-snap/config").then(
-        (m) => m.selectionSnapConfig,
       ),
   },
   "echo-stack": {
@@ -762,16 +692,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/ring-text/config").then(
         (m) => m.ringTextConfig,
-      ),
-  },
-  "period-drop": {
-    load: () =>
-      import("@/registry/remocn/period-drop").then((m) => ({
-        default: m.PeriodDrop,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/period-drop/config").then(
-        (m) => m.periodDropConfig,
       ),
   },
   "outline-trace": {
@@ -824,16 +744,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.typeRepeaterConfig,
       ),
   },
-  "chromatic-wave": {
-    load: () =>
-      import("@/registry/remocn/chromatic-wave").then((m) => ({
-        default: m.ChromaticWave,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/chromatic-wave/config").then(
-        (m) => m.chromaticWaveConfig,
-      ),
-  },
   "extrude-pop": {
     load: () =>
       import("@/registry/remocn/extrude-pop").then((m) => ({
@@ -852,26 +762,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/perspective-squeeze/config").then(
         (m) => m.perspectiveSqueezeConfig,
-      ),
-  },
-  "kinetic-morph-text": {
-    load: () =>
-      import("@/registry/remocn/kinetic-morph-text").then((m) => ({
-        default: m.KineticMorphText,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/kinetic-morph-text/config").then(
-        (m) => m.kineticMorphTextConfig,
-      ),
-  },
-  "kinetic-warp": {
-    load: () =>
-      import("@/registry/remocn/kinetic-warp").then((m) => ({
-        default: m.KineticWarp,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/kinetic-warp/config").then(
-        (m) => m.kineticWarpConfig,
       ),
   },
   "rgb-glitch-text": {
@@ -1514,16 +1404,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/dither-dissolve/config").then(
         (m) => m.ditherDissolveConfig,
-      ),
-  },
-  "perlin-dissolve": {
-    load: () =>
-      import("@/components/docs/examples/perlin-dissolve-example").then(
-        (m) => ({ default: m.PerlinDissolveExampleScene }),
-      ),
-    loadConfig: () =>
-      import("@/registry/remocn/perlin-dissolve/config").then(
-        (m) => m.perlinDissolveConfig,
       ),
   },
   "smoke-dissolve": {
@@ -2604,16 +2484,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.zoomBlurConfig,
       ),
   },
-  "lens-zoom": {
-    load: () =>
-      import("@/components/docs/examples/lens-zoom-example").then((m) => ({
-        default: m.LensZoomExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/lens-zoom/config").then(
-        (m) => m.lensZoomConfig,
-      ),
-  },
   "glitch-cut": {
     load: () =>
       import("@/components/docs/examples/glitch-cut-example").then((m) => ({
@@ -2624,16 +2494,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.glitchCutConfig,
       ),
   },
-  "ember-burn": {
-    load: () =>
-      import("@/components/docs/examples/ember-burn-example").then((m) => ({
-        default: m.EmberBurnExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/ember-burn/config").then(
-        (m) => m.emberBurnConfig,
-      ),
-  },
   "particle-dissolve": {
     load: () =>
       import("@/components/docs/examples/particle-dissolve-example").then(
@@ -2642,26 +2502,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/particle-dissolve/config").then(
         (m) => m.particleDissolveConfig,
-      ),
-  },
-  "grid-wave": {
-    load: () =>
-      import("@/components/docs/examples/grid-wave-example").then((m) => ({
-        default: m.GridWaveExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/grid-wave/config").then(
-        (m) => m.gridWaveConfig,
-      ),
-  },
-  displacement: {
-    load: () =>
-      import("@/components/docs/examples/displacement-example").then((m) => ({
-        default: m.DisplacementExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/displacement/config").then(
-        (m) => m.displacementConfig,
       ),
   },
   "vhs-filter": {
@@ -3116,16 +2956,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/scribble-circle/config").then(
         (m) => m.scribbleCircleConfig,
-      ),
-  },
-  "page-turn": {
-    load: () =>
-      import("@/components/docs/examples/page-turn-example").then((m) => ({
-        default: m.PageTurnExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/page-turn/config").then(
-        (m) => m.pageTurnConfig,
       ),
   },
   "ink-arrow": {
@@ -4007,38 +3837,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.irisWipeConfig,
       ),
   },
-  "venetian-blinds": {
-    load: () =>
-      import("@/components/docs/examples/venetian-blinds-example").then(
-        (m) => ({
-          default: m.VenetianBlindsExampleScene,
-        }),
-      ),
-    loadConfig: () =>
-      import("@/registry/remocn/venetian-blinds/config").then(
-        (m) => m.venetianBlindsConfig,
-      ),
-  },
-  "paper-tear": {
-    load: () =>
-      import("@/components/docs/examples/paper-tear-example").then((m) => ({
-        default: m.PaperTearExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/paper-tear/config").then(
-        (m) => m.paperTearConfig,
-      ),
-  },
-  "pixel-sort": {
-    load: () =>
-      import("@/components/docs/examples/pixel-sort-example").then((m) => ({
-        default: m.PixelSortExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/pixel-sort/config").then(
-        (m) => m.pixelSortConfig,
-      ),
-  },
   "light-leak": {
     load: () =>
       import("@/components/docs/examples/light-leak-example").then((m) => ({
@@ -4047,16 +3845,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/light-leak/config").then(
         (m) => m.lightLeakConfig,
-      ),
-  },
-  hyperspace: {
-    load: () =>
-      import("@/components/docs/examples/hyperspace-example").then((m) => ({
-        default: m.HyperspaceExampleScene,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/hyperspace/config").then(
-        (m) => m.hyperspaceConfig,
       ),
   },
   "orbit-lock": {
@@ -4899,14 +4687,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.coverRingConfig,
       ),
   },
-  "card-fan": {
-    load: () =>
-      import("@/registry/remocn/card-fan").then((m) => ({
-        default: m.CardFan,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/card-fan/config").then((m) => m.cardFanConfig),
-  },
   "tilt-settle-list": {
     load: () =>
       import("@/registry/remocn/tilt-settle-list").then((m) => ({
@@ -5721,16 +5501,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/stripe-count/config").then(
         (m) => m.stripeCountConfig,
-      ),
-  },
-  "window-trail": {
-    load: () =>
-      import("@/registry/remocn/window-trail").then((m) => ({
-        default: m.WindowTrail,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/window-trail/config").then(
-        (m) => m.windowTrailConfig,
       ),
   },
   "fuchidori-count": {
@@ -6869,16 +6639,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.versusSplitConfig,
       ),
   },
-  "replay-wipe": {
-    load: () =>
-      import("@/registry/remocn/replay-wipe").then((m) => ({
-        default: m.ReplayWipe,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/replay-wipe/config").then(
-        (m) => m.replayWipeConfig,
-      ),
-  },
   "bass-drop": {
     load: () =>
       import("@/registry/remocn/bass-drop").then((m) => ({
@@ -7741,16 +7501,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.fractionSplitConfig,
       ),
   },
-  "balance-beam": {
-    load: () =>
-      import("@/registry/remocn/balance-beam").then((m) => ({
-        default: m.BalanceBeam,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/balance-beam/config").then(
-        (m) => m.balanceBeamConfig,
-      ),
-  },
   "domino-run": {
     load: () =>
       import("@/registry/remocn/domino-run").then((m) => ({
@@ -7926,14 +7676,6 @@ const registry: Record<string, RegistryEntry> = {
       import("@/registry/remocn/column-slide/config").then(
         (m) => m.columnSlideConfig,
       ),
-  },
-  "ring-cut": {
-    load: () =>
-      import("@/registry/remocn/ring-cut").then((m) => ({
-        default: m.RingCut,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/ring-cut/config").then((m) => m.ringCutConfig),
   },
   "quadtree-mark": {
     load: () =>
@@ -8335,16 +8077,6 @@ const registry: Record<string, RegistryEntry> = {
         (m) => m.hairlineOpenConfig,
       ),
   },
-  "diagonal-split": {
-    load: () =>
-      import("@/registry/remocn/diagonal-split").then((m) => ({
-        default: m.DiagonalSplit,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/diagonal-split/config").then(
-        (m) => m.diagonalSplitConfig,
-      ),
-  },
   "slit-reveal": {
     load: () =>
       import("@/registry/remocn/slit-reveal").then((m) => ({
@@ -8463,16 +8195,6 @@ const registry: Record<string, RegistryEntry> = {
     loadConfig: () =>
       import("@/registry/remocn/light-trail-write/config").then(
         (m) => m.lightTrailWriteConfig,
-      ),
-  },
-  "color-bars": {
-    load: () =>
-      import("@/registry/remocn/color-bars").then((m) => ({
-        default: m.ColorBars,
-      })),
-    loadConfig: () =>
-      import("@/registry/remocn/color-bars/config").then(
-        (m) => m.colorBarsConfig,
       ),
   },
   "grid-montage": {

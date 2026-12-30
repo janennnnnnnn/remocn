@@ -131,8 +131,8 @@ describe("searchComponents", () => {
 
 describe("name lookup", () => {
   it("normalizes registry-style input", () => {
-    expect(normalizeName("@remocn/Kinetic Center Build")).toBe(
-      "kinetic-center-build",
+    expect(normalizeName("@remocn/Centered Word Build")).toBe(
+      "centered-word-build",
     );
     expect(normalizeName("typography/typewriter.md")).toBe("typewriter");
   });

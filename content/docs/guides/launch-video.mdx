@@ -75,9 +75,7 @@ Your agent installs these for you. To install them yourself, run the commands in
 | Pain | [Scale Down Fade](/docs/typography/scale-down-fade) | `npx shadcn@latest add @remocn/scale-down-fade` |
 | Reveal | [Swirl](/docs/shaders/components/shader-swirl) | `npx shadcn@latest add @remocn/shader-swirl` |
 | Tagline | [Short Slide Right](/docs/typography/short-slide-right) | `npx shadcn@latest add @remocn/short-slide-right` |
-| Positioning | [Kinetic Center Build](/docs/typography/kinetic-center-build) | `npx shadcn@latest add @remocn/kinetic-center-build` |
 | Montage | [Color Panels](/docs/shaders/components/shader-color-panels), [Warp](/docs/shaders/components/shader-warp), [Mesh Gradient](/docs/shaders/components/shader-mesh-gradient), [Voronoi](/docs/shaders/components/shader-voronoi), [Metaballs](/docs/shaders/components/shader-metaballs), [God Rays](/docs/shaders/components/shader-god-rays) | `npx shadcn@latest add @remocn/shader-color-panels` (and the same for each) |
-| Value | [Line-by-Line Slide](/docs/typography/line-by-line-slide) | `npx shadcn@latest add @remocn/line-by-line-slide` |
 | Outro | [Smoke Ring](/docs/shaders/components/shader-smoke-ring) | `npx shadcn@latest add @remocn/shader-smoke-ring` |
 | Whole video | [Simplex Noise](/docs/shaders/components/shader-simplex-noise) background, [Dithering](/docs/shaders/components/shader-dithering) transitions | `npx shadcn@latest add @remocn/shader-simplex-noise` |
 
@@ -86,7 +84,6 @@ The install beat is a typed terminal line; your agent builds it, or you can use 
 All of them at once:
 
 ```bash
-npx shadcn@latest add @remocn/scale-down-fade @remocn/shader-swirl @remocn/short-slide-right @remocn/kinetic-center-build @remocn/shader-color-panels @remocn/shader-warp @remocn/shader-mesh-gradient @remocn/shader-voronoi @remocn/shader-metaballs @remocn/shader-god-rays @remocn/line-by-line-slide @remocn/shader-smoke-ring @remocn/shader-simplex-noise @remocn/shader-dithering
 ```
 
 ## How do I make a launch video for my product with Claude Code?
@@ -167,11 +164,11 @@ Remotion project, using remocn components — install anything you need with
 2. Reveal — "Meet <PRODUCT NAME>", uncovered by a swirling shader transition
    (shader-swirl as a transition cover).
 3. Tagline — "<TAGLINE>" (short-slide-right).
-4. Positioning — "<LIKE X, FOR Y>", assembling word by word (kinetic-center-build).
+4. Positioning — "<LIKE X, FOR Y>", assembling word by word (centered-word-build).
 5. Montage — six hard cuts, one per feature: a fullscreen shader background
    (color-panels, warp, mesh-gradient, voronoi, metaballs, god-rays), a dark
    scrim, and one label each: <SIX FEATURE LABELS>.
-6. Value — three claims stacking line by line (line-by-line-slide):
+6. Value — three claims stacking line by line (mask-reveal-up):
    <THREE CLAIMS>.
 7. Install — a short title beat, then a terminal line that types itself:
    `<INSTALL COMMAND OR CTA>`.

@@ -64,7 +64,7 @@ const BLOCK: Record<Effect, string> = {
   halftone: "halftone-print",
   extrude: "extrude-pop",
   outline: "outline-trace",
-  wave: "chromatic-wave",
+  wave: "rgb-glitch-text",
   echo: "echo-stack",
   stretch: "stretch-in",
   tracking: "tracking-in",

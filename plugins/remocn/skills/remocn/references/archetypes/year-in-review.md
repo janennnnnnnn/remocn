@@ -11,7 +11,7 @@ Duration scales with N stats: `total = 90 (intro) + N×120 (stat-beats) − N×1
 
 | Frames (N=4) | Beat | What happens |
 |---|---|---|
-| 0–90 | **IntroTitle** | year kicker builds glyph-by-glyph via `kinetic-center-build` (per-glyph spring, damping 14, stagger 2f); "Year in review" subtitle enters via `soft-blur-in` (blur 12→0px, 24f); full beat exits via `blur-out-up` |
+| 0–90 | **IntroTitle** | year kicker builds glyph-by-glyph via `centered-word-build` (per-glyph spring, damping 14, stagger 2f); "Year in review" subtitle enters via `soft-blur-in` (blur 12→0px, 24f); full beat exits via `blur-out-up` |
 | 90–210 | **StatBeat #1** | `rolling-number` counts 0→target over 45f ease-out; label enters via `staggered-fade-up` (stagger 24f); number pulses `spring-scale-in` 1.0→1.06→1.0 (damping 8) at roll end; aligned left |
 | 210–330 | **StatBeat #2** | same structure, aligned right; label stagger tightens to 16f |
 | 330–450 | **StatBeat #3** | aligned left; label stagger 16f; optional `animated-line-chart` trend line below the number |
@@ -24,7 +24,7 @@ Transitions: Intro → Beat #1 `slide({ direction: "from-bottom" })` from `@remo
 
 | Beat | Catalog components | New component needed |
 |---|---|---|
-| IntroTitle | `kinetic-center-build` (year glyph), `soft-blur-in` (subtitle), `blur-out-up` (exit), `shader-dot-orbit` (static bg, opacity 0.06) | — |
+| IntroTitle | `centered-word-build` (year glyph), `soft-blur-in` (subtitle), `blur-out-up` (exit), `shader-dot-orbit` (static bg, opacity 0.06) | — |
 | StatBeat #1–N | `rolling-number` (plain large integer), `number-wheel` (integer ≤6 digits or countdown), `slot-machine-roll` (prefix/suffix: `$4.2M`, `98.4%`), `staggered-fade-up` (label), `spring-scale-in` (roll-end pulse), `blur-out-up` (exit); optionally `animated-bar-chart` or `animated-line-chart` as a secondary trend lane below the number | **`stat-beat`** — full-frame single-metric scene: large number component + label + optional delta badge; owns `align` prop (`"left"\|"center"\|"right"`); wraps the correct number component based on value shape; transparent bg |
 | RecapWall | `staggered-fade-up` (grid entries), `micro-scale-fade` (accent stat pulse), `tracking-in` (CTA), `shader-dot-orbit` (same static bg, continuity) | **`stat-recap`** — 2×⌈N/2⌉ grid of stat cells with staggered entry and optional CTA row; transparent bg |
 

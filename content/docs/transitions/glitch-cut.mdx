@@ -68,7 +68,7 @@ routing that swaps in the CSS fallback where the browser has no html-in-canvas.
 ## Determinism
 
 Every pixel is a pure function of the transition's progress. The slice
-displacement, the block corruption and the per-slice handover all come from a
+glitch-cut, the block corruption and the per-slice handover all come from a
 hash seeded on the slice index and on a 22-step clock derived from progress —
 no wall-clock time, no state carried between frames. The same frame renders
 identically on every machine and in every chunk, so parallel and server-side
@@ -95,7 +95,7 @@ has no effect there.
       type: "number",
       default: "1",
       description:
-        "Overall displacement. Scales how far slices and corrupted blocks slide sideways. 0 leaves the geometry intact and keeps only the channel split.",
+        "Overall glitch-cut. Scales how far slices and corrupted blocks slide sideways. 0 leaves the geometry intact and keeps only the channel split.",
     },
     {
       name: "slices",

@@ -9,8 +9,8 @@ useWhen:
   - "A tagline that turns one word into another with a physical, elastic gesture."
   - "A playful interaction moment where a cursor is part of the story."
 avoidWhen:
-  - "The word change should morph letters smoothly, with no cursor - use `kinetic-morph-text`."
-  - "You just want an edit-style swap - use `strikethrough-replace`."
+  - "The word change should morph letters smoothly, with no cursor - use `per-word-crossfade`."
+  - "You just want an edit-style swap - use `caret-swap`."
   - "A single word only needs to pop onto screen - use `spring-scale-in`."
 askedAs:
   - "stretching word snaps"
@@ -43,7 +43,7 @@ npx shadcn@latest add @remocn/rubberband-word
 - Long words shrink: the type size is the smaller of 27% of the frame height and what fits the longer of the two words in 54% of the frame width.
 - The cursor is a black arrow with a white outline. Its look is not a prop; change it in the copied file.
 
-For a smooth letter morph with no cursor use [Kinetic Morph Text](/docs/typography/kinetic-morph-text).
+For a smooth letter morph with no cursor use [Per-Word Crossfade](/docs/typography/per-word-crossfade).
 
 ## Good to know
 

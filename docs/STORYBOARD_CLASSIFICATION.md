@@ -27,12 +27,6 @@
 | [Centered Word Build](http://localhost:3000/docs/typography/centered-word-build) | Typography | Payoff · 展示结果、Logo + CTA · 品牌与行动 |
 | [Gradient Scale Cut Text](http://localhost:3000/docs/typography/gradient-scale-cut-text) | Typography | 按文案可复用 |
 | [Rush Type](http://localhost:3000/docs/typography/rush-type) | Typography | 按文案可复用 |
-| [Kinetic Center Build](http://localhost:3000/docs/typography/kinetic-center-build) | Typography | Payoff · 展示结果、Logo + CTA · 品牌与行动 |
-| [Kinetic Warp](http://localhost:3000/docs/typography/kinetic-warp) | Typography | 按文案可复用 |
-| [Chromatic Wave](http://localhost:3000/docs/typography/chromatic-wave) | Typography | 按文案可复用 |
-| [Gooey Morph](http://localhost:3000/docs/typography/gooey-morph) | Typography | 按文案可复用 |
-| [Selection Snap](http://localhost:3000/docs/typography/selection-snap) | Typography | 按文案可复用 |
-| [Period Drop](http://localhost:3000/docs/typography/period-drop) | Typography | Logo + CTA · 品牌与行动 |
 | [Headline to Line](http://localhost:3000/docs/typography/headline-to-line) | Typography | Fix · 展示解决方案、Logo + CTA · 品牌与行动 |
 | [Grid Montage](http://localhost:3000/docs/media/grid-montage) | Media | Fix · 展示解决方案、Payoff · 展示结果 |
 | [Shards to Grid](http://localhost:3000/docs/media/shards-to-grid) | Media | Fix · 展示解决方案、Payoff · 展示结果 |
@@ -45,7 +39,6 @@
 |---|---|---|
 | [Word Stream](http://localhost:3000/docs/typography/word-stream) | Typography | Fix · 展示解决方案 |
 | [Per-Word Crossfade](http://localhost:3000/docs/typography/per-word-crossfade) | Typography | Fix · 展示解决方案、Payoff · 展示结果 |
-| [Line-by-Line Slide](http://localhost:3000/docs/typography/line-by-line-slide) | Typography | Fix · 展示解决方案、Payoff · 展示结果 |
 | [Notification Avalanche](http://localhost:3000/docs/product-scenes/notification-avalanche) | Product Scenes | 按文案可复用 |
 
 ## Fix · 展示解决方案
@@ -54,8 +47,6 @@
 |---|---|---|
 | [Caret Swap](http://localhost:3000/docs/typography/caret-swap) | Typography | 按文案可复用 |
 | [Typed Split Wipe](http://localhost:3000/docs/typography/typed-split-wipe) | Typography | 按文案可复用 |
-| [Strikethrough Replace](http://localhost:3000/docs/typography/strikethrough-replace) | Typography | Problem · 说明问题、Payoff · 展示结果 |
-| [Kinetic Morph Text](http://localhost:3000/docs/typography/kinetic-morph-text) | Typography | Hook · 吸引注意、Payoff · 展示结果 |
 | [Mask Reveal Up](http://localhost:3000/docs/typography/mask-reveal-up) | Typography | Hook · 吸引注意、Payoff · 展示结果 |
 | [Marker Highlight](http://localhost:3000/docs/typography/marker-highlight) | Typography | Problem · 说明问题、Payoff · 展示结果 |
 | [Typewriter](http://localhost:3000/docs/typography/typewriter) | Typography | Problem · 说明问题、Logo + CTA · 品牌与行动 |
@@ -65,7 +56,6 @@
 | [Glass Code Walk](http://localhost:3000/docs/ui-blocks/glass-code-walk) | UI Blocks | 按文案可复用 |
 | [Terminal Cursor Zoom](http://localhost:3000/docs/ui-blocks/terminal-cursor-zoom) | UI Blocks | 按文案可复用 |
 | [Border Beam](http://localhost:3000/docs/ui-blocks/border-beam) | UI Blocks | Hook · 吸引注意、Logo + CTA · 品牌与行动 |
-| [Card Fan](http://localhost:3000/docs/ui-blocks/card-fan) | UI Blocks | 按文案可复用 |
 | [Glow Born Card](http://localhost:3000/docs/ui-blocks/glow-born-card) | UI Blocks | Hook · 吸引注意 |
 | [Pill Morph](http://localhost:3000/docs/ui-blocks/pill-morph) | UI Blocks | Hook · 吸引注意、Logo + CTA · 品牌与行动 |
 | [Card Push Line](http://localhost:3000/docs/ui-blocks/card-push-line) | UI Blocks | 按文案可复用 |
@@ -99,7 +89,6 @@
 | [Number Wheel](http://localhost:3000/docs/typography/number-wheel) | Typography | Hook · 吸引注意、Problem · 说明问题 |
 | [Exactly](http://localhost:3000/docs/typography/exactly) | Typography | 按文案可复用 |
 | [Live Ticker](http://localhost:3000/docs/numbers/live-ticker) | Numbers | Hook · 吸引注意、Problem · 说明问题 |
-| [Balance Beam](http://localhost:3000/docs/numbers/balance-beam) | Numbers | Problem · 说明问题 |
 | [Share Donut](http://localhost:3000/docs/numbers/share-donut) | Numbers | 按文案可复用 |
 | [Growth Line](http://localhost:3000/docs/numbers/growth-line) | Numbers | 按文案可复用 |
 | [Chart Morph](http://localhost:3000/docs/numbers/chart-morph) | Numbers | 按文案可复用 |
@@ -153,7 +142,6 @@ Product Showcase 是完整影片模板，属于五部分的编排容器，不放
 ## 使用注意
 
 1. Hook 不等于大标题，Problem 不等于红色报错；要由文案和真实产品任务明确语义。
-2. Before After、Duet Split 可以横跨 Problem → Payoff；Strikethrough Replace 可以横跨 Problem → Fix；Orbit Node Pill 可以用于 Fix 的协作流程，也可以用于 Payoff 的一致状态。
 3. 纯文字动效多数可跨五个部分，优先按节奏选：Hook 快、Problem 有累积、Fix 清晰、Payoff 稳定、CTA 留阅读时间。
 4. GoInsight 页面与图表数据来自产品资料；未验证的定量改善不要变成宣传承诺。模板里的示例数字需注明示意。
 5. 建议界面提供五个 Stage 筛选和“全部/通用工具/完整模板”视图，保留原技术类别过滤；当前只提供建议，没有改界面。

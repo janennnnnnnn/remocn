@@ -34,7 +34,7 @@ export type SceneTiming = {
 export interface ProductHeroContent {
   name: string;
   pitch: string;
-  entrance?: "kinetic-center-build" | "per-character-rise";
+  entrance?: "centered-word-build" | "per-character-rise";
 }
 
 export interface FeatureFrameContent {

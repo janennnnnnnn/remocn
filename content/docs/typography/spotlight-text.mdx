@@ -9,7 +9,7 @@ useWhen:
   - "An opener with a tiny mono eyebrow label above a one-line title."
 avoidWhen:
   - "You want a bright band of shine over visible text — use `shimmer-sweep`."
-  - "The headline wraps over several lines — use `line-by-line-slide`."
+  - "The headline wraps over several lines — use `mask-reveal-up`."
 askedAs:
   - "spotlight moves over dark title"
   - "developer tool headline light beam"
@@ -42,7 +42,7 @@ The headline is drawn twice: a dim copy, and a lit copy painted with a moving `r
 - Length: 132 frames of motion at 30 fps (264 at 60 fps) with the default props. That is the minimum for its `Sequence`; add your own hold on top. The Usage example below is a 60 fps composition, so the numbers it hands to Remotion are doubled, see [Frame rate](/docs/getting-started/installation#frame-rate).
 - Installs: `remotion`, `@remotion/google-fonts` from npm, plus the remocn helpers `glide`, `frame-rate`, `timeline`. The shadcn CLI copies the source into your project.
 - Fonts: loads Geist for the headline and Geist Mono for the eyebrow through `@remotion/google-fonts`. `fontFamily` changes the headline only; the eyebrow stays in Geist Mono unless you edit the copied file.
-- The headline is a single line. For a headline that wraps, use [Line by Line Slide](/docs/typography/line-by-line-slide).
+- The headline is a single line. For a headline that wraps, use [Line by Line Slide](/docs/typography/mask-reveal-up).
 
 ## Usage
 
@@ -157,4 +157,4 @@ Yes. `theme="light"` dims the line on an off-white ground and lights it dark.
 ## Related effects
 
 - [Shimmer Sweep](/docs/typography/shimmer-sweep): a bright band of shine over text that is already visible.
-- [Line by Line Slide](/docs/typography/line-by-line-slide): a headline over several lines.
+- [Line by Line Slide](/docs/typography/mask-reveal-up): a headline over several lines.
