@@ -1,6 +1,6 @@
 // Generated public catalog registry.
-export const registry={
-"shader-text-reveal": {
+export const registry = {
+  "shader-text-reveal": {
     load: () =>
       import("@/registry/remocn/shader-text-reveal").then((m) => ({
         default: m.ShaderTextReveal,
@@ -10,7 +10,7 @@ export const registry={
         (m) => m.shaderTextRevealConfig,
       ),
   },
-"per-character-rise": {
+  "per-character-rise": {
     load: () =>
       import("@/registry/remocn/per-character-rise").then((m) => ({
         default: m.PerCharacterRise,
@@ -20,7 +20,7 @@ export const registry={
         (m) => m.perCharacterRiseConfig,
       ),
   },
-"bottom-up-letters": {
+  "bottom-up-letters": {
     load: () =>
       import("@/registry/remocn/bottom-up-letters").then((m) => ({
         default: m.BottomUpLetters,
@@ -30,7 +30,7 @@ export const registry={
         (m) => m.bottomUpLettersConfig,
       ),
   },
-"top-down-letters": {
+  "top-down-letters": {
     load: () =>
       import("@/registry/remocn/top-down-letters").then((m) => ({
         default: m.TopDownLetters,
@@ -40,7 +40,7 @@ export const registry={
         (m) => m.topDownLettersConfig,
       ),
   },
-"micro-scale-fade": {
+  "micro-scale-fade": {
     load: () =>
       import("@/registry/remocn/micro-scale-fade").then((m) => ({
         default: m.MicroScaleFade,
@@ -50,7 +50,7 @@ export const registry={
         (m) => m.microScaleFadeConfig,
       ),
   },
-"scale-down-fade": {
+  "scale-down-fade": {
     load: () =>
       import("@/registry/remocn/scale-down-fade").then((m) => ({
         default: m.ScaleDownFade,
@@ -60,7 +60,7 @@ export const registry={
         (m) => m.scaleDownFadeConfig,
       ),
   },
-"focus-blur-resolve": {
+  "focus-blur-resolve": {
     load: () =>
       import("@/registry/remocn/focus-blur-resolve").then((m) => ({
         default: m.FocusBlurResolve,
@@ -70,7 +70,7 @@ export const registry={
         (m) => m.focusBlurResolveConfig,
       ),
   },
-"per-word-crossfade": {
+  "per-word-crossfade": {
     load: () =>
       import("@/registry/remocn/per-word-crossfade").then((m) => ({
         default: m.PerWordCrossfade,
@@ -80,7 +80,7 @@ export const registry={
         (m) => m.perWordCrossfadeConfig,
       ),
   },
-"word-stream": {
+  "word-stream": {
     load: () =>
       import("@/registry/remocn/word-stream").then((m) => ({
         default: m.WordStream,
@@ -90,7 +90,7 @@ export const registry={
         (m) => m.wordStreamConfig,
       ),
   },
-"fog-rise": {
+  "fog-rise": {
     load: () =>
       import("@/registry/remocn/fog-rise").then((m) => ({
         default: m.FogRise,
@@ -98,7 +98,7 @@ export const registry={
     loadConfig: () =>
       import("@/registry/remocn/fog-rise/config").then((m) => m.fogRiseConfig),
   },
-"caret-swap": {
+  "caret-swap": {
     load: () =>
       import("@/registry/remocn/caret-swap").then((m) => ({
         default: m.CaretSwap,
@@ -108,7 +108,7 @@ export const registry={
         (m) => m.caretSwapConfig,
       ),
   },
-"centered-word-build": {
+  "centered-word-build": {
     load: () =>
       import("@/registry/remocn/centered-word-build").then((m) => ({
         default: m.CenteredWordBuild,
@@ -118,7 +118,7 @@ export const registry={
         (m) => m.centeredWordBuildConfig,
       ),
   },
-"inline-pill-takeover": {
+  "inline-pill-takeover": {
     load: () =>
       import("@/registry/remocn/inline-pill-takeover").then((m) => ({
         default: m.InlinePillTakeover,
@@ -128,7 +128,7 @@ export const registry={
         (m) => m.inlinePillTakeoverConfig,
       ),
   },
-"typed-split-wipe": {
+  "typed-split-wipe": {
     load: () =>
       import("@/registry/remocn/typed-split-wipe").then((m) => ({
         default: m.TypedSplitWipe,
@@ -138,7 +138,7 @@ export const registry={
         (m) => m.typedSplitWipeConfig,
       ),
   },
-"gradient-scale-cut-text": {
+  "gradient-scale-cut-text": {
     load: () =>
       import("@/registry/remocn/gradient-scale-cut-text").then((m) => ({
         default: m.GradientScaleCutText,
@@ -148,7 +148,7 @@ export const registry={
         (m) => m.gradientScaleCutTextConfig,
       ),
   },
-"rush-type": {
+  "rush-type": {
     load: () =>
       import("@/registry/remocn/rush-type").then((m) => ({
         default: m.RushType,
@@ -158,7 +158,7 @@ export const registry={
         (m) => m.rushTypeConfig,
       ),
   },
-"strikethrough-replace": {
+  "strikethrough-replace": {
     load: () =>
       import("@/registry/remocn/strikethrough-replace").then((m) => ({
         default: m.StrikethroughReplace,
@@ -168,7 +168,7 @@ export const registry={
         (m) => m.strikethroughReplaceConfig,
       ),
   },
-"kinetic-center-build": {
+  "kinetic-center-build": {
     load: () =>
       import("@/registry/remocn/kinetic-center-build").then((m) => ({
         default: m.KineticCenterBuild,
@@ -178,7 +178,7 @@ export const registry={
         (m) => m.kineticCenterBuildConfig,
       ),
   },
-"kinetic-morph-text": {
+  "kinetic-morph-text": {
     load: () =>
       import("@/registry/remocn/kinetic-morph-text").then((m) => ({
         default: m.KineticMorphText,
@@ -188,7 +188,7 @@ export const registry={
         (m) => m.kineticMorphTextConfig,
       ),
   },
-"kinetic-warp": {
+  "kinetic-warp": {
     load: () =>
       import("@/registry/remocn/kinetic-warp").then((m) => ({
         default: m.KineticWarp,
@@ -198,7 +198,7 @@ export const registry={
         (m) => m.kineticWarpConfig,
       ),
   },
-"mask-reveal-up": {
+  "mask-reveal-up": {
     load: () =>
       import("@/registry/remocn/mask-reveal-up").then((m) => ({
         default: m.MaskRevealUp,
@@ -208,7 +208,7 @@ export const registry={
         (m) => m.maskRevealUpConfig,
       ),
   },
-"marker-highlight": {
+  "marker-highlight": {
     load: () =>
       import("@/registry/remocn/marker-highlight").then((m) => ({
         default: m.MarkerHighlight,
@@ -218,7 +218,7 @@ export const registry={
         (m) => m.markerHighlightConfig,
       ),
   },
-"shimmer-sweep": {
+  "shimmer-sweep": {
     load: () =>
       import("@/registry/remocn/shimmer-sweep").then((m) => ({
         default: m.ShimmerSweep,
@@ -228,7 +228,7 @@ export const registry={
         (m) => m.shimmerSweepConfig,
       ),
   },
-typewriter: {
+  typewriter: {
     load: () =>
       import("@/registry/remocn/typewriter").then((m) => ({
         default: m.Typewriter,
@@ -238,7 +238,7 @@ typewriter: {
         (m) => m.typewriterConfig,
       ),
   },
-"number-wheel": {
+  "number-wheel": {
     load: () =>
       import("@/registry/remocn/number-wheel").then((m) => ({
         default: m.NumberWheel,
@@ -248,7 +248,7 @@ typewriter: {
         (m) => m.numberWheelConfig,
       ),
   },
-"rolodex-flip": {
+  "rolodex-flip": {
     load: () =>
       import("@/components/docs/examples/rolodex-flip-example").then((m) => ({
         default: m.RolodexFlipExampleScene,
@@ -258,7 +258,7 @@ typewriter: {
         (m) => m.rolodexFlipConfig,
       ),
   },
-"chromatic-wave": {
+  "chromatic-wave": {
     load: () =>
       import("@/registry/remocn/chromatic-wave").then((m) => ({
         default: m.ChromaticWave,
@@ -268,7 +268,7 @@ typewriter: {
         (m) => m.chromaticWaveConfig,
       ),
   },
-"gooey-morph": {
+  "gooey-morph": {
     load: () =>
       import("@/registry/remocn/gooey-morph").then((m) => ({
         default: m.GooeyMorph,
@@ -278,7 +278,7 @@ typewriter: {
         (m) => m.gooeyMorphConfig,
       ),
   },
-"selection-snap": {
+  "selection-snap": {
     load: () =>
       import("@/registry/remocn/selection-snap").then((m) => ({
         default: m.SelectionSnap,
@@ -288,7 +288,7 @@ typewriter: {
         (m) => m.selectionSnapConfig,
       ),
   },
-"period-drop": {
+  "period-drop": {
     load: () =>
       import("@/registry/remocn/period-drop").then((m) => ({
         default: m.PeriodDrop,
@@ -298,7 +298,7 @@ typewriter: {
         (m) => m.periodDropConfig,
       ),
   },
-"glyph-anatomy": {
+  "glyph-anatomy": {
     load: () =>
       import("@/registry/remocn/glyph-anatomy").then((m) => ({
         default: m.GlyphAnatomy,
@@ -308,7 +308,7 @@ typewriter: {
         (m) => m.glyphAnatomyConfig,
       ),
   },
-"and-you": {
+  "and-you": {
     load: () =>
       import("@/registry/remocn/and-you").then((m) => ({
         default: m.AndYou,
@@ -316,7 +316,7 @@ typewriter: {
     loadConfig: () =>
       import("@/registry/remocn/and-you/config").then((m) => m.andYouConfig),
   },
-"bug-dock": {
+  "bug-dock": {
     load: () =>
       import("@/registry/remocn/bug-dock").then((m) => ({
         default: m.BugDock,
@@ -324,7 +324,7 @@ typewriter: {
     loadConfig: () =>
       import("@/registry/remocn/bug-dock/config").then((m) => m.bugDockConfig),
   },
-"changelog-scroll": {
+  "changelog-scroll": {
     load: () =>
       import("@/registry/remocn/changelog-scroll").then((m) => ({
         default: m.ChangelogScroll,
@@ -334,7 +334,7 @@ typewriter: {
         (m) => m.changelogScrollConfig,
       ),
   },
-"crew-of-one": {
+  "crew-of-one": {
     load: () =>
       import("@/registry/remocn/crew-of-one").then((m) => ({
         default: m.CrewOfOne,
@@ -344,7 +344,7 @@ typewriter: {
         (m) => m.crewOfOneConfig,
       ),
   },
-exactly: {
+  exactly: {
     load: () =>
       import("@/registry/remocn/exactly").then((m) => ({
         default: m.Exactly,
@@ -352,7 +352,7 @@ exactly: {
     loadConfig: () =>
       import("@/registry/remocn/exactly/config").then((m) => m.exactlyConfig),
   },
-"headline-to-line": {
+  "headline-to-line": {
     load: () =>
       import("@/registry/remocn/headline-to-line").then((m) => ({
         default: m.HeadlineToLine,
@@ -362,7 +362,7 @@ exactly: {
         (m) => m.headlineToLineConfig,
       ),
   },
-"line-by-line-slide": {
+  "line-by-line-slide": {
     load: () =>
       import("@/registry/remocn/line-by-line-slide").then((m) => ({
         default: m.LineByLineSlide,
@@ -372,7 +372,7 @@ exactly: {
         (m) => m.lineByLineSlideConfig,
       ),
   },
-"live-ticker": {
+  "live-ticker": {
     load: () =>
       import("@/registry/remocn/live-ticker").then((m) => ({
         default: m.LiveTicker,
@@ -382,7 +382,7 @@ exactly: {
         (m) => m.liveTickerConfig,
       ),
   },
-"balance-beam": {
+  "balance-beam": {
     load: () =>
       import("@/registry/remocn/balance-beam").then((m) => ({
         default: m.BalanceBeam,
@@ -392,7 +392,7 @@ exactly: {
         (m) => m.balanceBeamConfig,
       ),
   },
-"share-donut": {
+  "share-donut": {
     load: () =>
       import("@/registry/remocn/share-donut").then((m) => ({
         default: m.ShareDonut,
@@ -402,7 +402,7 @@ exactly: {
         (m) => m.shareDonutConfig,
       ),
   },
-"growth-line": {
+  "growth-line": {
     load: () =>
       import("@/registry/remocn/growth-line").then((m) => ({
         default: m.GrowthLine,
@@ -412,7 +412,7 @@ exactly: {
         (m) => m.growthLineConfig,
       ),
   },
-"chart-morph": {
+  "chart-morph": {
     load: () =>
       import("@/registry/remocn/chart-morph").then((m) => ({
         default: m.ChartMorph,
@@ -422,7 +422,7 @@ exactly: {
         (m) => m.chartMorphConfig,
       ),
   },
-"block-city": {
+  "block-city": {
     load: () =>
       import("@/registry/remocn/block-city").then((m) => ({
         default: m.BlockCity,
@@ -432,7 +432,7 @@ exactly: {
         (m) => m.blockCityConfig,
       ),
   },
-"activity-rings": {
+  "activity-rings": {
     load: () =>
       import("@/registry/remocn/activity-rings").then((m) => ({
         default: m.ActivityRings,
@@ -442,7 +442,7 @@ exactly: {
         (m) => m.activityRingsConfig,
       ),
   },
-"glass-code-walk": {
+  "glass-code-walk": {
     load: () =>
       import("@/registry/remocn/glass-code-walk").then((m) => ({
         default: m.GlassCodeWalk,
@@ -452,7 +452,7 @@ exactly: {
         (m) => m.glassCodeWalkConfig,
       ),
   },
-"terminal-cursor-zoom": {
+  "terminal-cursor-zoom": {
     load: () =>
       import("@/registry/remocn/terminal-cursor-zoom").then((m) => ({
         default: m.TerminalCursorZoom,
@@ -462,7 +462,7 @@ exactly: {
         (m) => m.terminalCursorZoomConfig,
       ),
   },
-"achievement-pop": {
+  "achievement-pop": {
     load: () =>
       import("@/registry/remocn/achievement-pop").then((m) => ({
         default: m.AchievementPop,
@@ -472,7 +472,7 @@ exactly: {
         (m) => m.achievementPopConfig,
       ),
   },
-"border-beam": {
+  "border-beam": {
     load: () =>
       import("@/registry/remocn/border-beam").then((m) => ({
         default: m.BorderBeam,
@@ -482,7 +482,7 @@ exactly: {
         (m) => m.borderBeamConfig,
       ),
   },
-"card-fan": {
+  "card-fan": {
     load: () =>
       import("@/registry/remocn/card-fan").then((m) => ({
         default: m.CardFan,
@@ -490,7 +490,7 @@ exactly: {
     loadConfig: () =>
       import("@/registry/remocn/card-fan/config").then((m) => m.cardFanConfig),
   },
-"glow-born-card": {
+  "glow-born-card": {
     load: () =>
       import("@/registry/remocn/glow-born-card").then((m) => ({
         default: m.GlowBornCard,
@@ -500,7 +500,7 @@ exactly: {
         (m) => m.glowBornCardConfig,
       ),
   },
-"pill-morph": {
+  "pill-morph": {
     load: () =>
       import("@/registry/remocn/pill-morph").then((m) => ({
         default: m.PillMorph,
@@ -510,7 +510,7 @@ exactly: {
         (m) => m.pillMorphConfig,
       ),
   },
-"card-push-line": {
+  "card-push-line": {
     load: () =>
       import("@/registry/remocn/card-push-line").then((m) => ({
         default: m.CardPushLine,
@@ -520,7 +520,7 @@ exactly: {
         (m) => m.cardPushLineConfig,
       ),
   },
-"caret-dolly": {
+  "caret-dolly": {
     load: () =>
       import("@/registry/remocn/caret-dolly").then((m) => ({
         default: m.CaretDolly,
@@ -530,7 +530,7 @@ exactly: {
         (m) => m.caretDollyConfig,
       ),
   },
-"multi-file-drop": {
+  "multi-file-drop": {
     load: () =>
       import("@/registry/remocn/multi-file-drop").then((m) => ({
         default: m.MultiFileDrop,
@@ -540,7 +540,7 @@ exactly: {
         (m) => m.multiFileDropConfig,
       ),
   },
-"toggle-on": {
+  "toggle-on": {
     load: () =>
       import("@/registry/remocn/toggle-on").then((m) => ({
         default: m.ToggleOn,
@@ -550,7 +550,7 @@ exactly: {
         (m) => m.toggleOnConfig,
       ),
   },
-"drop-upload": {
+  "drop-upload": {
     load: () =>
       import("@/registry/remocn/drop-upload").then((m) => ({
         default: m.DropUpload,
@@ -560,7 +560,7 @@ exactly: {
         (m) => m.dropUploadConfig,
       ),
   },
-"macro-tab-name": {
+  "macro-tab-name": {
     load: () =>
       import("@/registry/remocn/macro-tab-name").then((m) => ({
         default: m.MacroTabName,
@@ -570,7 +570,7 @@ exactly: {
         (m) => m.macroTabNameConfig,
       ),
   },
-"toolbar-unfurl": {
+  "toolbar-unfurl": {
     load: () =>
       import("@/registry/remocn/toolbar-unfurl").then((m) => ({
         default: m.ToolbarUnfurl,
@@ -580,7 +580,7 @@ exactly: {
         (m) => m.toolbarUnfurlConfig,
       ),
   },
-"url-bar-cta": {
+  "url-bar-cta": {
     load: () =>
       import("@/registry/remocn/url-bar-cta").then((m) => ({
         default: m.UrlBarCta,
@@ -590,7 +590,7 @@ exactly: {
         (m) => m.urlBarCtaConfig,
       ),
   },
-"button-to-card": {
+  "button-to-card": {
     load: () =>
       import("@/registry/remocn/button-to-card").then((m) => ({
         default: m.ButtonToCard,
@@ -600,7 +600,7 @@ exactly: {
         (m) => m.buttonToCardConfig,
       ),
   },
-"send-fountain": {
+  "send-fountain": {
     load: () =>
       import("@/registry/remocn/send-fountain").then((m) => ({
         default: m.SendFountain,
@@ -610,7 +610,7 @@ exactly: {
         (m) => m.sendFountainConfig,
       ),
   },
-"card-create": {
+  "card-create": {
     load: () =>
       import("@/registry/remocn/card-create").then((m) => ({
         default: m.CardCreate,
@@ -620,7 +620,7 @@ exactly: {
         (m) => m.cardCreateConfig,
       ),
   },
-"mobile-paywall": {
+  "mobile-paywall": {
     load: () =>
       import("@/registry/remocn/mobile-paywall").then((m) => ({
         default: m.MobilePaywall,
@@ -630,7 +630,7 @@ exactly: {
         (m) => m.mobilePaywallConfig,
       ),
   },
-"money-send": {
+  "money-send": {
     load: () =>
       import("@/registry/remocn/money-send").then((m) => ({
         default: m.MoneySend,
@@ -640,7 +640,7 @@ exactly: {
         (m) => m.moneySendConfig,
       ),
   },
-"app-store-listing": {
+  "app-store-listing": {
     load: () =>
       import("@/registry/remocn/app-store-listing").then((m) => ({
         default: m.AppStoreListing,
@@ -650,7 +650,7 @@ exactly: {
         (m) => m.appStoreListingConfig,
       ),
   },
-"home-widget": {
+  "home-widget": {
     load: () =>
       import("@/registry/remocn/home-widget").then((m) => ({
         default: m.HomeWidget,
@@ -660,7 +660,7 @@ exactly: {
         (m) => m.homeWidgetConfig,
       ),
   },
-"video-call": {
+  "video-call": {
     load: () =>
       import("@/registry/remocn/video-call").then((m) => ({
         default: m.VideoCall,
@@ -670,7 +670,7 @@ exactly: {
         (m) => m.videoCallConfig,
       ),
   },
-"live-activity": {
+  "live-activity": {
     load: () =>
       import("@/registry/remocn/live-activity").then((m) => ({
         default: m.LiveActivity,
@@ -680,7 +680,7 @@ exactly: {
         (m) => m.liveActivityConfig,
       ),
   },
-"notification-avalanche": {
+  "notification-avalanche": {
     load: () =>
       import("@/registry/remocn/notification-avalanche").then((m) => ({
         default: m.NotificationAvalanche,
@@ -690,7 +690,7 @@ exactly: {
         (m) => m.notificationAvalancheConfig,
       ),
   },
-"now-playing": {
+  "now-playing": {
     load: () =>
       import("@/registry/remocn/now-playing").then((m) => ({
         default: m.NowPlaying,
@@ -700,7 +700,7 @@ exactly: {
         (m) => m.nowPlayingConfig,
       ),
   },
-"phone-scroll": {
+  "phone-scroll": {
     load: () =>
       import("@/registry/remocn/phone-scroll").then((m) => ({
         default: m.PhoneScroll,
@@ -710,7 +710,7 @@ exactly: {
         (m) => m.phoneScrollConfig,
       ),
   },
-"phone-trio": {
+  "phone-trio": {
     load: () =>
       import("@/registry/remocn/phone-trio").then((m) => ({
         default: m.PhoneTrio,
@@ -720,7 +720,7 @@ exactly: {
         (m) => m.phoneTrioConfig,
       ),
   },
-"ride-tracking": {
+  "ride-tracking": {
     load: () =>
       import("@/registry/remocn/ride-tracking").then((m) => ({
         default: m.RideTracking,
@@ -730,7 +730,7 @@ exactly: {
         (m) => m.rideTrackingConfig,
       ),
   },
-"streak-reward": {
+  "streak-reward": {
     load: () =>
       import("@/registry/remocn/streak-reward").then((m) => ({
         default: m.StreakReward,
@@ -740,7 +740,7 @@ exactly: {
         (m) => m.streakRewardConfig,
       ),
   },
-"swipe-deck": {
+  "swipe-deck": {
     load: () =>
       import("@/registry/remocn/swipe-deck").then((m) => ({
         default: m.SwipeDeck,
@@ -750,7 +750,7 @@ exactly: {
         (m) => m.swipeDeckConfig,
       ),
   },
-"grid-montage": {
+  "grid-montage": {
     load: () =>
       import("@/registry/remocn/grid-montage").then((m) => ({
         default: m.GridMontage,
@@ -760,7 +760,7 @@ exactly: {
         (m) => m.gridMontageConfig,
       ),
   },
-"theme-flip": {
+  "theme-flip": {
     load: () =>
       import("@/registry/remocn/theme-flip").then((m) => ({
         default: m.ThemeFlip,
@@ -770,7 +770,7 @@ exactly: {
         (m) => m.themeFlipConfig,
       ),
   },
-"shards-to-grid": {
+  "shards-to-grid": {
     load: () =>
       import("@/registry/remocn/shards-to-grid").then((m) => ({
         default: m.ShardsToGrid,
@@ -780,7 +780,7 @@ exactly: {
         (m) => m.shardsToGridConfig,
       ),
   },
-"before-after": {
+  "before-after": {
     load: () =>
       import("@/registry/remocn/before-after").then((m) => ({
         default: m.BeforeAfter,
@@ -790,7 +790,7 @@ exactly: {
         (m) => m.beforeAfterConfig,
       ),
   },
-"device-morph": {
+  "device-morph": {
     load: () =>
       import("@/registry/remocn/device-morph").then((m) => ({
         default: m.DeviceMorph,
@@ -800,7 +800,7 @@ exactly: {
         (m) => m.deviceMorphConfig,
       ),
   },
-"ascii-dissolve": {
+  "ascii-dissolve": {
     load: () =>
       import("@/components/docs/examples/ascii-dissolve-example").then((m) => ({
         default: m.AsciiDissolveExampleScene,
@@ -810,7 +810,7 @@ exactly: {
         (m) => m.asciiDissolveConfig,
       ),
   },
-"band-open": {
+  "band-open": {
     load: () =>
       import("@/registry/remocn/band-open").then((m) => ({
         default: m.BandOpen,
@@ -820,7 +820,7 @@ exactly: {
         (m) => m.bandOpenConfig,
       ),
   },
-"band-shift": {
+  "band-shift": {
     load: () =>
       import("@/registry/remocn/band-shift").then((m) => ({
         default: m.BandShift,
@@ -830,7 +830,7 @@ exactly: {
         (m) => m.bandShiftConfig,
       ),
   },
-"baton-word": {
+  "baton-word": {
     load: () =>
       import("@/registry/remocn/baton-word").then((m) => ({
         default: m.BatonWord,
@@ -840,7 +840,7 @@ exactly: {
         (m) => m.batonWordConfig,
       ),
   },
-"beam-sweep": {
+  "beam-sweep": {
     load: () =>
       import("@/registry/remocn/beam-sweep").then((m) => ({
         default: m.BeamSweepDemo,
@@ -850,7 +850,7 @@ exactly: {
         (m) => m.beamSweepConfig,
       ),
   },
-"bloom-ring": {
+  "bloom-ring": {
     load: () =>
       import("@/registry/remocn/bloom-ring").then((m) => ({
         default: m.BloomRingDemo,
@@ -860,7 +860,7 @@ exactly: {
         (m) => m.bloomRingConfig,
       ),
   },
-"card-swipe-cover": {
+  "card-swipe-cover": {
     load: () =>
       import("@/registry/remocn/card-swipe-cover").then((m) => ({
         default: m.CardSwipeCoverDemo,
@@ -870,7 +870,7 @@ exactly: {
         (m) => m.cardSwipeCoverConfig,
       ),
   },
-"caret-collapse": {
+  "caret-collapse": {
     load: () =>
       import("@/registry/remocn/caret-collapse").then((m) => ({
         default: m.CaretCollapseDemo,
@@ -880,7 +880,7 @@ exactly: {
         (m) => m.caretCollapseConfig,
       ),
   },
-"caret-wipe": {
+  "caret-wipe": {
     load: () =>
       import("@/components/docs/examples/caret-wipe-example").then((m) => ({
         default: m.CaretWipeExampleScene,
@@ -890,7 +890,7 @@ exactly: {
         (m) => m.caretWipeConfig,
       ),
   },
-"color-bars": {
+  "color-bars": {
     load: () =>
       import("@/registry/remocn/color-bars").then((m) => ({
         default: m.ColorBars,
@@ -900,7 +900,7 @@ exactly: {
         (m) => m.colorBarsConfig,
       ),
   },
-"column-slide": {
+  "column-slide": {
     load: () =>
       import("@/registry/remocn/column-slide").then((m) => ({
         default: m.ColumnSlide,
@@ -910,7 +910,7 @@ exactly: {
         (m) => m.columnSlideConfig,
       ),
   },
-"cue-word": {
+  "cue-word": {
     load: () =>
       import("@/registry/remocn/cue-word").then((m) => ({
         default: m.CueWord,
@@ -918,7 +918,7 @@ exactly: {
     loadConfig: () =>
       import("@/registry/remocn/cue-word/config").then((m) => m.cueWordConfig),
   },
-"diagonal-split": {
+  "diagonal-split": {
     load: () =>
       import("@/registry/remocn/diagonal-split").then((m) => ({
         default: m.DiagonalSplit,
@@ -928,7 +928,7 @@ exactly: {
         (m) => m.diagonalSplitConfig,
       ),
   },
-"disc-pop": {
+  "disc-pop": {
     load: () =>
       import("@/registry/remocn/disc-pop").then((m) => ({
         default: m.DiscPopDemo,
@@ -936,7 +936,7 @@ exactly: {
     loadConfig: () =>
       import("@/registry/remocn/disc-pop/config").then((m) => m.discPopConfig),
   },
-displacement: {
+  displacement: {
     load: () =>
       import("@/components/docs/examples/displacement-example").then((m) => ({
         default: m.DisplacementExampleScene,
@@ -946,7 +946,7 @@ displacement: {
         (m) => m.displacementConfig,
       ),
   },
-"dither-dissolve": {
+  "dither-dissolve": {
     load: () =>
       import("@/components/docs/examples/dither-dissolve-example").then(
         (m) => ({ default: m.DitherDissolveExampleScene }),
@@ -956,7 +956,7 @@ displacement: {
         (m) => m.ditherDissolveConfig,
       ),
   },
-"ember-burn": {
+  "ember-burn": {
     load: () =>
       import("@/components/docs/examples/ember-burn-example").then((m) => ({
         default: m.EmberBurnExampleScene,
@@ -966,7 +966,7 @@ displacement: {
         (m) => m.emberBurnConfig,
       ),
   },
-"flash-sweep": {
+  "flash-sweep": {
     load: () =>
       import("@/registry/remocn/flash-sweep").then((m) => ({
         default: m.FlashSweep,
@@ -976,7 +976,7 @@ displacement: {
         (m) => m.flashSweepConfig,
       ),
   },
-"focus-pull": {
+  "focus-pull": {
     load: () =>
       import("@/components/docs/examples/focus-pull-example").then((m) => ({
         default: m.FocusPullExampleScene,
@@ -986,7 +986,7 @@ displacement: {
         (m) => m.focusPullConfig,
       ),
   },
-"glitch-cut": {
+  "glitch-cut": {
     load: () =>
       import("@/components/docs/examples/glitch-cut-example").then((m) => ({
         default: m.GlitchCutExampleScene,
@@ -996,7 +996,7 @@ displacement: {
         (m) => m.glitchCutConfig,
       ),
   },
-"grain-dissolve": {
+  "grain-dissolve": {
     load: () =>
       import("@/components/docs/examples/grain-dissolve-example").then((m) => ({
         default: m.GrainDissolveExampleScene,
@@ -1006,7 +1006,7 @@ displacement: {
         (m) => m.grainDissolveConfig,
       ),
   },
-"grid-wave": {
+  "grid-wave": {
     load: () =>
       import("@/components/docs/examples/grid-wave-example").then((m) => ({
         default: m.GridWaveExampleScene,
@@ -1016,7 +1016,7 @@ displacement: {
         (m) => m.gridWaveConfig,
       ),
   },
-"hairline-open": {
+  "hairline-open": {
     load: () =>
       import("@/registry/remocn/hairline-open").then((m) => ({
         default: m.HairlineOpen,
@@ -1026,7 +1026,7 @@ displacement: {
         (m) => m.hairlineOpenConfig,
       ),
   },
-"halftone-cut": {
+  "halftone-cut": {
     load: () =>
       import("@/registry/remocn/halftone-cut").then((m) => ({
         default: m.HalftoneCut,
@@ -1036,7 +1036,7 @@ displacement: {
         (m) => m.halftoneCutConfig,
       ),
   },
-"hot-slab-morph": {
+  "hot-slab-morph": {
     load: () =>
       import("@/registry/remocn/hot-slab-morph").then((m) => ({
         default: m.HotSlabMorphDemo,
@@ -1046,7 +1046,7 @@ displacement: {
         (m) => m.hotSlabMorphConfig,
       ),
   },
-hyperspace: {
+  hyperspace: {
     load: () =>
       import("@/components/docs/examples/hyperspace-example").then((m) => ({
         default: m.HyperspaceExampleScene,
@@ -1056,7 +1056,7 @@ hyperspace: {
         (m) => m.hyperspaceConfig,
       ),
   },
-"icon-scatter": {
+  "icon-scatter": {
     load: () =>
       import("@/components/docs/examples/icon-scatter-example").then((m) => ({
         default: m.IconScatterExampleScene,
@@ -1066,7 +1066,7 @@ hyperspace: {
         (m) => m.iconScatterConfig,
       ),
   },
-"iris-wipe": {
+  "iris-wipe": {
     load: () =>
       import("@/components/docs/examples/iris-wipe-example").then((m) => ({
         default: m.IrisWipeExampleScene,
@@ -1076,7 +1076,7 @@ hyperspace: {
         (m) => m.irisWipeConfig,
       ),
   },
-"lens-zoom": {
+  "lens-zoom": {
     load: () =>
       import("@/components/docs/examples/lens-zoom-example").then((m) => ({
         default: m.LensZoomExampleScene,
@@ -1086,7 +1086,7 @@ hyperspace: {
         (m) => m.lensZoomConfig,
       ),
   },
-"letter-gate": {
+  "letter-gate": {
     load: () =>
       import("@/registry/remocn/letter-gate").then((m) => ({
         default: m.LetterGateDemo,
@@ -1096,7 +1096,7 @@ hyperspace: {
         (m) => m.letterGateConfig,
       ),
   },
-"light-burn-to-line": {
+  "light-burn-to-line": {
     load: () =>
       import("@/registry/remocn/light-burn-to-line").then((m) => ({
         default: m.LightBurnToLineDemo,
@@ -1106,7 +1106,7 @@ hyperspace: {
         (m) => m.lightBurnToLineConfig,
       ),
   },
-"light-leak": {
+  "light-leak": {
     load: () =>
       import("@/components/docs/examples/light-leak-example").then((m) => ({
         default: m.LightLeakExampleScene,
@@ -1116,7 +1116,7 @@ hyperspace: {
         (m) => m.lightLeakConfig,
       ),
   },
-"page-turn": {
+  "page-turn": {
     load: () =>
       import("@/components/docs/examples/page-turn-example").then((m) => ({
         default: m.PageTurnExampleScene,
@@ -1126,7 +1126,7 @@ hyperspace: {
         (m) => m.pageTurnConfig,
       ),
   },
-"paired-focus-pull": {
+  "paired-focus-pull": {
     load: () =>
       import("@/registry/remocn/paired-focus-pull/preview").then((m) => ({
         default: m.PairedFocusPullDemo,
@@ -1136,7 +1136,7 @@ hyperspace: {
         (m) => m.config,
       ),
   },
-"paired-focus-push": {
+  "paired-focus-push": {
     load: () =>
       import("@/registry/remocn/paired-focus-push/preview").then((m) => ({
         default: m.PairedFocusPushDemo,
@@ -1146,7 +1146,7 @@ hyperspace: {
         (m) => m.config,
       ),
   },
-"paired-rotate-zoom": {
+  "paired-rotate-zoom": {
     load: () =>
       import("@/registry/remocn/paired-rotate-zoom/preview").then((m) => ({
         default: m.PairedRotateZoomDemo,
@@ -1156,7 +1156,7 @@ hyperspace: {
         (m) => m.config,
       ),
   },
-"paper-tear": {
+  "paper-tear": {
     load: () =>
       import("@/components/docs/examples/paper-tear-example").then((m) => ({
         default: m.PaperTearExampleScene,
@@ -1166,7 +1166,7 @@ hyperspace: {
         (m) => m.paperTearConfig,
       ),
   },
-"particle-dissolve": {
+  "particle-dissolve": {
     load: () =>
       import("@/components/docs/examples/particle-dissolve-example").then(
         (m) => ({ default: m.ParticleDissolveExampleScene }),
@@ -1176,7 +1176,7 @@ hyperspace: {
         (m) => m.particleDissolveConfig,
       ),
   },
-"perlin-dissolve": {
+  "perlin-dissolve": {
     load: () =>
       import("@/components/docs/examples/perlin-dissolve-example").then(
         (m) => ({ default: m.PerlinDissolveExampleScene }),
@@ -1186,7 +1186,7 @@ hyperspace: {
         (m) => m.perlinDissolveConfig,
       ),
   },
-"pixel-sort": {
+  "pixel-sort": {
     load: () =>
       import("@/components/docs/examples/pixel-sort-example").then((m) => ({
         default: m.PixelSortExampleScene,
@@ -1196,7 +1196,7 @@ hyperspace: {
         (m) => m.pixelSortConfig,
       ),
   },
-"press-warp-dive": {
+  "press-warp-dive": {
     load: () =>
       import("@/registry/remocn/press-warp-dive").then((m) => ({
         default: m.PressWarpDiveDemo,
@@ -1206,7 +1206,7 @@ hyperspace: {
         (m) => m.pressWarpDiveConfig,
       ),
   },
-"push-through": {
+  "push-through": {
     load: () =>
       import("@/components/docs/examples/push-through-example").then((m) => ({
         default: m.PushThroughExampleScene,
@@ -1216,7 +1216,7 @@ hyperspace: {
         (m) => m.pushThroughConfig,
       ),
   },
-"replay-wipe": {
+  "replay-wipe": {
     load: () =>
       import("@/registry/remocn/replay-wipe").then((m) => ({
         default: m.ReplayWipe,
@@ -1226,7 +1226,7 @@ hyperspace: {
         (m) => m.replayWipeConfig,
       ),
   },
-"ring-burst": {
+  "ring-burst": {
     load: () =>
       import("@/registry/remocn/ring-burst").then((m) => ({
         default: m.RingBurst,
@@ -1236,7 +1236,7 @@ hyperspace: {
         (m) => m.ringBurstConfig,
       ),
   },
-"ring-cut": {
+  "ring-cut": {
     load: () =>
       import("@/registry/remocn/ring-cut").then((m) => ({
         default: m.RingCut,
@@ -1244,7 +1244,7 @@ hyperspace: {
     loadConfig: () =>
       import("@/registry/remocn/ring-cut/config").then((m) => m.ringCutConfig),
   },
-"ripple-zoom": {
+  "ripple-zoom": {
     load: () =>
       import("@/components/docs/examples/ripple-zoom-example").then((m) => ({
         default: m.RippleZoomExampleScene,
@@ -1254,7 +1254,7 @@ hyperspace: {
         (m) => m.rippleZoomConfig,
       ),
   },
-"shader-seam": {
+  "shader-seam": {
     load: () =>
       import("@/components/docs/examples/shader-seam-example").then((m) => ({
         default: m.ShaderSeamExampleScene,
@@ -1264,7 +1264,7 @@ hyperspace: {
         (m) => m.shaderSeamConfig,
       ),
   },
-"shader-spiral-pass": {
+  "shader-spiral-pass": {
     load: () =>
       import("@/components/docs/examples/shader-spiral-pass-example").then(
         (m) => ({ default: m.ShaderSpiralPassExampleScene }),
@@ -1274,7 +1274,7 @@ hyperspace: {
         (m) => m.shaderSpiralPassConfig,
       ),
   },
-"shape-cut": {
+  "shape-cut": {
     load: () =>
       import("@/registry/remocn/shape-cut").then((m) => ({
         default: m.ShapeCut,
@@ -1284,7 +1284,7 @@ hyperspace: {
         (m) => m.shapeCutConfig,
       ),
   },
-"slide-swap": {
+  "slide-swap": {
     load: () =>
       import("@/components/docs/examples/slide-swap-example").then((m) => ({
         default: m.SlideSwapExampleScene,
@@ -1294,7 +1294,7 @@ hyperspace: {
         (m) => m.slideSwapConfig,
       ),
   },
-"slit-reveal": {
+  "slit-reveal": {
     load: () =>
       import("@/registry/remocn/slit-reveal").then((m) => ({
         default: m.SlitReveal,
@@ -1304,7 +1304,7 @@ hyperspace: {
         (m) => m.slitRevealConfig,
       ),
   },
-"smoke-dissolve": {
+  "smoke-dissolve": {
     load: () =>
       import("@/components/docs/examples/smoke-dissolve-example").then((m) => ({
         default: m.SmokeDissolveExampleScene,
@@ -1314,7 +1314,7 @@ hyperspace: {
         (m) => m.smokeDissolveConfig,
       ),
   },
-"soft-focus-dissolve": {
+  "soft-focus-dissolve": {
     load: () =>
       import("@/registry/remocn/soft-focus-dissolve/preview").then((m) => ({
         default: m.SoftFocusDissolveDemo,
@@ -1324,7 +1324,7 @@ hyperspace: {
         (m) => m.config,
       ),
   },
-"spring-settle": {
+  "spring-settle": {
     load: () =>
       import("@/components/docs/examples/spring-settle-example").then((m) => ({
         default: m.SpringSettleExampleScene,
@@ -1334,7 +1334,7 @@ hyperspace: {
         (m) => m.springSettleConfig,
       ),
   },
-"strobe-montage": {
+  "strobe-montage": {
     load: () =>
       import("@/registry/remocn/strobe-montage").then((m) => ({
         default: m.StrobeMontage,
@@ -1344,7 +1344,7 @@ hyperspace: {
         (m) => m.strobeMontageConfig,
       ),
   },
-"swirl-dissolve": {
+  "swirl-dissolve": {
     load: () =>
       import("@/components/docs/examples/swirl-dissolve-example").then((m) => ({
         default: m.SwirlDissolveExampleScene,
@@ -1354,7 +1354,7 @@ hyperspace: {
         (m) => m.swirlDissolveConfig,
       ),
   },
-"tile-wave": {
+  "tile-wave": {
     load: () =>
       import("@/registry/remocn/tile-wave").then((m) => ({
         default: m.TileWave,
@@ -1364,7 +1364,7 @@ hyperspace: {
         (m) => m.tileWaveConfig,
       ),
   },
-"venetian-blinds": {
+  "venetian-blinds": {
     load: () =>
       import("@/components/docs/examples/venetian-blinds-example").then(
         (m) => ({
@@ -1376,7 +1376,7 @@ hyperspace: {
         (m) => m.venetianBlindsConfig,
       ),
   },
-"warp-dissolve": {
+  "warp-dissolve": {
     load: () =>
       import("@/components/docs/examples/warp-dissolve-example").then((m) => ({
         default: m.WarpDissolveExampleScene,
@@ -1386,7 +1386,7 @@ hyperspace: {
         (m) => m.warpDissolveConfig,
       ),
   },
-"wave-wipe": {
+  "wave-wipe": {
     load: () =>
       import("@/components/docs/examples/wave-wipe-example").then((m) => ({
         default: m.WaveWipeExampleScene,
@@ -1396,7 +1396,7 @@ hyperspace: {
         (m) => m.waveWipeConfig,
       ),
   },
-"whip-pan": {
+  "whip-pan": {
     load: () =>
       import("@/components/docs/examples/whip-pan-example").then((m) => ({
         default: m.WhipPanExampleScene,
@@ -1404,7 +1404,7 @@ hyperspace: {
     loadConfig: () =>
       import("@/registry/remocn/whip-pan/config").then((m) => m.whipPanConfig),
   },
-"white-zoom-dissolve": {
+  "white-zoom-dissolve": {
     load: () =>
       import("@/registry/remocn/white-zoom-dissolve/preview").then((m) => ({
         default: m.WhiteZoomDissolveDemo,
@@ -1414,7 +1414,7 @@ hyperspace: {
         (m) => m.config,
       ),
   },
-"window-trail": {
+  "window-trail": {
     load: () =>
       import("@/registry/remocn/window-trail").then((m) => ({
         default: m.WindowTrail,
@@ -1424,7 +1424,7 @@ hyperspace: {
         (m) => m.windowTrailConfig,
       ),
   },
-"zoom-blur": {
+  "zoom-blur": {
     load: () =>
       import("@/components/docs/examples/zoom-blur-example").then((m) => ({
         default: m.ZoomBlurExampleScene,
@@ -1434,7 +1434,7 @@ hyperspace: {
         (m) => m.zoomBlurConfig,
       ),
   },
-"logo-enter": {
+  "logo-enter": {
     load: () =>
       import("@/registry/remocn/logo-enter").then((m) => ({
         default: m.LogoEnter,
@@ -1444,7 +1444,7 @@ hyperspace: {
         (m) => m.logoEnterConfig,
       ),
   },
-"duet-split": {
+  "duet-split": {
     load: () =>
       import("@/registry/remocn/duet-split").then((m) => ({
         default: m.DuetSplit,
@@ -1454,7 +1454,7 @@ hyperspace: {
         (m) => m.duetSplitConfig,
       ),
   },
-"rating-laurel": {
+  "rating-laurel": {
     load: () =>
       import("@/registry/remocn/rating-laurel").then((m) => ({
         default: m.RatingLaurel,
@@ -1464,7 +1464,7 @@ hyperspace: {
         (m) => m.ratingLaurelConfig,
       ),
   },
-"simulated-cursor": {
+  "simulated-cursor": {
     load: () =>
       import("@/registry/remocn/simulated-cursor").then((m) => ({
         default: m.SimulatedCursor,
@@ -1474,7 +1474,7 @@ hyperspace: {
         (m) => m.simulatedCursorConfig,
       ),
   },
-"glass-lens": {
+  "glass-lens": {
     load: () =>
       import("@/registry/remocn/glass-lens").then((m) => ({
         default: m.GlassLens,
@@ -1484,7 +1484,7 @@ hyperspace: {
         (m) => m.glassLensConfig,
       ),
   },
-"blink-cut": {
+  "blink-cut": {
     load: () =>
       import("@/registry/remocn/blink-cut").then((m) => ({
         default: m.BlinkCut,
@@ -1494,7 +1494,7 @@ hyperspace: {
         (m) => m.blinkCutConfig,
       ),
   },
-"giant-mark-backdrop": {
+  "giant-mark-backdrop": {
     load: () =>
       import("@/registry/remocn/giant-mark-backdrop").then((m) => ({
         default: m.GiantMarkBackdrop,
@@ -1504,7 +1504,7 @@ hyperspace: {
         (m) => m.giantMarkBackdropConfig,
       ),
   },
-"glyph-block-decode": {
+  "glyph-block-decode": {
     load: () =>
       import("@/registry/remocn/glyph-block-decode").then((m) => ({
         default: m.GlyphBlockDecode,
@@ -1514,7 +1514,7 @@ hyperspace: {
         (m) => m.glyphBlockDecodeConfig,
       ),
   },
-"heat-trace": {
+  "heat-trace": {
     load: () =>
       import("@/registry/remocn/heat-trace").then((m) => ({
         default: m.HeatTrace,
@@ -1524,7 +1524,7 @@ hyperspace: {
         (m) => m.heatTraceConfig,
       ),
   },
-"photo-halo": {
+  "photo-halo": {
     load: () =>
       import("@/registry/remocn/photo-halo").then((m) => ({
         default: m.PhotoHalo,
@@ -1534,7 +1534,7 @@ hyperspace: {
         (m) => m.photoHaloConfig,
       ),
   },
-"word-burst-cards": {
+  "word-burst-cards": {
     load: () =>
       import("@/registry/remocn/word-burst-cards").then((m) => ({
         default: m.WordBurstCards,
@@ -1544,7 +1544,7 @@ hyperspace: {
         (m) => m.wordBurstCardsConfig,
       ),
   },
-"logo-construct": {
+  "logo-construct": {
     load: () =>
       import("@/registry/remocn/logo-construct").then((m) => ({
         default: m.LogoConstruct,
@@ -1554,7 +1554,7 @@ hyperspace: {
         (m) => m.logoConstructConfig,
       ),
   },
-"ripple-mark": {
+  "ripple-mark": {
     load: () =>
       import("@/registry/remocn/ripple-mark").then((m) => ({
         default: m.RippleMark,
@@ -1564,7 +1564,7 @@ hyperspace: {
         (m) => m.rippleMarkConfig,
       ),
   },
-"flood-sting": {
+  "flood-sting": {
     load: () =>
       import("@/registry/remocn/flood-sting").then((m) => ({
         default: m.FloodSting,
@@ -1574,7 +1574,7 @@ hyperspace: {
         (m) => m.floodStingConfig,
       ),
   },
-"paper-plane": {
+  "paper-plane": {
     load: () =>
       import("@/registry/remocn/paper-plane").then((m) => ({
         default: m.PaperPlane,
@@ -1584,7 +1584,7 @@ hyperspace: {
         (m) => m.paperPlaneConfig,
       ),
   },
-"cloth-reveal": {
+  "cloth-reveal": {
     load: () =>
       import("@/components/docs/examples/cloth-reveal-example").then((m) => ({
         default: m.ClothRevealExampleScene,
@@ -1594,7 +1594,7 @@ hyperspace: {
         (m) => m.clothRevealConfig,
       ),
   },
-"dolly-zoom": {
+  "dolly-zoom": {
     load: () =>
       import("@/components/docs/examples/dolly-zoom-example").then((m) => ({
         default: m.DollyZoomExampleScene,
@@ -1604,7 +1604,7 @@ hyperspace: {
         (m) => m.dollyZoomConfig,
       ),
   },
-"exploded-view": {
+  "exploded-view": {
     load: () =>
       import("@/components/docs/examples/exploded-view-example").then((m) => ({
         default: m.ExplodedViewExampleScene,
@@ -1614,7 +1614,7 @@ hyperspace: {
         (m) => m.explodedViewConfig,
       ),
   },
-"gravity-pile": {
+  "gravity-pile": {
     load: () =>
       import("@/components/docs/examples/gravity-pile-example").then((m) => ({
         default: m.GravityPileExampleScene,
@@ -1624,7 +1624,7 @@ hyperspace: {
         (m) => m.gravityPileConfig,
       ),
   },
-"impact-shake": {
+  "impact-shake": {
     load: () =>
       import("@/components/docs/examples/impact-shake-example").then((m) => ({
         default: m.ImpactShakeExampleScene,
@@ -1634,7 +1634,7 @@ hyperspace: {
         (m) => m.impactShakeConfig,
       ),
   },
-"layered-cutout": {
+  "layered-cutout": {
     load: () =>
       import("@/registry/remocn/layered-cutout").then((m) => ({
         default: m.LayeredCutout,
@@ -1644,7 +1644,7 @@ hyperspace: {
         (m) => m.layeredCutoutConfig,
       ),
   },
-"parallax-depth": {
+  "parallax-depth": {
     load: () =>
       import("@/components/docs/examples/parallax-depth-example").then((m) => ({
         default: m.ParallaxDepthExampleScene,
@@ -1654,7 +1654,7 @@ hyperspace: {
         (m) => m.parallaxDepthConfig,
       ),
   },
-"tiny-planet": {
+  "tiny-planet": {
     load: () =>
       import("@/components/docs/examples/tiny-planet-example").then((m) => ({
         default: m.TinyPlanetExampleScene,
@@ -1664,7 +1664,7 @@ hyperspace: {
         (m) => m.tinyPlanetConfig,
       ),
   },
-turntable: {
+  turntable: {
     load: () =>
       import("@/components/docs/examples/turntable-example").then((m) => ({
         default: m.TurntableExampleScene,
@@ -1674,7 +1674,7 @@ turntable: {
         (m) => m.turntableConfig,
       ),
   },
-"launch-anything": {
+  "launch-anything": {
     load: () =>
       import("@/registry/remocn-templates/launch-anything").then((m) => ({
         default: m.ProductShowcase,
@@ -1684,7 +1684,7 @@ turntable: {
         (m) => m.launchAnythingConfig,
       ),
   },
-"soft-blue-background": {
+  "soft-blue-background": {
     load: () =>
       import("@/registry/remocn/soft-blue-background").then((m) => ({
         default: m.SoftBlueBackground,
@@ -1694,7 +1694,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"orbit-node-pill": {
+  "orbit-node-pill": {
     load: () =>
       import("@/registry/remocn/orbit-node-pill").then((m) => ({
         default: m.OrbitNodePill,
@@ -1702,7 +1702,7 @@ turntable: {
     loadConfig: () =>
       import("@/registry/remocn/orbit-node-pill/config").then((m) => m.config),
   },
-"goinsight-overview": {
+  "goinsight-overview": {
     load: () =>
       import("@/registry/remocn-templates/goinsight-overview").then((m) => ({
         default: m.GoInsightOverview,
@@ -1712,7 +1712,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"ui-grid-assemble": {
+  "ui-grid-assemble": {
     load: () =>
       import("@/registry/remocn/ui-grid-assemble").then((m) => ({
         default: m.UIGridAssemble,
@@ -1720,7 +1720,7 @@ turntable: {
     loadConfig: () =>
       import("@/registry/remocn/ui-grid-assemble/config").then((m) => m.config),
   },
-"ui-surround-text": {
+  "ui-surround-text": {
     load: () =>
       import("@/registry/remocn/ui-surround-text").then((m) => ({
         default: m.UISurroundText,
@@ -1728,7 +1728,7 @@ turntable: {
     loadConfig: () =>
       import("@/registry/remocn/ui-surround-text/config").then((m) => m.config),
   },
-"search-composer-zoom": {
+  "search-composer-zoom": {
     load: () =>
       import("@/registry/remocn/search-composer-zoom").then((m) => ({
         default: m.SearchComposerZoom,
@@ -1738,7 +1738,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"brand-resolve-outro": {
+  "brand-resolve-outro": {
     load: () =>
       import("@/registry/remocn/brand-resolve-outro").then((m) => ({
         default: m.BrandResolveOutro,
@@ -1748,7 +1748,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"insight-orbit-network": {
+  "insight-orbit-network": {
     load: () =>
       import("@/registry/remocn/insight-orbit-network").then((m) => ({
         default: m.InsightOrbitNetwork,
@@ -1758,7 +1758,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"insight-answer-card": {
+  "insight-answer-card": {
     load: () =>
       import("@/registry/remocn/insight-answer-card").then((m) => ({
         default: m.InsightAnswerCard,
@@ -1768,7 +1768,7 @@ turntable: {
         (m) => m.config,
       ),
   },
-"lead-avatar-rail": {
+  "lead-avatar-rail": {
     load: () =>
       import("@/registry/remocn/lead-avatar-rail").then((m) => ({
         default: m.LeadAvatarRail,
@@ -1776,7 +1776,7 @@ turntable: {
     loadConfig: () =>
       import("@/registry/remocn/lead-avatar-rail/config").then((m) => m.config),
   },
-"crm-contact-stack": {
+  "crm-contact-stack": {
     load: () =>
       import("@/registry/remocn/crm-contact-stack").then((m) => ({
         default: m.CrmContactStack,
@@ -1785,5 +1785,5 @@ turntable: {
       import("@/registry/remocn/crm-contact-stack/config").then(
         (m) => m.config,
       ),
-  }
+  },
 };

@@ -54,7 +54,7 @@ class ErrorBoundary extends Component {
 function LivePreview({ item, hover = false }) {
   const [data, setData] = useState(null),
     [error, setError] = useState(null),
-    [attempt, setAttempt] = useState(0);
+    [_attempt, setAttempt] = useState(0);
   useEffect(() => {
     let live = true;
     setError(null);
@@ -67,7 +67,7 @@ function LivePreview({ item, hover = false }) {
     return () => {
       live = false;
     };
-  }, [item.name, attempt]);
+  }, [item.name]);
   if (error)
     return (
       <div className="preview-error" role="alert">
@@ -167,7 +167,7 @@ function Preview({ item, data }) {
       player.removeEventListener("play", play);
       player.removeEventListener("pause", pause);
     };
-  }, [tab]);
+  }, []);
   function change(k, v) {
     p.current?.pause();
     p.current?.seekTo(0);
@@ -283,7 +283,7 @@ function Preview({ item, data }) {
         </div>
         <div className="control-grid">
           {Object.entries(c.controls).map(([key, v]) => (
-            <label key={key} className={v.type === "boolean" ? "check" : ""}>
+            <div key={key} className={v.type === "boolean" ? "check" : ""}>
               <span>{v.label || key}</span>
               {v.type === "boolean" ? (
                 <input
@@ -340,7 +340,7 @@ function Preview({ item, data }) {
                   onChange={(e) => change(key, e.target.value)}
                 />
               )}
-            </label>
+            </div>
           ))}
         </div>
       </details>
@@ -415,7 +415,7 @@ function App() {
     <>
       <header>
         <a
-          href={BASE + "/"}
+          href={`${BASE}/`}
           onClick={(e) => {
             e.preventDefault();
             go("/");
@@ -446,7 +446,7 @@ function App() {
           </button>
           <a
             className="shot-breakdowns-link"
-            href={BASE + "/motion-library/pax-shot-breakdowns/"}
+            href={`${BASE}/motion-library/pax-shot-breakdowns/`}
           >
             PAX 分镜拆解
           </a>
@@ -488,7 +488,7 @@ function App() {
           </div>
           <button
             type="button"
-            className={"category " + (filter === "All" ? "selected" : "")}
+            className={`category ${filter === "All" ? "selected" : ""}`}
             onClick={() => {
               setFilter("All");
               go("/");
@@ -500,7 +500,7 @@ function App() {
             <div key={key}>
               <button
                 type="button"
-                className={"category " + (filter === key ? "selected" : "")}
+                className={`category ${filter === key ? "selected" : ""}`}
                 onClick={() => {
                   setFilter(key);
                   go("/");
