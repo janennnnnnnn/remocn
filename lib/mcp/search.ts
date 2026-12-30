@@ -313,7 +313,7 @@ export function levenshtein(a: string, b: string): number {
   return prev[b.length];
 }
 
-/** Normalize user input into a registry-style name: `Kinetic Center Build` → `kinetic-center-build`. */
+/** Normalize user input into a registry-style name: `Centered Word Build` → `centered-word-build`. */
 export function normalizeName(input: string): string {
   const last =
     input

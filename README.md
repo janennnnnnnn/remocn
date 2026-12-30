@@ -6,7 +6,7 @@
 
 # Remocn: Claude Code plugin & agent skill for making Remotion videos
 
-Remocn is a Claude Code plugin, agent skill and MCP server for making Remotion videos from 952 MIT-licensed Remotion components. Your agent plans a storyboard, installs the components into your Remotion project with the shadcn CLI and writes the video: a product demo, a launch video, a changelog video or a social clip.
+Remocn is a Claude Code plugin, agent skill and MCP server for making Remotion videos from 925 MIT-licensed Remotion components. Your agent plans a storyboard, installs the components into your Remotion project with the shadcn CLI and writes the video: a product demo, a launch video, a changelog video or a social clip.
 
 **Works with Claude Code, Codex, Cursor, GitHub Copilot and any agent that loads skills or connects to MCP.**
 

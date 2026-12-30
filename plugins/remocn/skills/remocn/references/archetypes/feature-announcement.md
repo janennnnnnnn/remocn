@@ -23,7 +23,7 @@ Transitions: kicker→name `fade()` from `@remotion/transitions/fade` (linear, 1
 |---|---|---|
 | Kicker | `short-slide-down` (label entrance, y −20→0 over 12f), `tracking-in` (letterforms focus in on hold), `shader-grain-gradient` (muted bg during kicker) | **`kicker-eyebrow`** — small superscript label above the feature name; sentence-case, no uppercase; props `text`, `align`, `delayInFrames` (build per `../anatomy.md` §1) |
 | Feature name | `per-character-rise` (letters from below, spring damping 12, stagger 4f/char), `spring-scale-in` (scale pulse 1.0→1.04→1.0 on landing) | **`feature-name`** — short-phrase display frame; drives character entrance; props `name`, `entrance`, `emphasis?` |
-| Payoff | `line-by-line-slide` (benefit line entrance), `inline-highlight` (accent bar grows over 10f on key word), `scale-down-fade` (full-scene exit) | — |
+| Payoff | `mask-reveal-up` (benefit line entrance), `inline-highlight` (accent bar grows over 10f on key word), `scale-down-fade` (full-scene exit) | — |
 
 `feature-name` and `kicker-eyebrow` are absent from the catalog — both recur across announcement archetypes, so build them as lightweight components (anatomy §1, "build new"), not one-offs.
 

@@ -309,8 +309,8 @@ const TRANSITION_EXAMPLES = [
   "glitch-cut",
   "light-leak",
   "iris-wipe",
-  "page-turn",
-  "pixel-sort",
+  "slide-swap",
+  "glitch-cut",
 ];
 
 /**

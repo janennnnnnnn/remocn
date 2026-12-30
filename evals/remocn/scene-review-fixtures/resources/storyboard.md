@@ -8,5 +8,5 @@
 
 | # | Beat | Component | Content | Own length | Hold | Sequence | Transition out |
 |---|---|---|---|---|---|---|---|
-| 1 | Hook | `kinetic-center-build` | "Your team has tasks everywhere" | 30f | 30f | 60f | cut |
+| 1 | Hook | `centered-word-build` | "Your team has tasks everywhere" | 30f | 30f | 60f | cut |
 | 2 | Features | `check-list` | "Slack, email and GitHub in one list" | 30f | 30f | 60f | — |

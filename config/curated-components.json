@@ -128,38 +128,6 @@
     "published": true
   },
   {
-    "name": "strikethrough-replace",
-    "title": "Strikethrough Replace",
-    "description": "Problem-to-solution text swap for Remotion: a strikethrough line is drawn across the old statement, then the old words fade out and the solution fades in, like an editorial correction.",
-    "category": "Typography",
-    "href": "/docs/typography/strikethrough-replace",
-    "published": true
-  },
-  {
-    "name": "kinetic-center-build",
-    "title": "Kinetic Center Build",
-    "description": "Word-by-word centered headline for Remotion: each word slides in from the right and pushes the previous words left, so the short phrase ends up centered on screen.",
-    "category": "Typography",
-    "href": "/docs/typography/kinetic-center-build",
-    "published": true
-  },
-  {
-    "name": "kinetic-morph-text",
-    "title": "Kinetic Morph Text",
-    "description": "Letters lift, rotate, and reshape into the next phrase with delicate outline trails",
-    "category": "Typography",
-    "href": "/docs/typography/kinetic-morph-text",
-    "published": true
-  },
-  {
-    "name": "kinetic-warp",
-    "title": "Kinetic Warp",
-    "description": "Mesh warp kinetic typography for Remotion: a heavy display word, visible from the first frame, bends and snaps through a coarse grid warp in staccato steps.",
-    "category": "Typography",
-    "href": "/docs/typography/kinetic-warp",
-    "published": true
-  },
-  {
     "name": "mask-reveal-up",
     "title": "Mask Reveal Up",
     "description": "Lines reveal upward with a soft masked feel and compact stagger",
@@ -205,38 +173,6 @@
     "description": "One word inside a held line flips through a list of names like a 3D rolodex card while the rest of the line stays still, for install commands, works-with beats and plan names.",
     "category": "Typography",
     "href": "/docs/typography/rolodex-flip",
-    "published": true
-  },
-  {
-    "name": "chromatic-wave",
-    "title": "Chromatic Wave",
-    "description": "Slow ambient wave travels down a title, letters ripple and split into red, green and blue chromatic-aberration fringes, then return to white. For poster holds and album covers.",
-    "category": "Typography",
-    "href": "/docs/typography/chromatic-wave",
-    "published": true
-  },
-  {
-    "name": "gooey-morph",
-    "title": "Gooey Morph",
-    "description": "Gooey morph text for Remotion: bars fly in Tetris-style, land in a row and melt into a title word through a liquid blur-and-threshold SVG filter.",
-    "category": "Typography",
-    "href": "/docs/typography/gooey-morph",
-    "published": true
-  },
-  {
-    "name": "selection-snap",
-    "title": "Selection Snap",
-    "description": "A single word snaps into a design-tool selection box with handles, like a layer in Figma: it starts thin in a loose frame, gets bolder from Thin to Black, pops its resize handles and counts up a size badge.",
-    "category": "Typography",
-    "href": "/docs/typography/selection-snap",
-    "published": true
-  },
-  {
-    "name": "period-drop",
-    "title": "Period Drop",
-    "description": "A word rises out of its line, then a colored dot falls from above the frame, bounces with squash and stretch, and settles as the period",
-    "category": "Typography",
-    "href": "/docs/typography/period-drop",
     "published": true
   },
   {
@@ -296,27 +232,11 @@
     "published": true
   },
   {
-    "name": "line-by-line-slide",
-    "title": "Line-by-Line Slide",
-    "description": "Each line slides in from the left with a staggered flow then exits to the right",
-    "category": "Typography",
-    "href": "/docs/typography/line-by-line-slide",
-    "published": true
-  },
-  {
     "name": "live-ticker",
     "title": "Live Ticker",
     "description": "A big comma-separated counter rolls its digits up like a live ticker with a feed above",
     "category": "Numbers",
     "href": "/docs/numbers/live-ticker",
-    "published": true
-  },
-  {
-    "name": "balance-beam",
-    "title": "Balance Beam",
-    "description": "A seesaw tips as one Remocn block outweighs a pile of hours, tools and revisions",
-    "category": "Numbers",
-    "href": "/docs/numbers/balance-beam",
     "published": true
   },
   {
@@ -389,14 +309,6 @@
     "description": "A beam of light laps the border of a dark card, which then reveals a logo, title, description and command.",
     "category": "UI Blocks",
     "href": "/docs/ui-blocks/border-beam",
-    "published": true
-  },
-  {
-    "name": "card-fan",
-    "title": "Card Fan",
-    "description": "A stack of colored format cards fans out, one card lifts forward, and a caption writes in below.",
-    "category": "UI Blocks",
-    "href": "/docs/ui-blocks/card-fan",
     "published": true
   },
   {
@@ -725,14 +637,6 @@
     "published": true
   },
   {
-    "name": "color-bars",
-    "title": "Color Bars",
-    "description": "Slanted fluted color bars whip across the frame and swap the outgoing shot for the incoming one",
-    "category": "Transitions",
-    "href": "/docs/transitions/color-bars",
-    "published": true
-  },
-  {
     "name": "column-slide",
     "title": "Column Slide",
     "description": "Vertical columns slide across in a stagger and swap one headline for another",
@@ -749,14 +653,6 @@
     "published": true
   },
   {
-    "name": "diagonal-split",
-    "title": "Diagonal Split",
-    "description": "A diagonal seam slides the outgoing scene away to reveal the next with a band of light along the edge",
-    "category": "Transitions",
-    "href": "/docs/transitions/diagonal-split",
-    "published": true
-  },
-  {
     "name": "disc-pop",
     "title": "Disc Pop",
     "description": "A grid of colored glyph discs pops across the frame and swaps a prompt screen for a video player",
@@ -765,27 +661,11 @@
     "published": true
   },
   {
-    "name": "displacement",
-    "title": "Displacement",
-    "description": "Shear the frame into a grid of offset colour-fringed tiles under film grain and let them settle back on the next scene",
-    "category": "Transitions",
-    "href": "/docs/transitions/displacement",
-    "published": true
-  },
-  {
     "name": "dither-dissolve",
     "title": "Dither Dissolve",
     "description": "Dissolve one scene into the next through a drifting field of dither pixels",
     "category": "Transitions",
     "href": "/docs/transitions/dither-dissolve",
-    "published": true
-  },
-  {
-    "name": "ember-burn",
-    "title": "Ember Burn",
-    "description": "Set the outgoing frame on fire so it boils, chars, and blows away as sparks that carry its own colour",
-    "category": "Transitions",
-    "href": "/docs/transitions/ember-burn",
     "published": true
   },
   {
@@ -821,14 +701,6 @@
     "published": true
   },
   {
-    "name": "grid-wave",
-    "title": "Grid Wave",
-    "description": "Send a wave across the frame that raises the picture into a grid of solid blocks and sets them back down carrying the next scene",
-    "category": "Transitions",
-    "href": "/docs/transitions/grid-wave",
-    "published": true
-  },
-  {
     "name": "hairline-open",
     "title": "Hairline Open",
     "description": "A hairline of light draws across the frame and opens like a slit onto the next serif statement",
@@ -853,14 +725,6 @@
     "published": true
   },
   {
-    "name": "hyperspace",
-    "title": "Hyperspace",
-    "description": "Stretch a starfield into radial streaks, tunnel forward through the scene and land on the next one through a white flash",
-    "category": "Transitions",
-    "href": "/docs/transitions/hyperspace",
-    "published": true
-  },
-  {
     "name": "icon-scatter",
     "title": "Icon Scatter",
     "description": "Scatter a field of icons over the cut, hiding the scene swap at the field's peak",
@@ -874,14 +738,6 @@
     "description": "Close a cartoon iris on the subject, hold it as a dot for a beat, then open it on the next scene",
     "category": "Transitions",
     "href": "/docs/transitions/iris-wipe",
-    "published": true
-  },
-  {
-    "name": "lens-zoom",
-    "title": "Lens Zoom",
-    "description": "A hard cut disguised as a lens punch-in — barrel distortion, zoom blur, chromatic split and camera shake around the splice",
-    "category": "Transitions",
-    "href": "/docs/transitions/lens-zoom",
     "published": true
   },
   {
@@ -909,14 +765,6 @@
     "published": true
   },
   {
-    "name": "page-turn",
-    "title": "Page Turn",
-    "description": "The exiting scene swings up and away like a notebook page in stop-motion poses",
-    "category": "Transitions",
-    "href": "/docs/transitions/page-turn",
-    "published": true
-  },
-  {
     "name": "paired-focus-pull",
     "title": "Paired Focus Pull",
     "description": "前幕 200% → 100% 并由清晰变模糊；后幕 100% → 200% 并由模糊变清晰。",
@@ -941,35 +789,11 @@
     "published": true
   },
   {
-    "name": "paper-tear",
-    "title": "Paper Tear",
-    "description": "Rip the frame down the middle and fling both halves apart with fibrous torn edges, revealing the scene underneath",
-    "category": "Transitions",
-    "href": "/docs/transitions/paper-tear",
-    "published": true
-  },
-  {
     "name": "particle-dissolve",
     "title": "Particle Dissolve",
     "description": "Grind the frame into drifting grey dust and let the next scene coalesce back out of it",
     "category": "Transitions",
     "href": "/docs/transitions/particle-dissolve",
-    "published": true
-  },
-  {
-    "name": "perlin-dissolve",
-    "title": "Perlin Dissolve",
-    "description": "Sweep a perlin-noise threshold across the frame to dissolve into the next scene",
-    "category": "Transitions",
-    "href": "/docs/transitions/perlin-dissolve",
-    "published": true
-  },
-  {
-    "name": "pixel-sort",
-    "title": "Pixel Sort",
-    "description": "Melt the scene into glowing vertical streaks like glitch-art pixel sorting, then drop the next scene in column by column",
-    "category": "Transitions",
-    "href": "/docs/transitions/pixel-sort",
     "published": true
   },
   {
@@ -989,27 +813,11 @@
     "published": true
   },
   {
-    "name": "replay-wipe",
-    "title": "Replay Wipe",
-    "description": "A broadcast stinger wipes from a live shot to a slow-motion replay and back",
-    "category": "Transitions",
-    "href": "/docs/transitions/replay-wipe",
-    "published": true
-  },
-  {
     "name": "ring-burst",
     "title": "Ring Burst",
     "description": "Concentric colored rings burst outward from a point and the last ring carries in the next scene",
     "category": "Transitions",
     "href": "/docs/transitions/ring-burst",
-    "published": true
-  },
-  {
-    "name": "ring-cut",
-    "title": "Ring Cut",
-    "description": "Concentric colored rings expand from a chosen point and the last ring carries in the next scene",
-    "category": "Transitions",
-    "href": "/docs/transitions/ring-cut",
     "published": true
   },
   {
@@ -1026,14 +834,6 @@
     "description": "Reveal an OpenShaders material, then dissolve it in place to uncover the next scene",
     "category": "Transitions",
     "href": "/docs/transitions/shader-seam",
-    "published": true
-  },
-  {
-    "name": "shader-spiral-pass",
-    "title": "Shader Spiral Pass",
-    "description": "Fly into the hero spiral and emerge through its soft center into the next scene",
-    "category": "Transitions",
-    "href": "/docs/transitions/shader-spiral-pass",
     "published": true
   },
   {
@@ -1109,14 +909,6 @@
     "published": true
   },
   {
-    "name": "venetian-blinds",
-    "title": "Venetian Blinds",
-    "description": "Split the outgoing scene into horizontal slats that turn edge-on in a staggered ripple to reveal the next one",
-    "category": "Transitions",
-    "href": "/docs/transitions/venetian-blinds",
-    "published": true
-  },
-  {
     "name": "warp-dissolve",
     "title": "Warp Dissolve",
     "description": "Melt the outgoing scene into a folding domain-warp field that straightens back out into the next scene",
@@ -1146,14 +938,6 @@
     "description": "完整的场景交接，可调整时长与模糊强度；可用于任意两幕。",
     "category": "Transitions",
     "href": "/docs/transitions/white-zoom-dissolve",
-    "published": true
-  },
-  {
-    "name": "window-trail",
-    "title": "Window Trail",
-    "description": "An orange window sweeps up over the old line and drags the new line in behind it",
-    "category": "Transitions",
-    "href": "/docs/transitions/window-trail",
     "published": true
   },
   {
@@ -1378,14 +1162,6 @@
     "description": "轨道节点收拢成头像胶囊，两侧文案展开，首尾各 15f 成对衔接。",
     "category": "Product Scenes",
     "href": "/docs/product-scenes/orbit-node-pill",
-    "published": true
-  },
-  {
-    "name": "goinsight-overview",
-    "title": "GoInsight · Overview",
-    "description": "Fix 双镜头试作：主标题逐词出现，中央 Logo 胶囊展开为 GoInsight UI，180f。",
-    "category": "Templates",
-    "href": "/docs/templates/goinsight-overview",
     "published": true
   },
   {

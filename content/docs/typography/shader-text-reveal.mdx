@@ -9,7 +9,7 @@ useWhen:
   - "The hero material should appear inside letters before they settle into white."
 avoidWhen:
   - "A quiet text entrance is enough — use `soft-blur-in`."
-  - "Words should physically morph into each other — use `kinetic-morph-text`."
+  - "Words should physically morph into each other — use `per-word-crossfade`."
 askedAs:
   - "words revealed through shader material"
   - "I want each word to appear through a swirling hero background material then turn white"
@@ -39,7 +39,7 @@ npx shadcn@latest add @remocn/shader-text-reveal
 - `intensity` scales the material and refraction (0 gives plain white letters). The colors are part of the GLSL; there is no palette prop, so edit the copied file to change them.
 - The background is transparent: put it over black like the preview, or over other layers.
 
-For a quiet entrance use [Soft Blur In](/docs/typography/soft-blur-in); for words that morph into each other use [Kinetic Morph Text](/docs/typography/kinetic-morph-text).
+For a quiet entrance use [Soft Blur In](/docs/typography/soft-blur-in); for words that morph into each other use [Per-Word Crossfade](/docs/typography/per-word-crossfade).
 
 ## Good to know
 

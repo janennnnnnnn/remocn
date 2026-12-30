@@ -15,20 +15,12 @@ Inline Pill Takeover,Typography,content,Logo + CTA · 品牌与行动,,http://lo
 Typed Split Wipe,Typography,content,Fix · 展示解决方案,,http://localhost:3000/docs/typography/typed-split-wipe
 Gradient Scale Cut Text,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/gradient-scale-cut-text
 Rush Type,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/rush-type
-Strikethrough Replace,Typography,content,Fix · 展示解决方案,Problem · 说明问题 / Payoff · 展示结果,http://localhost:3000/docs/typography/strikethrough-replace
-Kinetic Center Build,Typography,content,Hook · 吸引注意,Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/kinetic-center-build
-Kinetic Morph Text,Typography,content,Fix · 展示解决方案,Hook · 吸引注意 / Payoff · 展示结果,http://localhost:3000/docs/typography/kinetic-morph-text
-Kinetic Warp,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/kinetic-warp
 Mask Reveal Up,Typography,content,Fix · 展示解决方案,Hook · 吸引注意 / Payoff · 展示结果,http://localhost:3000/docs/typography/mask-reveal-up
 Marker Highlight,Typography,content,Fix · 展示解决方案,Problem · 说明问题 / Payoff · 展示结果,http://localhost:3000/docs/typography/marker-highlight
 Shimmer Sweep,Typography,content,Logo + CTA · 品牌与行动,Hook · 吸引注意 / Payoff · 展示结果,http://localhost:3000/docs/typography/shimmer-sweep
 Typewriter,Typography,content,Fix · 展示解决方案,Problem · 说明问题 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/typewriter
 Number Wheel,Typography,content,Payoff · 展示结果,Hook · 吸引注意 / Problem · 说明问题,http://localhost:3000/docs/typography/number-wheel
 Rolodex Flip,Typography,content,Fix · 展示解决方案,Hook · 吸引注意 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/rolodex-flip
-Chromatic Wave,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/chromatic-wave
-Gooey Morph,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/gooey-morph
-Selection Snap,Typography,content,Hook · 吸引注意,,http://localhost:3000/docs/typography/selection-snap
-Period Drop,Typography,content,Hook · 吸引注意,Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/period-drop
 Glyph Anatomy,Typography,content,Fix · 展示解决方案,,http://localhost:3000/docs/typography/glyph-anatomy
 And You,Typography,content,Hook · 吸引注意,Problem · 说明问题 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/and-you
 Bug Dock,Typography,content,Logo + CTA · 品牌与行动,Hook · 吸引注意 / Fix · 展示解决方案,http://localhost:3000/docs/typography/bug-dock
@@ -36,9 +28,7 @@ Changelog Scroll,Typography,content,Fix · 展示解决方案,Payoff · 展示�
 Crew of One,Typography,content,Logo + CTA · 品牌与行动,Hook · 吸引注意,http://localhost:3000/docs/typography/crew-of-one
 Exactly,Typography,content,Payoff · 展示结果,,http://localhost:3000/docs/typography/exactly
 Headline to Line,Typography,content,Hook · 吸引注意,Fix · 展示解决方案 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/typography/headline-to-line
-Line-by-Line Slide,Typography,content,Problem · 说明问题,Fix · 展示解决方案 / Payoff · 展示结果,http://localhost:3000/docs/typography/line-by-line-slide
 Live Ticker,Numbers,content,Payoff · 展示结果,Hook · 吸引注意 / Problem · 说明问题,http://localhost:3000/docs/numbers/live-ticker
-Balance Beam,Numbers,content,Payoff · 展示结果,Problem · 说明问题,http://localhost:3000/docs/numbers/balance-beam
 Share Donut,Numbers,content,Payoff · 展示结果,,http://localhost:3000/docs/numbers/share-donut
 Growth Line,Numbers,content,Payoff · 展示结果,,http://localhost:3000/docs/numbers/growth-line
 Chart Morph,Numbers,content,Payoff · 展示结果,,http://localhost:3000/docs/numbers/chart-morph
@@ -48,7 +38,6 @@ Glass Code Walk,UI Blocks,content,Fix · 展示解决方案,,http://localhost:30
 Terminal Cursor Zoom,UI Blocks,content,Fix · 展示解决方案,,http://localhost:3000/docs/ui-blocks/terminal-cursor-zoom
 Achievement Pop,UI Blocks,content,Payoff · 展示结果,Logo + CTA · 品牌与行动,http://localhost:3000/docs/ui-blocks/achievement-pop
 Border Beam,UI Blocks,content,Fix · 展示解决方案,Hook · 吸引注意 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/ui-blocks/border-beam
-Card Fan,UI Blocks,content,Fix · 展示解决方案,,http://localhost:3000/docs/ui-blocks/card-fan
 Glow Born Card,UI Blocks,content,Fix · 展示解决方案,Hook · 吸引注意,http://localhost:3000/docs/ui-blocks/glow-born-card
 Pill Morph,UI Blocks,content,Fix · 展示解决方案,Hook · 吸引注意 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/ui-blocks/pill-morph
 Card Push Line,UI Blocks,content,Fix · 展示解决方案,,http://localhost:3000/docs/ui-blocks/card-push-line
@@ -89,45 +78,31 @@ Bloom Ring,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fi
 Card Swipe Cover,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/card-swipe-cover
 Caret Collapse,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/caret-collapse
 Caret Wipe,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/caret-wipe
-Color Bars,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/color-bars
 Column Slide,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/column-slide
 Cue Word,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/cue-word
-Diagonal Split,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/diagonal-split
 Disc Pop,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/disc-pop
-Displacement,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/displacement
 Dither Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/dither-dissolve
-Ember Burn,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/ember-burn
 Flash Sweep,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/flash-sweep
 Focus Pull,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/focus-pull
 Glitch Cut,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/glitch-cut
 Grain Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/grain-dissolve
-Grid Wave,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/grid-wave
 Hairline Open,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/hairline-open
 Halftone Cut,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/halftone-cut
 Hot Slab Morph,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/hot-slab-morph
-Hyperspace,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/hyperspace
 Icon Scatter,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/icon-scatter
 Iris Wipe,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/iris-wipe
-Lens Zoom,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/lens-zoom
 Letter Gate,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/letter-gate
 Light Burn to Line,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/light-burn-to-line
 Light Leak,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/light-leak
-Page Turn,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/page-turn
 Paired Focus Pull,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/paired-focus-pull
 Paired Focus Push,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/paired-focus-push
 Paired Rotate Zoom,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/paired-rotate-zoom
-Paper Tear,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/paper-tear
 Particle Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/particle-dissolve
-Perlin Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/perlin-dissolve
-Pixel Sort,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/pixel-sort
 Press Warp Dive,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/press-warp-dive
 Push Through,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/push-through
-Replay Wipe,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/replay-wipe
 Ring Burst,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/ring-burst
-Ring Cut,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/ring-cut
 Ripple Zoom,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/ripple-zoom
 Shader Seam,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/shader-seam
-Shader Spiral Pass,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/shader-spiral-pass
 Shape Cut,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/shape-cut
 Slide Swap,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/slide-swap
 Slit Reveal,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/slit-reveal
@@ -137,12 +112,10 @@ Spring Settle,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 /
 Strobe Montage,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/strobe-montage
 Swirl Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/swirl-dissolve
 Tile Wave,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/tile-wave
-Venetian Blinds,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/venetian-blinds
 Warp Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/warp-dissolve
 Wave Wipe,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/wave-wipe
 Whip Pan,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/whip-pan
 White Zoom Dissolve,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/white-zoom-dissolve
-Window Trail,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/window-trail
 Zoom Blur,Transitions,tool,,Hook · 吸引注意 / Problem · 说明问题 / Fix · 展示解决方案 / Payoff · 展示结果 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/transitions/zoom-blur
 Logo Enter,Social,content,Hook · 吸引注意,Fix · 展示解决方案 / Logo + CTA · 品牌与行动,http://localhost:3000/docs/social/logo-enter
 Duet Split,Social,content,Payoff · 展示结果,Problem · 说明问题 / Fix · 展示解决方案,http://localhost:3000/docs/social/duet-split

@@ -9,7 +9,7 @@ useWhen:
   - "Building a before/after beat where the replacement is revealed as the ball leaves."
 avoidWhen:
   - "You want a general element exit in a clean UI scene — this one is loud and physical; use a fade instead."
-  - "You need a scene-level exit that replaces the whole frame — that is `page-turn`. This is **not** a `TransitionPresentation` and does not belong in a `<TransitionSeries>`."
+  - "You need a scene-level exit that replaces the whole frame — that is `slide-swap`. This is **not** a `TransitionPresentation` and does not belong in a `<TransitionSeries>`."
   - "You want the ball to land, bounce, or hit a wastebasket; none of that is here."
 askedAs:
   - "crumple paper and throw"
@@ -84,7 +84,7 @@ same call `scribble-circle` makes.
 
 `crumple-toss` removes **one element** while everything else carries on. It is
 not a `TransitionPresentation` and does not belong in a `<TransitionSeries>`.
-For a scene-level paper exit, `page-turn` replaces the whole frame.
+For a scene-level paper exit, `slide-swap` replaces the whole frame.
 
 ### The card folds into the ball — there is no swap
 

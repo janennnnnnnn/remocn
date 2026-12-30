@@ -18,10 +18,10 @@ render against it. Keep it in this shape so each of them can read the others' ou
 
 | # | Beat | Component | Content | Own length | Hold | Sequence | Transition out |
 |---|---|---|---|---|---|---|---|
-| 1 | Hook | `kinetic-center-build` | "Your team has tasks everywhere" | 45f | 120f | 165f | `fade()` 18f |
+| 1 | Hook | `centered-word-build` | "Your team has tasks everywhere" | 45f | 120f | 165f | `fade()` 18f |
 | 2 | ... | ... | ... | ... | ... | ... | ... |
 
-**Install:** `npx shadcn add @remocn/kinetic-center-build @remocn/per-character-rise ...`
+**Install:** `npx shadcn add @remocn/centered-word-build @remocn/per-character-rise ...`
 
 **Content still missing:** <fields the user should supply; placeholders used meanwhile>
 

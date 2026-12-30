@@ -41,10 +41,10 @@ Transitions: hook→chat `fade()` (16f); chat→terminal `whip-pan` down (20f); 
 
 | Beat | Catalog components | New component needed |
 |---|---|---|
-| Hook | `kinetic-center-build` (headline), `inline-highlight` (accent word), `shader-dot-orbit` (0.06 opacity static bg) | — |
+| Hook | `centered-word-build` (headline), `inline-highlight` (accent word), `shader-dot-orbit` (0.06 opacity static bg) | — |
 | Agent chat | `claude-code` / `opencode` / `v0` / `chat-gpt` / `claude-chat` (match the tool's ecosystem), `cursor` (pointer to input field) | — |
 | Terminal run | `terminal-simulator` (hero — scroll is an instant step-function, never eased), `staggered-fade-up` (output rows, 6f apart), `rolling-number` (inline numbers — file count, elapsed time), `marker-highlight` (green sweep on the final `✓` line) | — |
-| Value line | `per-word-crossfade` (A→B two-phrase swap) or `kinetic-center-build` (single statement build), `inline-highlight` (accent phrase) | — |
+| Value line | `per-word-crossfade` (A→B two-phrase swap) or `centered-word-build` (single statement build), `inline-highlight` (accent phrase) | — |
 | Result — pipeline | `check-list` (CI/pipeline steps completing) | — |
 | Result — web artifact | `spring-scale-in` (window entrance), `typewriter` (address bar), `soft-blur-in` (content inside) | **`browser-frame`** — lightweight browser chrome (traffic-light buttons + address bar) wrapping a screenshot or child content; entrance `spring-scale-in` on the frame itself; address bar types with `typewriter`; child content enters with `soft-blur-in`; props: `url: string`, `screenshot?: string`, `children?: ReactNode`, `chrome?: 'mac' | 'minimal'` (default `'mac'`), `accent?: string`; the chrome strip is the only opaque element — content stays transparent |
 | Sign-off | `logo-enter` (logo cluster), `micro-scale-fade` (product name label) | — |

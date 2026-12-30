@@ -10,7 +10,7 @@ useWhen:
   - "You're following Material motion guidelines where the gap between out and in reinforces the content change."
 avoidWhen:
   - "You want the incoming words to arrive one by one — use `per-word-crossfade` for a sequential word-level fade instead."
-  - "The A→B swap should carry kinetic weight or directional momentum — use `line-by-line-slide` (slide direction) or `blur-out-up` (upward drift)."
+  - "The A→B swap should carry kinetic weight or directional momentum — use `mask-reveal-up` (slide direction) or `blur-out-up` (upward drift)."
   - "There is no outgoing text (first entrance only) — skip the \"from\" slot and use `micro-scale-fade` or `mask-reveal-up` for a single entrance."
 askedAs:
   - "swap one label for another"
@@ -175,6 +175,6 @@ A `TransitionSeries` fade crossfades two whole scenes at once. Fade Through swap
 ## Related effects
 
 - [Per-Word Crossfade](/docs/typography/per-word-crossfade): the incoming phrase arrives word by word.
-- [Line-by-Line Slide](/docs/typography/line-by-line-slide): lines slide in and out with direction.
+- [Mask Reveal Up](/docs/typography/mask-reveal-up): lines slide in and out with direction.
 - [Micro Scale Fade](/docs/typography/micro-scale-fade): a single calm entrance when there is no outgoing text.
 - [Value Swap](/docs/typography/value-swap): a price or number slides out and in with no layout shift.

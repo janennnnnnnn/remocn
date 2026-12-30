@@ -84,7 +84,7 @@
         "props": {}
       },
       {
-        "name": "gooey-morph",
+        "name": "pill-morph",
         "start": 0,
         "zoom": 1,
         "end": "hold",
@@ -137,7 +137,7 @@
         "props": {}
       },
       {
-        "name": "kinetic-warp",
+        "name": "stretch-in",
         "start": 0,
         "zoom": 1,
         "end": "hold",

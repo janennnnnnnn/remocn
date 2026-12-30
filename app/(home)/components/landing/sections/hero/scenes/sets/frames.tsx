@@ -853,7 +853,7 @@ export const FRAMES_SET: SceneSet = [
     5: def("ring-text", "bg-[#0E1012]", true, 3, (p) => (
       <RingText {...p} text="write it down, ship it, " />
     )),
-    6: def("period-drop", "bg-white", false, 1.8, (p) => (
+    6: def("per-character-rise", "bg-white", false, 1.8, (p) => (
       <PeriodDrop {...p} word="notes" />
     )),
   },

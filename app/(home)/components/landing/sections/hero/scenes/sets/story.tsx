@@ -1016,7 +1016,7 @@ export const STORY_SET: SceneSet = [
     4: def("caption-word-pop", "bg-[#0B0C0E]", true, 2.2, (p) => (
       <BeatCut {...p} />
     )),
-    5: def("lens-zoom", "bg-[#0B0C0E]", true, 2.8, (p) => (
+    5: def("zoom-blur", "bg-[#0B0C0E]", true, 2.8, (p) => (
       <DriftPunch {...p} />
     )),
     6: def("logo-enter", "bg-black", true, 3, () => <CreditCard />),

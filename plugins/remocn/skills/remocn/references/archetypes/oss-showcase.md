@@ -9,7 +9,7 @@ Read `../anatomy.md` first; pick components from `https://remocn.dev/llms-compon
 
 Five-beat structure: Positioning (repo name) → Proof (stars/forks) → Proof (contributors) → Product reveal (install) → CTA. The contributors scene scales with N: `clamp(90, 90 + N×4, 180)` frames; default N≈48 → 90f. Total default: ~390f minus transition overlaps (~72f combined) ≈ 390f net.
 
-**Long variant — Q&A cadence (avoid over-long slop):** For repos with a richer story, replace the RepoTitle beat with a question→answer rhythm: "Open source?" → "Yes." / "Battle-tested?" → "Yes." / "Free forever?" → "Yes." — three quick `kinetic-center-build` + `per-word-crossfade` swaps before the stars beat. Avoids the enumeration trap. Reference `good_06` (shadcn-sidebar, ~117s) demonstrates this cadence at scale.
+**Long variant — Q&A cadence (avoid over-long slop):** For repos with a richer story, replace the RepoTitle beat with a question→answer rhythm: "Open source?" → "Yes." / "Battle-tested?" → "Yes." / "Free forever?" → "Yes." — three quick `centered-word-build` + `per-word-crossfade` swaps before the stars beat. Avoids the enumeration trap. Reference `good_06` (shadcn-sidebar, ~117s) demonstrates this cadence at scale.
 
 | Frames (default) | Beat | What happens |
 |---|---|---|
@@ -31,7 +31,7 @@ Transitions: RepoTitle→Stars `fade()` from `@remotion/transitions/fade` (sprin
 | InstallLine | `terminal-simulator` (typed command + output lines), `staggered-fade-up` (output text), `spring-scale-in` (checkmark icon) | — |
 | CTA | `tracking-in` (headline), `micro-scale-fade` (URL + button), `shader-dot-orbit` (base bg) | **`cta-scene`** — reusable CTA wrapper (label + URL chip + button slot); not in catalog, build as lightweight transparent component (anatomy §1) |
 
-For the long Q&A variant: `kinetic-center-build` (question line), `per-word-crossfade` (question→answer swap) — both catalog; no new component needed.
+For the long Q&A variant: `centered-word-build` (question line), `per-word-crossfade` (question→answer swap) — both catalog; no new component needed.
 
 ## Content contract (infer → ask → placeholder)
 
