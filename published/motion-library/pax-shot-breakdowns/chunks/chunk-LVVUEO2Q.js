@@ -1,0 +1,1 @@
+import{b as u,c as s,j as o,k as n}from"./chunk-67N744PB.js";var t=u(s());var r=30;function i(){let{fps:e}=n();return o()*r/e}function f(){let e=n();return(0,t.useMemo)(()=>({...e,fps:r,durationInFrames:e.durationInFrames*r/e.fps}),[e])}export{i as a,f as b};

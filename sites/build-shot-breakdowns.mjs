@@ -1,4 +1,4 @@
-import { readdir, readFile, unlink, writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { build } from "esbuild";
 
 const target = "published/motion-library/pax-shot-breakdowns";
@@ -134,17 +134,6 @@ await writeFile(
 </html>
 `,
 );
-for (const dir of [target, `${target}/chunks`]) {
-  const built = new Set(Object.keys(result.metafile.outputs));
-  for (const name of await readdir(dir)) {
-    if (
-      (dir.endsWith("/chunks") || /^app-[A-Z0-9]+\.js$/.test(name)) &&
-      name.endsWith(".js") &&
-      !built.has(`${dir}/${name}`)
-    )
-      await unlink(`${dir}/${name}`);
-  }
-}
 console.log(
   `PAX: built ${rows.length} distinct shots, ${loaders.size} editable previews`,
 );
